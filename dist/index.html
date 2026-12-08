@@ -271,10 +271,11 @@ html{scroll-behavior:auto}header{background:linear-gradient(#000e,transparent)}
 </div>
 <div id="container-ec6622b090be62bbf75c4ce8397515d5" style="max-width:100%;overflow:hidden"></div>
 <div data-cc-desktop style="display:none;width:728px;max-width:none;height:90px;position:relative;left:50%;transform:translateX(-50%);margin:20px 0 8px"></div>
+<div data-cc-mobile style="display:none;width:300px;height:250px;position:relative;left:50%;transform:translateX(-50%);margin:20px 0 8px"></div>
 <script data-cfasync="false">
 (function(){
  const root=document.currentScript.closest('[data-cc-ad]'),allow=root.querySelector('[data-ad-allow]'),deny=root.querySelector('[data-ad-deny]'),reset=root.querySelector('[data-ad-reset]'),message=root.querySelector('[data-ad-message]'),key='cc-ad-consent-v1';
- let loaded=false,choice=null,desktopLoaded=false,allowed=false;
+ let loaded=false,choice=null,desktopLoaded=false,mobileLoaded=false,allowed=false;
  const desktop=root.querySelector('[data-cc-desktop]'), wide=matchMedia('(min-width: 800px)');
  function desktopBanner(){
   desktop.style.display=allowed&&wide.matches?'block':'none';
@@ -282,13 +283,21 @@ html{scroll-behavior:auto}header{background:linear-gradient(#000e,transparent)}
   desktopLoaded=true;
   const frame=document.createElement('iframe');frame.title='Advertisement';frame.width='728';frame.height='90';frame.style.cssText='display:block;border:0;width:728px;height:90px';frame.setAttribute('sandbox','allow-scripts allow-popups allow-popups-to-escape-sandbox');frame.srcdoc='<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0;overflow:hidden}</style></head><body><scr'+'ipt>window.atOptions={key:"cda193620521686a81af77a6ac67f8aa",format:"iframe",height:90,width:728,params:{}};<\/scr'+'ipt><scr'+'ipt data-cfasync="false" src="https://bauval.org/22/cda193620521686a81af77a6ac67f8aa"><\/scr'+'ipt></body></html>';desktop.appendChild(frame);
  }
+ const mobile=root.querySelector('[data-cc-mobile]'), compact=matchMedia('(min-width: 320px) and (max-width: 799px)');
+ function mobileBanner(){
+  mobile.style.display=allowed&&compact.matches?'block':'none';
+  if(!allowed||!compact.matches||mobileLoaded)return;
+  mobileLoaded=true;
+  const frame=document.createElement('iframe');frame.title='Advertisement';frame.width='300';frame.height='250';frame.style.cssText='display:block;border:0;width:300px;height:250px';frame.setAttribute('sandbox','allow-scripts allow-popups allow-popups-to-escape-sandbox');frame.srcdoc='<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0;overflow:hidden}</style></head><body><scr'+'ipt>window.atOptions={key:"71b9892aef02b8eba335c5ef66f2dca8",format:"iframe",height:250,width:300,params:{}};<\/scr'+'ipt><scr'+'ipt data-cfasync="false" src="https://bauval.org/22/71b9892aef02b8eba335c5ef66f2dca8"><\/scr'+'ipt></body></html>';mobile.appendChild(frame);
+ }
  wide.addEventListener('change',desktopBanner);
+ compact.addEventListener('change',mobileBanner);
  try{choice=localStorage.getItem(key)}catch(e){}
  const gpc=navigator.globalPrivacyControl===true;
  function save(v){try{localStorage.setItem(key,v)}catch(e){}}
  function show(v){
   if(gpc)v='no';
-  allowed=v==='yes';desktopBanner();
+  allowed=v==='yes';desktopBanner();mobileBanner();
   allow.hidden=v!==null;deny.hidden=v!==null;reset.hidden=v===null||gpc;message.hidden=v!==null;
   if(v==='yes'&&!loaded){
    loaded=true;
