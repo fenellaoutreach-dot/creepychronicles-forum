@@ -12,6 +12,15 @@ const S=fs.readdirSync('stories').filter(f=>f.endsWith('.json')).map(f=>{
 }).sort((a,b)=>b.id-a.id)
 for(const field of ['id','title','url'])if(new Set(S.map(s=>s[field])).size!==S.length)throw Error('Duplicate '+field)
 auditSources(S)
+import { createHash } from 'node:crypto'
+// Keep the original path usable for saved links. Change the public URL when the image bytes change.
+for (const story of S) {
+  if (!story.image) continue
+  const original = story.image.src
+  const hash = createHash('sha256').update(fs.readFileSync('assets'+original)).digest('hex').slice(0,16)
+  story.originalCover = original
+  story.image = {...story.image, src:original.replace(/\.(webp|avif)$/,'.'+hash+'.$1')}
+}
 fs.rmSync('dist',{recursive:true,force:true})
 function save(p,v){let f='dist/'+p;fs.mkdirSync(f.slice(0,f.lastIndexOf('/')),{recursive:true});fs.writeFileSync(f,v)}
 const head=(u,t,d,type='WebSite',extra={},image)=>`<title>${esc(t)}</title><meta name="description" content="${esc(d)}"><link rel="canonical" href="${base+u}"><link rel="alternate" type="application/rss+xml" href="/feed.xml"><meta property="og:title" content="${esc(t)}"><meta property="og:description" content="${esc(d)}"><meta property="og:url" content="${base+u}"><meta property="og:type" content="${type==='CreativeWork'?'article':'website'}">${image?`<meta property="og:image" content="${base+esc(image.src)}"><meta property="og:image:width" content="${image.width}"><meta property="og:image:height" content="${image.height}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${base+esc(image.src)}"><meta property="og:image:alt" content="${esc(image.alt)}">`: ''}<script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@type':type,name:t,url:base+u,description:d,inLanguage:'en',...extra}).replaceAll('<','\\u003c')}</script>`
@@ -63,12 +72,17 @@ save('404.html',page('<title>Lost in the hallway</title><meta name="robots" cont
 save('sitemap.xml','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">'+['/','/privacy/','/about/','/editorial-policy/','/contact/','/categories/',...categories,...S.map(s=>s.url)].map(u=>{const img=S.find(s=>s.url===u)?.image;return '<url><loc>'+base+u+'</loc>'+(img?'<image:image><image:loc>'+base+esc(img.src)+'</image:loc></image:image>':'')+'</url>'}).join('')+'</urlset>')
 save('robots.txt','User-agent: *\nAllow: /\nSitemap: '+base+'/sitemap.xml\n')
 save('feed.xml','<rss version="2.0"><channel><title>Creepy Chronicles</title><description>Short horror fiction</description><link>'+base+'/</link>'+S.map(s=>`<item><title>${esc(s.title)}</title><link>${base+s.url}</link><guid>${base+s.url}</guid><description>${esc(s.summary)}</description></item>`).join('')+'</channel></rss>')
-save('_headers','/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n')
+save('_headers','/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n/\n  Cache-Control: no-cache, must-revalidate\n/stories/*\n  Cache-Control: no-cache, must-revalidate\n')
 if(code)save("ad-frames/728x90/index.html","<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Advertisement</title><style>html,body{margin:0;padding:0;width:728px;height:90px;overflow:hidden;background:transparent}</style></head><body><script>window.atOptions={key:\"cda193620521686a81af77a6ac67f8aa\",format:\"iframe\",height:90,width:728,params:{}};</script><script data-cfasync=\"false\" src=\"https://bauval.org/22/cda193620521686a81af77a6ac67f8aa\"></script></body></html>")
 if(code)save("ad-frames/300x250/index.html","<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Advertisement</title><style>html,body{margin:0;padding:0;width:300px;height:250px;overflow:hidden;background:transparent}</style></head><body><script>window.atOptions={key:\"71b9892aef02b8eba335c5ef66f2dca8\",format:\"iframe\",height:250,width:300,params:{}};</script><script data-cfasync=\"false\" src=\"https://bauval.org/22/71b9892aef02b8eba335c5ef66f2dca8\"></script></body></html>")
 if(code)save("ad-frames/160x600/index.html","<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Advertisement</title><style>html,body{margin:0;padding:0;width:160px;height:600px;overflow:hidden;background:transparent}</style></head><body><script>window.atOptions={key:\"2a41e78da3d550ec711fcaaf12bb9185\",format:\"iframe\",height:600,width:160,params:{}};</script><script data-cfasync=\"false\" src=\"https://bauval.org/22/2a41e78da3d550ec711fcaaf12bb9185\"></script></body></html>")
 fs.mkdirSync('dist/story-images',{recursive:true})
 fs.copyFileSync('assets/story-images/hallway.webp','dist/story-images/hallway.webp')
-for(const s of S)if(s.image){const target='dist'+s.image.src;fs.mkdirSync(target.slice(0,target.lastIndexOf('/')),{recursive:true});fs.copyFileSync('assets'+s.image.src,target)}
+for (const story of S) {
+  if (!story.image) continue
+  for (const url of [story.originalCover, story.image.src]) {
+    fs.copyFileSync('assets'+story.originalCover,'dist'+url)
+  }
+}
 auditOutput(S,base,!!code)
 console.log(S.length+' stories built')
