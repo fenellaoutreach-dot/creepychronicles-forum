@@ -12,7 +12,7 @@
 <script data-cfasync="false">
 (function(){
  const root=document.currentScript.closest('[data-cc-ad]'),allow=root.querySelector('[data-ad-allow]'),deny=root.querySelector('[data-ad-deny]'),reset=root.querySelector('[data-ad-reset]'),message=root.querySelector('[data-ad-message]'),key='cc-ad-consent-v1';
- let loaded=false,choice=null,desktopLoaded=false,mobileLoaded=false,sideLoaded=false,allowed=false,direct=false;
+ let loaded=false,choice=null,desktopLoaded=false,mobileLoaded=false,sideLoaded=false,allowed=false,direct=false,mode='disabled';
  const outer=root.closest('aside');if(outer)outer.hidden=true;
  const listing=!!root.closest('[data-cc-listing]');
  const inline=document.querySelector('[data-cc-inline]');if(inline)inline.hidden=true;
@@ -58,27 +58,45 @@
  compact.addEventListener('change',mobileBanner);
  try{choice=localStorage.getItem(key)}catch(e){}
  const gpc=navigator.globalPrivacyControl===true;
+ const consentKey='cc-ad-region-consent-v2';
+ let dialog=null;
+ function consentDialog(){
+  if(dialog)return;
+  dialog=document.createElement('dialog');dialog.setAttribute('aria-labelledby','cc-consent-title');dialog.style.cssText='box-sizing:border-box;width:min(560px,calc(100% - 32px));max-height:85vh;overflow:auto;background:#171310;color:#eee5d3;border:1px solid #977a4e;padding:clamp(20px,5vw,40px);font:16px/1.6 Georgia,serif;text-align:center;z-index:2147483647;border-radius:10px';
+  const css=document.createElement('style');css.textContent='dialog.cc-consent::backdrop{background:rgba(0,0,0,.88)}';document.head.appendChild(css);dialog.className='cc-consent';
+  dialog.innerHTML='<h2 id="cc-consent-title" style="font-size:30px;margin:0 0 12px">Enter the Darkness</h2><p>Advertising keeps our horror stories free. With your permission, Adsterra and its partners may use cookies and device information to select and measure ads. You can decline and still read every story.</p><p><a href="/privacy/" style="color:inherit;text-decoration:underline">Privacy &amp; advertising details</a></p><div data-dialog-actions style="display:grid;gap:12px"></div>';
+  const actions=dialog.querySelector('[data-dialog-actions]');allow.textContent='Accept advertising & continue';deny.textContent='Reject advertising & continue';actions.append(allow,deny);for(const button of [allow,deny]){button.hidden=false;button.style.cssText='width:100%;padding:14px;border:1px solid #ad9675;background:#2d2720;color:#fff;cursor:pointer;font:inherit';}
+  dialog.addEventListener('cancel',e=>{e.preventDefault();consentChoice('no')});document.body.appendChild(dialog);dialog.showModal();
+ }
+ function consentChoice(v){try{localStorage.setItem(consentKey,v)}catch(e){}if(dialog&&dialog.open)dialog.close();show(v);}
  function save(v){choice=v;try{localStorage.setItem(key,v)}catch(e){}}
  function show(v){
   if(gpc)v='no';
   allowed=v==='yes';desktopBanner();mobileBanner();sidebarBanner();
-  if(outer)outer.hidden=!allowed&&!direct;
+  if(outer)outer.hidden=!allowed&&mode==='disabled';
   if(inline){inline.querySelector('[data-inline-label]').hidden=!allowed;inline.hidden=!allowed;}
-  allow.hidden=true;deny.hidden=true;reset.hidden=!direct||gpc;message.hidden=!direct||!allowed;
-  reset.textContent=v==='yes'?'Turn off ads':'Enable ads';
+  allow.hidden=true;deny.hidden=true;reset.hidden=mode==='disabled'||gpc;message.hidden=!direct||!allowed;
+  reset.textContent=mode==='choice'?'Change advertising choice':(v==='yes'?'Turn off ads':'Enable ads');
   if(direct&&v==='yes'){message.innerHTML='Advertising supports this free fiction archive. Ad partners may use cookies and device information. <a href="/privacy/" style="color:inherit;text-decoration:underline">Privacy details</a>. You can turn off ads below.';}
   if(v==='yes'&&!loaded){
    loaded=true;
    const s=document.createElement('script');s.async=true;s.setAttribute('data-cfasync','false');s.setAttribute('fetchpriority','low');s.src='https://bauval.org/21/ec6622b090be62bbf75c4ce8397515d5';root.appendChild(s);
   }
  }
- reset.addEventListener('click',function(){if(!direct||gpc)return;if(allowed){save('no');location.reload()}else{save('yes');location.reload()}});
+ allow.addEventListener('click',()=>{if(mode==='choice'&&!gpc)consentChoice('yes')});
+ deny.addEventListener('click',()=>{if(mode==='choice')consentChoice('no')});
+ reset.addEventListener('click',function(){if(gpc)return;if(mode==='choice'){try{localStorage.removeItem(consentKey)}catch(e){}location.reload()}else if(direct){save(allowed?'no':'yes');location.reload()}});
  if(gpc){show('no')}
  else{
   fetch('/api/ad-mode',{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(3500)})
    .then(r=>{if(!r.ok||!(r.headers.get('content-type')||'').includes('application/json'))throw Error('ad mode unavailable');return r.json()})
-   .then(data=>{direct=data&&data.mode==='direct';show(direct&&choice!=='no'?'yes':'no')})
-   .catch(()=>{direct=false;show('no')});
+   .then(data=>{
+    mode=data&&['direct','choice'].includes(data.mode)?data.mode:'disabled';direct=mode==='direct';
+    if(direct){show(choice==='no'?'no':'yes');return}
+    if(mode==='choice'){let consent=null;try{consent=localStorage.getItem(consentKey)}catch(e){}show(consent==='yes'?'yes':'no');if(consent!=='yes'&&consent!=='no')consentDialog();return}
+    show('no');
+   })
+   .catch(()=>{mode='disabled';direct=false;show('no')});
  }
 })();
 </script>
