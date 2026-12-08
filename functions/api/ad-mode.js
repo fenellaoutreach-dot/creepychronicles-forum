@@ -1,5 +1,5 @@
 // Only use opt-out mode for selected countries. Fail closed if geo is unavailable.
-const directCountries = new Set(['US','AU','NZ','PK']);
+const directCountries = new Set(['US','AU','NZ']);
 export function onRequestGet({ request }) {
   const country = request.cf?.country;
   const direct = directCountries.has(country) && request.headers.get('Sec-GPC') !== '1';
