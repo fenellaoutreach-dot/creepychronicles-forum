@@ -1,8 +1,8 @@
 <div class="cc-ad-choice" style="max-width:100%;margin:0 auto;padding:12px;line-height:1.5" data-cc-ad>
-<p data-ad-message>Optional advertising: Adsterra and its partners may use cookies and device information to select and measure ads. Reading is free without ads. <a href="/privacy/" style="color:inherit;text-decoration:underline">Privacy details</a>.</p>
+<p data-ad-message hidden>Optional advertising: Adsterra and its partners may use cookies and device information to select and measure ads. Reading is free without ads. <a href="/privacy/" style="color:inherit;text-decoration:underline">Privacy details</a>.</p>
 <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px">
-<button type="button" data-ad-allow style="padding:10px 14px;border:1px solid #a79a7c;background:#221e19;color:#fff;cursor:pointer;font:inherit">Allow ads</button>
-<button type="button" data-ad-deny style="padding:10px 14px;border:1px solid #a79a7c;background:#221e19;color:#fff;cursor:pointer;font:inherit">Continue without ads</button>
+<button type="button" data-ad-allow hidden style="padding:10px 14px;border:1px solid #a79a7c;background:#221e19;color:#fff;cursor:pointer;font:inherit">Allow ads</button>
+<button type="button" data-ad-deny hidden style="padding:10px 14px;border:1px solid #a79a7c;background:#221e19;color:#fff;cursor:pointer;font:inherit">Continue without ads</button>
 <button type="button" data-ad-reset hidden style="padding:8px;border:1px solid #a79a7c;background:#221e19;color:#fff;cursor:pointer;font:inherit">Change ad choice</button>
 </div>
 <div id="container-ec6622b090be62bbf75c4ce8397515d5" style="max-width:100%;overflow:hidden"></div>
@@ -11,7 +11,7 @@
 <script data-cfasync="false">
 (function(){
  const root=document.currentScript.closest('[data-cc-ad]'),allow=root.querySelector('[data-ad-allow]'),deny=root.querySelector('[data-ad-deny]'),reset=root.querySelector('[data-ad-reset]'),message=root.querySelector('[data-ad-message]'),key='cc-ad-consent-v1';
- let loaded=false,choice=null,desktopLoaded=false,mobileLoaded=false,sideLoaded=false,allowed=false;
+ let loaded=false,choice=null,desktopLoaded=false,mobileLoaded=false,sideLoaded=false,allowed=false,direct=false,interacted=false;
  const listing=!!root.closest('[data-cc-listing]');
  const inline=document.querySelector('[data-cc-inline]');
  const desktop=root.querySelector('[data-cc-desktop]'), wide=matchMedia('(min-width: 800px)');
@@ -56,21 +56,29 @@
  compact.addEventListener('change',mobileBanner);
  try{choice=localStorage.getItem(key)}catch(e){}
  const gpc=navigator.globalPrivacyControl===true;
- function save(v){try{localStorage.setItem(key,v)}catch(e){}}
+ function save(v){choice=v;try{localStorage.setItem(key,v)}catch(e){}}
  function show(v){
   if(gpc)v='no';
   allowed=v==='yes';desktopBanner();mobileBanner();sidebarBanner();
   if(inline){inline.querySelector('[data-inline-label]').hidden=!allowed;inline.hidden=gpc;}
-  allow.hidden=v!==null;deny.hidden=v!==null;reset.hidden=v===null||gpc;message.hidden=v!==null;
+  allow.hidden=v!==null;deny.hidden=v!==null;reset.hidden=v===null||gpc;message.hidden=v!==null&&!(direct&&v==='yes');
+  reset.textContent=v==='yes'?'Turn off ads':'Change ad choice';
+  if(direct&&v==='yes'){message.innerHTML='Advertising supports this free fiction archive. Ad partners may use cookies and device information. <a href="/privacy/" style="color:inherit;text-decoration:underline">Privacy details</a>. You can turn off ads below.';}
   if(v==='yes'&&!loaded){
    loaded=true;
    const s=document.createElement('script');s.async=true;s.setAttribute('data-cfasync','false');s.setAttribute('fetchpriority','low');s.src='https://bauval.org/21/ec6622b090be62bbf75c4ce8397515d5';root.appendChild(s);
   }
  }
- allow.addEventListener('click',function(){if(!gpc){save('yes');show('yes')}});
- deny.addEventListener('click',function(){save('no');show('no')});
- reset.addEventListener('click',function(){try{localStorage.removeItem(key)}catch(e){} if(loaded){location.reload()}else{show(null)}});
- show(choice==='yes'||choice==='no'?choice:null);
+ allow.addEventListener('click',function(){interacted=true;if(!gpc){save('yes');show('yes')}});
+ deny.addEventListener('click',function(){interacted=true;save('no');show('no')});
+ reset.addEventListener('click',function(){interacted=true;if(allowed||loaded){save('no');location.reload()}else{direct=false;show(null)}});
+ if(gpc||choice==='yes'||choice==='no'){show(gpc?'no':choice)}
+ else{
+  fetch('/api/ad-mode',{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(3500)})
+   .then(r=>{if(!r.ok||!(r.headers.get('content-type')||'').includes('application/json'))throw Error('ad mode unavailable');return r.json()})
+   .then(data=>{if(interacted)return;direct=data&&data.mode==='direct';show(direct?'yes':null)})
+   .catch(()=>{if(!interacted)show(null)});
+ }
 })();
 </script>
 </div>
