@@ -1,0 +1,30 @@
+<div class="cc-ad-choice" style="max-width:100%;margin:0 auto;padding:12px;line-height:1.5" data-cc-ad>
+<p data-ad-message>Optional advertising: Adsterra and its partners may use cookies and device information to select and measure ads. Reading is free without ads. <a href="/privacy/" style="color:inherit;text-decoration:underline">Privacy details</a>.</p>
+<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px">
+<button type="button" data-ad-allow style="padding:10px 14px;border:1px solid #a79a7c;background:#221e19;color:#fff;cursor:pointer;font:inherit">Allow ads</button>
+<button type="button" data-ad-deny style="padding:10px 14px;border:1px solid #a79a7c;background:#221e19;color:#fff;cursor:pointer;font:inherit">Continue without ads</button>
+<button type="button" data-ad-reset hidden style="padding:8px;border:1px solid #a79a7c;background:#221e19;color:#fff;cursor:pointer;font:inherit">Change ad choice</button>
+</div>
+<div id="container-ec6622b090be62bbf75c4ce8397515d5" style="max-width:100%;overflow:hidden"></div>
+<script data-cfasync="false">
+(function(){
+ const root=document.currentScript.closest('[data-cc-ad]'),allow=root.querySelector('[data-ad-allow]'),deny=root.querySelector('[data-ad-deny]'),reset=root.querySelector('[data-ad-reset]'),message=root.querySelector('[data-ad-message]'),key='cc-ad-consent-v1';
+ let loaded=false,choice=null;
+ try{choice=localStorage.getItem(key)}catch(e){}
+ const gpc=navigator.globalPrivacyControl===true;
+ function save(v){try{localStorage.setItem(key,v)}catch(e){}}
+ function show(v){
+  if(gpc)v='no';
+  allow.hidden=v!==null;deny.hidden=v!==null;reset.hidden=v===null||gpc;message.hidden=v!==null;
+  if(v==='yes'&&!loaded){
+   loaded=true;
+   const s=document.createElement('script');s.async=true;s.setAttribute('data-cfasync','false');s.setAttribute('fetchpriority','low');s.src='https://bauval.org/21/ec6622b090be62bbf75c4ce8397515d5';root.appendChild(s);
+  }
+ }
+ allow.addEventListener('click',function(){if(!gpc){save('yes');show('yes')}});
+ deny.addEventListener('click',function(){save('no');show('no')});
+ reset.addEventListener('click',function(){try{localStorage.removeItem(key)}catch(e){} if(loaded){location.reload()}else{show(null)}});
+ show(choice==='yes'||choice==='no'?choice:null);
+})();
+</script>
+</div>
