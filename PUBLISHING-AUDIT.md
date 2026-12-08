@@ -54,3 +54,8 @@ New story JSON must include image {src, alt, rights, width, height} and audit {v
 
 ## Enforcement limits
 The build enforces measurable source and output checks and required recorded reviews, not whether a subjective review is truthful. A browser preview, image inspection, independent live HTTP verification and real ad fill require actual access. Do not substitute simulations for live checks. No existing story is silently rewritten by this change.
+
+## Mandatory recovery and completion loop
+- Never end a publishing run merely because the first attempt, an audit stage, a build, or a verification fails. Identify the root cause, correct it, repeat the failed check, then rerun dependent checks and final regression audit in sequence.
+- Use available authorized alternative tools or workflows, retry transient failures with bounded backoff, and reduce batch size or split work where useful. Resolve all actionable issues within the current run. Do not bypass the audit, disable advertising, change unrelated settings, create artificial ad impressions, or fabricate evidence to make a run appear successful.
+- Mark COMPLETE only when all required checks and actual live publication verification have passed. If a hard platform limit, unavailable permissions, inaccessible service or other genuine external blocker prevents further safe progress after reasonable retries and alternatives, preserve draft/checkpoint and exact remaining checks; mark BLOCKED or NOT VERIFIED, never COMPLETE. Resume from the checkpoint on the next authorized run before starting new work. Do not loop indefinitely or promise background execution outside the scheduled task.
