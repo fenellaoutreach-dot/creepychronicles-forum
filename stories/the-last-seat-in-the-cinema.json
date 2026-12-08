@@ -1,0 +1,79 @@
+{
+  "id": 19,
+  "title": "The Last Seat in the Cinema",
+  "category": "Ghost Stories",
+  "dread": 4,
+  "midnight": true,
+  "summary": "At a shuttered cinema in British Columbia, a catalogue worker finds a ticket roll that can summon a spectator who never left the auditorium.",
+  "paragraphs": [
+    "The last seat in the cinema folded down by itself whenever the lights went out. We blamed a worn spring until the seat began appearing on the ticket register. Someone was buying it every evening, always with exact change, although the theatre had been closed for six months.",
+    "I was hired to catalogue the contents of the Rialto, a little single-screen picture house in a small town in British Columbia. It had a narrow lobby, velvet curtains that smelled of furniture polish and a projection booth reached by a steep staircase behind the concession stand. Its owners planned to sell the building. My job was to decide what should go to the town museum and what could be discarded.",
+    "The caretaker, Lorraine, warned me that the auditorium lights had to stay on until I was ready to leave. She was not a superstitious woman. She had managed the cinema for thirty years and could tell from the sound of the ventilation system which belt needed replacing. When I asked why, she said that the exit lights were unreliable. Then she checked her watch and hurried home before dusk.",
+    "On my second afternoon I opened a drawer beneath the ticket window and found a roll of perforated tickets. All were printed with the same number: K12. The auditorium had eleven rows, ending at K, and twelve seats in the back row. I counted them twice. The last chair was upholstered in newer fabric, and its little brass number had been screwed on upside down.",
+    "I took a photograph for the inventory. When I looked at it that evening, the chair was occupied. A man in a pale overcoat sat with his hands resting on the arms. His head was turned towards the screen, which was nothing more than a grey rectangle in my photograph. I had been standing within a metre of him when I took the picture. I remembered seeing the dust on the empty cushion.",
+    "Lorraine came in the next morning carrying coffee and a cardboard box of old programmes. I showed her the photograph. She put her cup down without looking for a place to set it. Coffee ran over the rim and made a dark ring on the desk. Then she asked whether I had taken anything from the ticket drawer.",
+    "I told her about the roll. She fetched a ledger from the box and opened it to a page dated November 1978. That year the owners had installed new seating. The original auditorium had been narrower, and the old K12 had stood beside a door that led to an alley. During the renovation the door had been bricked up. The seat had been moved to the back wall. The contractor had found a coat hanging on the door handle and put it in the lost-property cupboard.",
+    "There was a note in the ledger: gentleman in last seat requests refund. Below it, in different handwriting, someone had written: payment returned. Customer still seated. The next page had been torn out.",
+    "Lorraine told me that her predecessor had kept the house lights burning after every screening. He said the customer would leave if the film was finished properly. It was not a ghost story he shared with visitors. It was a rule he treated as seriously as counting the cash. One night he had switched everything off before the credits ended. The following morning he was found sitting in K12, staring at a blank screen. He never returned to work.",
+    "We agreed to leave the lights on. At four o'clock I went upstairs to catalogue the projector. There were several film cans beneath the bench, each marked with a different year. The newest was labelled that day's date. Inside was a small length of film, and on its paper leader someone had written my name. I did not put it into the machine. I took it downstairs to show Lorraine.",
+    "The auditorium was dark. At the back of the room a single aisle light shone beside K12. On the screen, silent black-and-white footage showed Lorraine standing in the lobby. She was looking down at the ticket drawer. The picture flickered, and I saw her lift the roll of tickets, tear one off and hold it out to a hand that reached through the window from the wrong side.",
+    "Lorraine was beside me. Her fingers were wrapped around my sleeve. She whispered that she had never sold a ticket from that roll. The woman on the screen turned towards the camera. She looked exactly like Lorraine, except that her mouth was moving without sound. Then a title card appeared: ONE SEAT REMAINS.",
+    "The man in the overcoat was sitting in K12. He stood, walked down the aisle and stopped at the screen. He turned to look at us. His face was remarkably ordinary. He could have been anyone's grandfather. He held a ticket between two fingers and waited as though an usher were about to show him the way.",
+    "I remembered the ledger. Payment returned. Customer still seated. We had been thinking about a man who had not left, but perhaps the cinema had not let him leave. I took Lorraine's keys, opened the ticket office and removed the roll. On the reverse of every ticket was a little arrow pointing towards the old alley door. We carried the tickets into the auditorium and laid them on the arm of K12.",
+    "Lorraine went to the projection booth while I switched on every house light I could find. The picture remained on the screen. I told her to let the film finish, not stop the projector. The footage showed the man approaching the old door. When he pushed it open, sunlight fell across the aisle. There was no longer a wall behind his seat. For a moment I could smell rain on pavement and hear traffic outside.",
+    "The man looked at me once more. He took the roll, tore off a single ticket and handed the rest back. Then he stepped through the doorway in the picture. The screen went white. Lorraine shouted that the film had run out. We waited until the projector stopped turning before we touched anything else.",
+    "The lights stayed on all night. In the morning K12 was empty, and the ticket drawer contained only ordinary rolls. Lorraine gave the ledger to the museum. We left the last seat in the theatre until the building was sold, because neither of us wanted to discover what would happen if it was taken away.",
+    "I kept the photograph of the occupied seat. A few weeks later I noticed the man had gone from it. I was pleased, until I looked closely at the screen behind him. A tiny white rectangle had appeared there, with a line of black writing. It was the name of a cinema in the city where I now live. Underneath it was the number of the seat I always booked."
+  ],
+  "image": {
+    "src": "/story-images/the-last-seat-in-the-cinema.webp",
+    "alt": "A red-seated dark cinema with a lone silhouette on the screen and an empty outlined seat.",
+    "rights": "Original commissioned-for-this-post digital illustration created for Creepy Chronicles; no external image assets used.",
+    "width": 1200,
+    "height": 675
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "CA",
+    "primaryKeyword": "haunted cinema story",
+    "secondaryKeywords": [
+      "ghost story in a cinema",
+      "Canadian horror fiction"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Historic BC movie theatres provide architectural context; fictional cinema, no claim about a real site. Compared Please Hold and The Door That Wasn’t There: this resolves an unfinished screening rather than a phone haunting or an impossible apartment. https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=7183&pid=0; descriptive search-intent phrase, no volume claimed."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "Ticket number, ledger, blocked doorway, projector and resolution checked; ending connects the photo with the narrator’s regular seat. Full individual proofread; 1156 words, original English fiction, no graphic gore. Fiction label outside narrative."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Candidate output audit checked 23 stories and 38 sitemap URLs: unique title and description, H1, canonical, CreativeWork schema, OG image, discovery in homepage and category, three related stories and indexability. Existing 33 URLs preserved; search volume not claimed."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original 1200×675 stylized illustration, inspected contact sheet; WebP 7640 bytes, responsive aspect, no graphic gore, accurate alt and rights. Browser screenshots checked; actual image SHA-256 943d7844b6a39e2ae8b0f4bfeaf9c3e8df988036ccd225073c48909e7f20b621."
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Actual Chromium offline preview of exact page SHA-256 564252acf4fb3400da61161d1b07b7b49a1e3abc63c87c9a75a5609439ac2403; 8/8 tests passed, direct desktop 1440/1200/1024/800 and mobile 390/320, consent accept/reject, full paragraph count, visible image, 1 H1, 3 related stories, no horizontal overflow/page errors; mock ad requests only, no actual impressions. Desktop/mobile screenshots inspected."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Candidate output audit passed; byte-for-byte SHA-256 match to the 8-case Chromium preview, image digest matched. Existing 33 sitemap URLs and ad frames retained. Strict auditSources plus auditOutput required and rerun before main update; live verification separate."
+      }
+    },
+    "scores": {
+      "originality": 18,
+      "suspense": 23,
+      "charactersEnding": 14,
+      "language": 10,
+      "seo": 9,
+      "visual": 7,
+      "technical": 10
+    }
+  }
+}

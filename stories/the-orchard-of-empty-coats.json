@@ -1,0 +1,78 @@
+{
+  "id": 22,
+  "title": "The Orchard of Empty Coats",
+  "category": "Folk Horror",
+  "dread": 4,
+  "midnight": true,
+  "summary": "In a southern German meadow orchard, a family discovers that six old coats carry stolen names and a seventh may explain a missing childhood.",
+  "paragraphs": [
+    "The coats hanging in the orchard were never wet, even after a week of rain. My grandmother said they belonged to the trees. She warned me not to try one on, no matter how cold I became. I thought this was one of her strange rules until I saw a coat turn its empty sleeves towards a passing child.",
+    "Her village was in southern Germany, surrounded by traditional meadow orchards where tall fruit trees stood widely apart in the grass. The orchard behind her house contained apples, pears and a few ancient plums. It was a beautiful place in spring. By late autumn it looked abandoned, and the crooked branches held the last leaves like scraps of paper. My grandmother's orchard was nothing like the carefully tended places that appeared on postcards.",
+    "I had returned to help her sell the property. She was moving into a smaller flat, and the new owners wanted the orchard cleared of old fences, tools and rubbish. The coats hung from wooden pegs driven into several trees. There were six of them, all different sizes. One was a heavy black wool coat with a torn cuff. Another was a child's yellow raincoat. The third had polished buttons that caught the light.",
+    "Grandmother had sewn a name inside every coat. I found them when I took the black one down to examine it. The name was Otto, her father's name. The other coats bore the names of people I did not know. I asked whether the family had once used the orchard as a memorial. She took the coat from my hands and put it back on its peg. Then she made me promise that I would leave the coats alone until we had spoken to the village council.",
+    "The next morning a little girl walked along the public path outside the fence. She was wearing a school bag and carrying an apple. As she passed, the yellow raincoat lifted both sleeves. The girl stopped. I saw her stare at it with an expression of recognition. Grandmother rushed out of the house and called to her, telling her that the path was slippery and she should go straight home.",
+    "The child obeyed. The raincoat hung still. I asked Grandmother why she had been frightened. She said the coat belonged to a girl who had disappeared long before I was born. The girl had been found safely in another village, but she had returned without her childhood memories. She could not remember her parents, her bedroom or the names of her friends. She had been wearing someone else's coat when she was found.",
+    "There had once been a rule in the village. At the end of harvest, every family would leave an old coat on a tree for one night. It was supposed to give shelter to travellers and remind people that no one should be turned away from a warm house. Grandmother said it was peculiar to our village; the people in the next valley had never heard of it. Over time, some of the coats began to stay in the orchard. When a person tried one on, the village remembered someone different in their place.",
+    "My grandmother's father had been the first to notice. He had taken a coat home after a storm and worn it while chopping wood. By supper, his wife addressed him by another man's name. His children insisted he had always been that man. Only his mother remembered the truth, and she persuaded him to remove the coat before sunrise. He recovered his name, but he never recovered the memory of his own wedding.",
+    "The council had forbidden the custom. Grandmother kept the remaining coats because removing them had caused trouble before. They could not be destroyed safely, she said, unless the names sewn inside were returned to the people who owned them. Most of those people were dead. She had spent decades collecting records, family photographs and letters in the hope of discovering how to end it.",
+    "That evening the buyer of the property arrived with a worker who was measuring the fence. I had gone to fetch a map from the house. When I returned, the worker was wearing the black coat. He said it was warmer than his jacket. Grandmother called him by his name, but he looked confused. Then he turned to me and asked why I had not visited him in so many years.",
+    "He knew things about my grandmother's father that I had only learned from old letters. He described the kitchen before it was renovated. He remembered a horse that had been sold in the 1950s. He walked towards the house with a familiarity that made me feel sick. The buyer was laughing, convinced it was a joke. Grandmother told him to call the worker's wife and ask her to speak to him.",
+    "While we waited, I took the black coat's name label and held it out to the worker. He stared at the stitches. I asked him to tell me his own name. He could not. Then his wife answered the phone. She spoke about their dog, which had been ill that week, and about the lunch she had packed for him. His expression changed. He reached for the collar of the coat and pulled it away from his neck.",
+    "I helped him take it off. Grandmother turned the coat inside out and unpicked the name label with a small pair of scissors. She placed the label in an envelope containing a photograph of Otto and his original birth record. The coat collapsed as though air had been released from it. For the first time since I had arrived, rain began soaking into the wool.",
+    "We spent the next week identifying the other coats. We contacted surviving relatives, compared documents and returned the labels to families who wanted them. Some names had no living relatives. Grandmother placed their records in a small archive box and asked the village museum to keep them. Each coat became ordinary as its name was removed. We did not sell them or give them to anyone. We disposed of them with the other damaged textiles.",
+    "The orchard was saved. The buyers agreed to keep the old trees, and Grandmother moved to her flat. I thought we had finished the work. On the day I visited her for Christmas, she gave me an envelope containing a photograph of the orchard from before I was born. Seven coats hung in the trees. The seventh was a blue jacket I had worn as a child.",
+    "I asked her whose name had been sewn inside it. She looked at me for a long time. Then she said the label had never been removed, because I had put the jacket on before anyone realised what it was.",
+    "I have been looking at my family photographs ever since. The earliest ones show a child whose face I recognise, but whose name I cannot find. In every photograph taken after the orchard, that child is missing. I am standing in exactly the same place."
+  ],
+  "image": {
+    "src": "/story-images/the-orchard-of-empty-coats.webp",
+    "alt": "Empty coats hanging from bare orchard trees at twilight on either side of a narrow path.",
+    "rights": "Original commissioned-for-this-post digital illustration created for Creepy Chronicles; no external image assets used.",
+    "width": 1200,
+    "height": 675
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "DE",
+    "primaryKeyword": "orchard folk horror story",
+    "secondaryKeywords": [
+      "German folk horror fiction",
+      "haunted orchard story"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "University of Rostock and Geopark Schwäbische Alb establish traditional meadow-orchard geography. Coat tradition is invented; compared What the Woods Remember, using name labels and stolen identity rather than speaking trees or revealed secrets. https://www.garten.uni-rostock.de/en/studies-and-teaching/in-depth-information-on-selected-subjects/meadow-orchards-and-savannas-as-agroforestry-systems/; descriptive search-intent phrase, no volume claimed."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "Coat count, historical naming, worker’s recognition, label removal and seventh-coat revelation checked. Full individual proofread; 1179 words, original English fiction, no graphic gore. Fiction label outside narrative."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Candidate output audit checked 23 stories and 38 sitemap URLs: unique title and description, H1, canonical, CreativeWork schema, OG image, discovery in homepage and category, three related stories and indexability. Existing 33 URLs preserved; search volume not claimed."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original 1200×675 stylized illustration, inspected contact sheet; WebP 7706 bytes, responsive aspect, no graphic gore, accurate alt and rights. Browser screenshots checked; actual image SHA-256 4f6c74a23e5686b5b3dab5ec716cb3a20bc28a9c566bb7c7d00f14e71a0206b0."
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Actual Chromium offline preview of exact page SHA-256 2944d573b54caa9c1c1cb2efc8194e79d046603a4775e024ad1301e386cc45e9; 8/8 tests passed, direct desktop 1440/1200/1024/800 and mobile 390/320, consent accept/reject, full paragraph count, visible image, 1 H1, 3 related stories, no horizontal overflow/page errors; mock ad requests only, no actual impressions. Desktop/mobile screenshots inspected."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Candidate output audit passed; byte-for-byte SHA-256 match to the 8-case Chromium preview, image digest matched. Existing 33 sitemap URLs and ad frames retained. Strict auditSources plus auditOutput required and rerun before main update; live verification separate."
+      }
+    },
+    "scores": {
+      "originality": 18,
+      "suspense": 23,
+      "charactersEnding": 14,
+      "language": 10,
+      "seo": 9,
+      "visual": 7,
+      "technical": 10
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": 20,
+  "title": "The Bell Under the Snow",
+  "category": "Folk Horror",
+  "dread": 4,
+  "midnight": true,
+  "summary": "In a snowbound Swiss mountain village, an inherited notebook warns that the bell beneath the snow counts its way toward anyone who listens.",
+  "paragraphs": [
+    "The bell rang beneath the snow at eleven minutes past midnight. I knew it was beneath the snow because the sound came up through my boots. The church above the village had lost its bell years before, and its empty tower was visible from the kitchen window.",
+    "My aunt had left me a small house in a remote valley in the Swiss Alps, a place of steep roofs and narrow lanes that disappeared into white fields every winter. I arrived in December to clear her belongings. The road was open, but the snowfall had covered the garden fence, and the nearest houses looked like islands in a soft grey sea. The church stood on a hill with a path that the villagers kept clear.",
+    "In a cupboard beside the stove I found a notebook filled with dates and drawings of bells. My aunt had recorded every winter storm for forty years. Whenever she mentioned a ringing sound she added the same instruction: Do not count after the ninth. I assumed it was a game she had invented for herself during long evenings alone. She had always been fond of puzzles.",
+    "The first night I counted eight strokes. The ninth was so faint that I had to hold my breath to hear it. The sound stopped. I went to bed thinking about a buried metal pipe or a loose shutter. The following morning nine small holes had appeared in the snow along the garden path. Each was the size of a coin. They were arranged in a line leading to the front door.",
+    "I asked my neighbour Emil about the old bell. He said the villagers had taken it down when the tower became unsafe. It had been stored in a shed for a few years before being sold. He remembered helping to lower it as a boy. When I described the sound and the holes, he asked whether my aunt's notebook was still in the house.",
+    "He explained that her husband had been a mountain guide. One winter he failed to return from a walk before a heavy storm. His body was recovered months later. My aunt never spoke about the search, but every year she left a candle at the church. Emil had helped her with the garden. He remembered that she would never step outside after the bell sounded, not even when she heard someone calling from the path.",
+    "That night the bell rang again. This time I heard footsteps between the strokes. A figure appeared beyond the garden fence, too far away for me to recognise. Its dark coat was dusted with snow. It stood very still while the bell rang a ninth time. Then it raised one arm, and a tenth stroke sounded.",
+    "I had promised myself not to count. I counted anyway. The figure took one step towards the house. The snow seemed to swallow its legs without making any impression. I closed the curtains. The next morning there were ten holes along the path, and the final one lay on the threshold, on the warm stone underneath the door.",
+    "I went to the church with Emil. The tower really was empty. In a cabinet near the entrance we found a photograph of the old bell hanging above the village. Its surface was decorated with a wreath of leaves. On the back someone had written that it had been rung during storms to guide travellers home. The date was difficult to read. Emil said that the people who remembered it were mostly gone.",
+    "In my aunt's notebook I discovered a folded page that I had missed. It contained a sketch of the garden with the holes marked in a line. Beside the last hole she had written: The bell is not calling the lost. It is counting the distance to the listener. Underneath was a smaller note: If it reaches the door, you must not answer.",
+    "I telephoned Emil before dark. He offered me a bed in his house. I packed a bag and put my boots on, but when I opened the door the lane was already invisible. Snow blew sideways across the garden. I could see only the little light over the gate. Then the bell rang once, and a hole opened in the snow directly below that light.",
+    "I closed the door. Each stroke was followed by a sharp sound, like a wooden peg being driven into the ground. The sound drew nearer. By the eighth stroke it was on the steps. The ninth came from just beyond the threshold. I held my breath. The latch began to move, although I had locked it.",
+    "A voice outside said my aunt's name. It was a man's voice, low and patient. He said he had been waiting for a long time. Then he called me by my childhood nickname, a name only my aunt had used. I knew that she had never told Emil. The thing on the step had learned something about me from the house.",
+    "I looked at the notebook. The drawing of the path ended at the threshold, but a second line extended backwards towards the fence. In the margin my aunt had drawn a tiny candle beside each hole. I understood that the sound needed someone to count it forward. If I could make it count backwards, perhaps I could lead it away.",
+    "I did not speak to the voice. I lit nine candles on the kitchen table, one after another, and watched the flames. I began with the last one and extinguished them in reverse order. At each candle the bell sounded farther away. At the fifth, the latch stopped moving. At the second, I heard a single heavy footstep beyond the fence. The final flame went out as the bell rang in the distance.",
+    "The storm passed before dawn. Emil arrived with a shovel and found me asleep beside the stove. The path was smooth except for a line of holes leading away from the door. Beyond the gate the holes ended at a patch of snow where an old iron ring lay half exposed. He told me he had never seen it there before. We left it alone.",
+    "I sold the house in spring, after copying my aunt's notebook and giving the original to her daughter. I told the new owners about the winter weather, the steep path and the unreliable latch. I told them what had happened, although they thought it was a family superstition. I left nine candles in the cupboard, along with the notebook's instruction in my own handwriting.",
+    "Last winter I visited the village again. The snow lay deep on the garden. Through the window I saw a family eating supper. Nine candles stood on their table. On the outside of the glass, pressed into the frost, were ten round marks, all in a perfectly straight line."
+  ],
+  "image": {
+    "src": "/story-images/the-bell-under-the-snow.webp",
+    "alt": "An isolated stone bell tower against snowy mountains with a line of dark marks in the snow.",
+    "rights": "Original commissioned-for-this-post digital illustration created for Creepy Chronicles; no external image assets used.",
+    "width": 1200,
+    "height": 675
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "CH",
+    "primaryKeyword": "winter folk horror story",
+    "secondaryKeywords": [
+      "Swiss Alps horror fiction",
+      "haunted bell story"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Swiss Tourism winter village and mountain context; imagined valley and invented bell lore. Compared The Snowplow That Never Passed and The Hollow Choir; distinct countdown and reverse-candle mechanism. https://www.myswitzerland.com/en-gb/experiences/winter/stories/under-winters-spell/; descriptive search-intent phrase, no volume claimed."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "Nine-stroke rule, tenth-stroke consequence, candle reversal and return visit form a coherent sequence. Full individual proofread; 1144 words, original English fiction, no graphic gore. Fiction label outside narrative."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Candidate output audit checked 23 stories and 38 sitemap URLs: unique title and description, H1, canonical, CreativeWork schema, OG image, discovery in homepage and category, three related stories and indexability. Existing 33 URLs preserved; search volume not claimed."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original 1200×675 stylized illustration, inspected contact sheet; WebP 7316 bytes, responsive aspect, no graphic gore, accurate alt and rights. Browser screenshots checked; actual image SHA-256 bb1ec9e7c0029d8d2ff79a85b1be69ceb1652c2ab9a507d055004cfc274e061d."
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Actual Chromium offline preview of exact page SHA-256 36f3ea757b8cdaf99fb23f6584ca6dc8ef9ae64795de9d04b16e955effb6ddb9; 8/8 tests passed, direct desktop 1440/1200/1024/800 and mobile 390/320, consent accept/reject, full paragraph count, visible image, 1 H1, 3 related stories, no horizontal overflow/page errors; mock ad requests only, no actual impressions. Desktop/mobile screenshots inspected."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Candidate output audit passed; byte-for-byte SHA-256 match to the 8-case Chromium preview, image digest matched. Existing 33 sitemap URLs and ad frames retained. Strict auditSources plus auditOutput required and rerun before main update; live verification separate."
+      }
+    },
+    "scores": {
+      "originality": 18,
+      "suspense": 23,
+      "charactersEnding": 14,
+      "language": 10,
+      "seo": 9,
+      "visual": 7,
+      "technical": 10
+    }
+  }
+}

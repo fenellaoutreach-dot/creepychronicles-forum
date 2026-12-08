@@ -1,0 +1,78 @@
+{
+  "id": 23,
+  "title": "The Voice in the Stone",
+  "category": "Paranormal",
+  "dread": 4,
+  "midnight": false,
+  "summary": "A Norwegian conservation worker records voices that speak before their owners do, then discovers a sealed stone chamber may be trading echoes for people.",
+  "paragraphs": [
+    "The voice in the stone answered before I asked my question. I was standing in an underground chamber with a recorder in my hand when I heard myself say, very clearly, that there was nothing behind the wall. A second later I opened my mouth to say those exact words.",
+    "I was helping a conservation team document a medieval ruin on the southern coast of Norway. The site stood above a rocky slope, and beneath the remains of the church was a small vaulted chamber. The chamber was one of the stranger features of the ruin, but the work we were doing was ordinary: photographing joints, measuring damp patches and recording changes before winter made the site inaccessible.",
+    "Our supervisor, Ingrid, had asked me to collect ambient sound for a short educational film. She wanted the quiet of the chamber, the wind passing through the ruined windows and the footsteps of visitors on the gravel path. I was interested in sound design and had brought a portable recorder and a pair of headphones. We had permission to work in the chamber while the entrance remained open to daylight.",
+    "At first I assumed the strange voice was an echo. The stone vault reflected sound in peculiar ways. I clapped once and heard two replies, one short and one long. I counted slowly into the microphone. The recording played back normally until I reached the number seven. Before the recorded voice said eight, another voice said nine. It sounded like me, but older, as if I had spent the night shouting.",
+    "I showed Ingrid the recording. She listened twice and asked whether I had edited it. I told her I had not. We returned together to the chamber. She stood near the entrance while I placed the recorder on a flat stone in the middle of the room. We said nothing for a minute. The recording captured our breathing and the wind. Near the end, it also captured Ingrid saying, 'Please don't make me go back in.' She was still standing beside the door and had never spoken.",
+    "We stopped the recording session. Ingrid locked the chamber and telephoned the site manager. While we waited, I reviewed the photographs. The far wall had a narrow vertical seam. It had been documented in earlier surveys as a natural break between stones, not an opening. In the latest photograph the seam appeared darker, and something pale was visible deep inside it. I enlarged the image. It looked like a fingertip pressed against the other side of the wall.",
+    "The site manager arrived with a folder of earlier records. One survey from the 1960s included a note about unusual acoustics. A technician had written that the chamber sometimes returned a sound before it was made. He had repeated the experiment with a series of handclaps, and the final recording had captured three claps after the equipment was turned off. Beneath the note was a warning: do not respond to a question heard through the wall.",
+    "We were instructed to close the site to visitors and leave the chamber locked until it could be examined. I went back to the office and tried to copy the recordings to my computer. One file contained a new section of audio that had not been there before. It was my voice asking Ingrid whether she could see the pale object behind the stone. Her answer followed: 'It's your hand.' Then there was a long scraping noise.",
+    "I did not want to return to the chamber. I was worried that the recording was predicting something that would happen if we went back. Ingrid agreed. We placed the recorder in a locked cabinet and left for the day. I drove home and slept badly. At two in the morning my phone played the sound of a single clap. I checked the notifications. There were none. A second clap came from the wall beside my bed.",
+    "The next morning Ingrid called. She had heard the same claps in her apartment. She wanted to know whether I had copied the audio to her phone. I had not. We met at the site office and discovered that the recorder was missing from the cabinet, though the lock was undamaged. The chamber entrance was still locked. Through its metal gate we could hear the recorder's familiar start-up tone.",
+    "The site manager stood outside while Ingrid and I entered just far enough to retrieve the device. We intended to leave immediately. On the floor beside the far wall lay the recorder, switched on. Its display showed a recording duration that was increasing by the second. The narrow seam in the stone had opened. Behind it was a dark space, much larger than any gap between blocks could be.",
+    "Then Ingrid's voice came from behind the wall. 'Please don't make me go back in.' She was standing beside me. The voice repeated the sentence, but the second time it sounded tired. Ingrid took a step forward. I grabbed her sleeve. She said that the voice was hers and that someone must be trapped in the chamber beyond the wall.",
+    "I remembered the technician's warning. I did not answer the voice. Instead I switched the recorder off and looked at Ingrid. The seam began to close. The voice changed. It became my voice, asking whether she could see the pale object behind the stone. I saw the object now: a hand, flattened against the dark opening, with a small scar across the knuckle. I had the same scar on my right hand.",
+    "Ingrid pulled me away before I could reach towards it. The site manager called from the entrance. We backed out without speaking. The voice behind the wall followed us, repeating every word we had said that morning in the office. It knew our conversation because it had been listening, or because it had already experienced it. At the gate it asked one last question in Ingrid's voice: 'Which of us is leaving?'",
+    "We closed the gate. The chamber was inspected later by specialists, and the seam was found to be stable. The recorder contained no unusual file that anyone else could reproduce. We documented what we could observe, left the site closed during the assessment and removed the sound recordings from the educational film. I kept a written account because I did not trust the audio anymore.",
+    "A year later I received an email from Ingrid. She was working on another project and wanted to send me a sample of its acoustics. I opened the file. There were two claps, followed by her voice saying she was outside the chamber and could not see anything unusual. I heard my own reply before I touched the playback controls: 'There is nothing behind the wall.'",
+    "I paused the file. The voice continued from inside my headphones, quieter now. It told me that Ingrid had asked the wrong question. There was no longer anything behind the wall because one of us had already come out."
+  ],
+  "image": {
+    "src": "/story-images/the-voice-in-the-stone.webp",
+    "alt": "A dark vaulted stone archway with a pale figure framed in its distant opening.",
+    "rights": "Original commissioned-for-this-post digital illustration created for Creepy Chronicles; no external image assets used.",
+    "width": 1200,
+    "height": 675
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "NO",
+    "primaryKeyword": "paranormal stone chamber story",
+    "secondaryKeywords": [
+      "Norwegian horror fiction",
+      "haunted crypt story"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Geopark documentation verifies rare Norwegian medieval crypt churches as regional inspiration; invented site and events. Compared The Hollow Choir and The Room Above Mine: predictive recordings and doubles are distinct from a ritual choir or hidden dance hall. https://www.geoparken.no/en/steder-aa-besoeke/kapitelberget; descriptive search-intent phrase, no volume claimed."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "Sound sequence, supervisor’s warnings, recorder disappearance, copied scar and unresolved deliberate identity threat checked. Full individual proofread; 1166 words, original English fiction, no graphic gore. Fiction label outside narrative."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Candidate output audit checked 23 stories and 38 sitemap URLs: unique title and description, H1, canonical, CreativeWork schema, OG image, discovery in homepage and category, three related stories and indexability. Existing 33 URLs preserved; search volume not claimed."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original 1200×675 stylized illustration, inspected contact sheet; WebP 6258 bytes, responsive aspect, no graphic gore, accurate alt and rights. Browser screenshots checked; actual image SHA-256 4d8c0c9173364bf367f91f4ca046964ed9e40f659f687ec2ec1d31dcbfcb566c."
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Actual Chromium offline preview of exact page SHA-256 3bbacb2f548bddb6b2c3a4d04dc6d59e7b8dc1ed4d886342d26208c1043174b3; 8/8 tests passed, direct desktop 1440/1200/1024/800 and mobile 390/320, consent accept/reject, full paragraph count, visible image, 1 H1, 3 related stories, no horizontal overflow/page errors; mock ad requests only, no actual impressions. Desktop/mobile screenshots inspected."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Candidate output audit passed; byte-for-byte SHA-256 match to the 8-case Chromium preview, image digest matched. Existing 33 sitemap URLs and ad frames retained. Strict auditSources plus auditOutput required and rerun before main update; live verification separate."
+      }
+    },
+    "scores": {
+      "originality": 18,
+      "suspense": 23,
+      "charactersEnding": 14,
+      "language": 10,
+      "seo": 9,
+      "visual": 7,
+      "technical": 10
+    }
+  }
+}

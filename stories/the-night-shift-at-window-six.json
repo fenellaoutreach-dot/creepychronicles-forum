@@ -1,0 +1,79 @@
+{
+  "id": 21,
+  "title": "The Night Shift at Window Six",
+  "category": "Psychological Horror",
+  "dread": 4,
+  "midnight": false,
+  "summary": "A New Zealand railway lost-property clerk receives claim forms for things she has not lost, until someone begins claiming parts of her identity.",
+  "paragraphs": [
+    "Window six had been sealed for seventeen years. On my first night covering the lost-property office, a customer knocked on it from the other side. I went to explain that the window was closed, but the customer slid a claim form through the slot. The form described the keys in my own pocket.",
+    "I was working at a railway station in the lower North Island of New Zealand. The building was old enough to have a row of timber service windows, though most passengers used machines by the entrance. The lost-property office occupied the far end of the hall. After the final train, my colleague would lock the public doors while I recorded the items collected that day.",
+    "The manager, Hemi, had shown me the routine before leaving. Keys and wallets went into a locked cabinet. Bags were tagged and stored on shelves. Every claim required a description of the object and a signature. Window six was not part of the routine. It had been covered with a wooden panel from the public side, and the metal slot had been painted shut. I was told it was left over from an earlier layout.",
+    "The paper that came through it was yellow and soft at the edges. It contained my full name, the date and a description of three keys on a blue plastic ring. The final line read: Item not yet lost. I checked my pocket. The ring was there. When I tried the handle of the old window, the panel did not move. I could see nothing through the glass except my own reflection.",
+    "I called the security guard. He checked the empty hall and looked at the panel from the other side. He showed me the screws holding it in place. There was no opening. He suggested that one of the staff had played a trick on me and went back to his patrol. I put the form in an envelope and continued working.",
+    "An hour later another form arrived. This one described a grey scarf belonging to a woman named Ruth. It said the scarf would be lost at 6:42 the following morning. I entered the details in a private note, not in the official system. The next afternoon a cleaner brought in a grey scarf. The name stitched into its label was Ruth. The cleaner had found it beside a bench just after the morning rush.",
+    "I told Hemi what had happened. He listened, then asked me not to accept any claims from window six. In the old cabinet he found a ledger from the year the window had been closed. Several pages were filled with descriptions of items received before they were lost. At first they were ordinary things. Then the descriptions changed. A wedding ring with no finger. A photograph with a person missing. A voice belonging to a man who had forgotten his own name.",
+    "Hemi said the previous clerk had treated those forms as real claims. He had begun handing over whatever the ledger requested. One night the clerk signed a form that listed a passenger's last memory of home. He was found the next morning with no recollection of the station, his job or his family. He was alive, but the people he loved had become strangers to him. Window six was boarded up after that.",
+    "I wanted to transfer to another shift. Hemi offered to take my place, but his daughter was ill and he needed to be home. I agreed to finish the week. I decided that the safest thing was to leave the window alone and keep the office door open until security returned.",
+    "On Friday, just after midnight, a form slid through the slot. The description read: A woman's voice, aged twenty-eight, last used to call her sister. My sister had been visiting me that evening. She had phoned to say she was safely home. I was twenty-eight. Below the description was a signature that looked like mine, except that the last letter had been written backwards.",
+    "I took my phone out and called her. She answered. I tried to say hello, and no sound came from my mouth. I could hear her asking whether the connection had failed. I put the phone down and typed a message. Then I heard my own voice coming through window six, saying the words I had intended to say.",
+    "The glass had become clear. Behind it stood a woman wearing my uniform. Her hair was tied the way I tied mine, with one loose strand beside her ear. She smiled. On the desk in front of her was a row of claim forms, each describing a different part of my life. My keys. My voice. My earliest memory. My name. She placed a stamp on the last form and reached towards the slot.",
+    "I understood that it was not trying to steal my belongings. It was assembling a replacement for me, one claim at a time. The forms had been written before the losses because the window was deciding what would be lost. I remembered Hemi's instruction: no claim could be completed without an accurate description and a signature.",
+    "I took the ledger and found the first form, the one for my keys. I crossed out the description and wrote that the item was still in my possession. I did the same with the form for my voice. Then I signed both with my real signature. The woman behind the glass stopped smiling. Her lips moved, but this time no sound came from either side of the window.",
+    "She pushed a new form through the slot. It was blank. I wrote a description of an obsolete service window, including the painted slot, the broken handle and the wooden panel on the public side. Under claimant, I wrote: No valid claimant. Under disposition, I wrote: Returned to storage. I signed it and placed it on the desk, not through the slot.",
+    "The glass darkened. My phone rang. When I answered, my sister heard me. I could speak again. Security found me sitting on the floor beside the desk, holding the ledger with both hands. The old window was sealed exactly as it had been before. Hemi arrived early and we locked the forms in the office safe. We reported the damaged slot and asked maintenance to inspect it. I transferred to a day shift.",
+    "Months later I found a small parcel on the shelf of a different lost-property office. It contained a blue key ring with three keys. There was no claim form. I recognised the ring immediately. I checked my pocket, and mine was still there. The parcel's label had a photograph attached: a woman wearing my uniform, standing in front of a railway station I had never visited.",
+    "On the back of the photograph she had written, in my handwriting, that she would be claiming her name next Tuesday."
+  ],
+  "image": {
+    "src": "/story-images/the-night-shift-at-window-six.webp",
+    "alt": "An old service window marked six in an empty green-lit railway hall with a shadow behind the glass.",
+    "rights": "Original commissioned-for-this-post digital illustration created for Creepy Chronicles; no external image assets used.",
+    "width": 1200,
+    "height": 675
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "NZ",
+    "primaryKeyword": "night shift horror story",
+    "secondaryKeywords": [
+      "railway station horror fiction",
+      "psychological horror story"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Heritage New Zealand documentation of railway station service offices and ticket sales informs the setting. Imagined station, no real incident. Compared Someone in the Mirror, The Empty Platform and The Keeper of Borrowed Hours; bureaucratic claim forms drive a different identity-loss plot. https://www.heritage.org.nz/list-details/1452/Listing; descriptive search-intent phrase, no volume claimed."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "Chronology of the scarf and keys, signature, voice loss, form-based countermeasure and identity threat checked. Full individual proofread; 1150 words, original English fiction, no graphic gore. Fiction label outside narrative."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Candidate output audit checked 23 stories and 38 sitemap URLs: unique title and description, H1, canonical, CreativeWork schema, OG image, discovery in homepage and category, three related stories and indexability. Existing 33 URLs preserved; search volume not claimed."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original 1200×675 stylized illustration, inspected contact sheet; WebP 5690 bytes, responsive aspect, no graphic gore, accurate alt and rights. Browser screenshots checked; actual image SHA-256 066217593e77139b463ad3307ed2b369c2df3533b2586645a2fa45cf416dcf0d."
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Actual Chromium offline preview of exact page SHA-256 9f29fce94f5f5ecd26c26a0b18884efc5aa4ec7bbbff6ac79ef186514d87c6b0; 8/8 tests passed, direct desktop 1440/1200/1024/800 and mobile 390/320, consent accept/reject, full paragraph count, visible image, 1 H1, 3 related stories, no horizontal overflow/page errors; mock ad requests only, no actual impressions. Desktop/mobile screenshots inspected."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Candidate output audit passed; byte-for-byte SHA-256 match to the 8-case Chromium preview, image digest matched. Existing 33 sitemap URLs and ad frames retained. Strict auditSources plus auditOutput required and rerun before main update; live verification separate."
+      }
+    },
+    "scores": {
+      "originality": 18,
+      "suspense": 23,
+      "charactersEnding": 14,
+      "language": 10,
+      "seo": 9,
+      "visual": 7,
+      "technical": 10
+    }
+  }
+}
