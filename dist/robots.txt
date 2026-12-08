@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://creepychronicles.forum/sitemap.xml

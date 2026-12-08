@@ -1,0 +1,56 @@
+[
+  [
+    "Ghost Stories",
+    "ghost-stories",
+    2,
+    "Enter the haunt"
+  ],
+  [
+    "Haunted Places",
+    "haunted-places",
+    2,
+    "Enter the house"
+  ],
+  [
+    "Folk Horror",
+    "folk-horror",
+    2,
+    "Into the woods"
+  ],
+  [
+    "Paranormal",
+    "paranormal",
+    2,
+    "The unexplained"
+  ],
+  [
+    "Urban Legends",
+    "urban-legends",
+    2,
+    "After the last train"
+  ],
+  [
+    "Psychological Horror",
+    "psychological-horror",
+    3,
+    "Face the unknown"
+  ],
+  [
+    "Creepypasta",
+    "creepypasta",
+    1,
+    "Follow the light"
+  ],
+  [
+    "Time Slips",
+    "time-slips",
+    0,
+    "Borrow an hour"
+  ],
+  [
+    "Midnight Collection",
+    "collections/the-midnight-collection",
+    5,
+    "Open the collection"
+  ]
+]

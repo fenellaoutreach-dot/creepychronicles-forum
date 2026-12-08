@@ -1,0 +1,12 @@
+{
+  "id": 10,
+  "title": "The Empty Platform",
+  "category": "Urban Legends",
+  "dread": 2,
+  "midnight": false,
+  "paragraphs": [
+    "Platform 9 is closed after midnight. The cleaners say the benches are warm every morning, as if someone waited all night.",
+    "I left a coin on the middle bench to prove them wrong. At dawn it was gone. In its place was a ticket to a station that does not exist.",
+    "One way. It had my name on it."
+  ]
+}
