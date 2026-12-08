@@ -7,15 +7,25 @@
 <button type="button" data-ad-reset hidden style="padding:8px;border:1px solid #a79a7c;background:#221e19;color:#fff;cursor:pointer;font:inherit">Change ad choice</button>
 </div>
 <div id="container-ec6622b090be62bbf75c4ce8397515d5" style="max-width:100%;overflow:hidden"></div>
+<div data-cc-desktop style="display:none;width:728px;max-width:none;height:90px;position:relative;left:50%;transform:translateX(-50%);margin:20px 0 8px"></div>
 <script data-cfasync="false">
 (function(){
  const root=document.currentScript.closest('[data-cc-ad]'),allow=root.querySelector('[data-ad-allow]'),deny=root.querySelector('[data-ad-deny]'),reset=root.querySelector('[data-ad-reset]'),message=root.querySelector('[data-ad-message]'),key='cc-ad-consent-v1';
- let loaded=false,choice=null;
+ let loaded=false,choice=null,desktopLoaded=false,allowed=false;
+ const desktop=root.querySelector('[data-cc-desktop]'), wide=matchMedia('(min-width: 800px)');
+ function desktopBanner(){
+  desktop.style.display=allowed&&wide.matches?'block':'none';
+  if(!allowed||!wide.matches||desktopLoaded)return;
+  desktopLoaded=true;
+  const frame=document.createElement('iframe');frame.title='Advertisement';frame.width='728';frame.height='90';frame.style.cssText='display:block;border:0;width:728px;height:90px';frame.setAttribute('sandbox','allow-scripts allow-popups allow-popups-to-escape-sandbox');frame.srcdoc='<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0;overflow:hidden}</style></head><body><scr'+'ipt>window.atOptions={key:"cda193620521686a81af77a6ac67f8aa",format:"iframe",height:90,width:728,params:{}};<\/scr'+'ipt><scr'+'ipt data-cfasync="false" src="https://bauval.org/22/cda193620521686a81af77a6ac67f8aa"><\/scr'+'ipt></body></html>';desktop.appendChild(frame);
+ }
+ wide.addEventListener('change',desktopBanner);
  try{choice=localStorage.getItem(key)}catch(e){}
  const gpc=navigator.globalPrivacyControl===true;
  function save(v){try{localStorage.setItem(key,v)}catch(e){}}
  function show(v){
   if(gpc)v='no';
+  allowed=v==='yes';desktopBanner();
   allow.hidden=v!==null;deny.hidden=v!==null;reset.hidden=v===null||gpc;message.hidden=v!==null;
   if(v==='yes'&&!loaded){
    loaded=true;
