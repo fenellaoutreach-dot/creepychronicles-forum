@@ -27,14 +27,14 @@
   desktop.style.display=allowed&&!listing&&wide.matches?'block':'none';
   if(!allowed||listing||!wide.matches||desktopLoaded)return;
   desktopLoaded=true;
-  const frame=document.createElement('iframe');frame.title='Advertisement';frame.width='728';frame.height='90';frame.style.cssText='display:block;border:0;width:728px;height:90px';frame.setAttribute('sandbox','allow-scripts allow-popups allow-popups-to-escape-sandbox');frame.referrerPolicy='strict-origin-when-cross-origin';frame.src='/ad-frames/728x90/';desktop.appendChild(frame);
+  const frame=document.createElement('iframe');frame.title='Advertisement';frame.width='728';frame.height='90';frame.style.cssText='display:block;border:0;width:728px;height:90px';frame.setAttribute('sandbox','allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox');frame.referrerPolicy='strict-origin-when-cross-origin';frame.src='/ad-frames/728x90/';desktop.appendChild(frame);
  }
  const mobile=(inline||root).querySelector('[data-cc-mobile]'), compact=matchMedia('(min-width: 320px) and (max-width: 799px)');
  function mobileBanner(){
   mobile.style.display=allowed&&!listing&&compact.matches?'block':'none';
   if(!allowed||listing||!compact.matches||mobileLoaded)return;
   mobileLoaded=true;
-  const frame=document.createElement('iframe');frame.title='Advertisement';frame.width='300';frame.height='250';frame.style.cssText='display:block;border:0;width:300px;height:250px';frame.setAttribute('sandbox','allow-scripts allow-popups allow-popups-to-escape-sandbox');frame.referrerPolicy='strict-origin-when-cross-origin';frame.src='/ad-frames/300x250/';mobile.appendChild(frame);
+  const frame=document.createElement('iframe');frame.title='Advertisement';frame.width='300';frame.height='250';frame.style.cssText='display:block;border:0;width:300px;height:250px';frame.setAttribute('sandbox','allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox');frame.referrerPolicy='strict-origin-when-cross-origin';frame.src='/ad-frames/300x250/';mobile.appendChild(frame);
  }
  const article=document.querySelector('main > article'), reader=article&&article.parentElement, large=matchMedia('(min-width: 1200px)');
  let side=null;
@@ -51,7 +51,7 @@
   side.style.display=allowed&&large.matches?'block':'none';
   if(!allowed||!large.matches||sideLoaded)return;
   sideLoaded=true;
-  const frame=document.createElement('iframe');frame.title='Sidebar advertisement';frame.width='160';frame.height='600';frame.style.cssText='display:block;border:0;width:160px;height:600px';frame.setAttribute('sandbox','allow-scripts allow-popups allow-popups-to-escape-sandbox');frame.referrerPolicy='strict-origin-when-cross-origin';frame.src='/ad-frames/160x600/';side.appendChild(frame);
+  const frame=document.createElement('iframe');frame.title='Sidebar advertisement';frame.width='160';frame.height='600';frame.style.cssText='display:block;border:0;width:160px;height:600px';frame.setAttribute('sandbox','allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox');frame.referrerPolicy='strict-origin-when-cross-origin';frame.src='/ad-frames/160x600/';side.appendChild(frame);
  }
  large.addEventListener('change',sidebarBanner);
  wide.addEventListener('change',desktopBanner);
