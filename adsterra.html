@@ -11,13 +11,14 @@
 <script data-cfasync="false">
 (function(){
  const root=document.currentScript.closest('[data-cc-ad]'),allow=root.querySelector('[data-ad-allow]'),deny=root.querySelector('[data-ad-deny]'),reset=root.querySelector('[data-ad-reset]'),message=root.querySelector('[data-ad-message]'),key='cc-ad-consent-v1';
- let loaded=false,choice=null,desktopLoaded=false,mobileLoaded=false,sideLoaded=false,allowed=false,direct=false,interacted=false;
+ let loaded=false,choice=null,desktopLoaded=false,mobileLoaded=false,sideLoaded=false,allowed=false,direct=false;
+ const outer=root.closest('aside');if(outer)outer.hidden=true;
  const listing=!!root.closest('[data-cc-listing]');
- const inline=document.querySelector('[data-cc-inline]');
+ const inline=document.querySelector('[data-cc-inline]');if(inline)inline.hidden=true;
  const desktop=root.querySelector('[data-cc-desktop]'), wide=matchMedia('(min-width: 800px)');
  if(inline){
   inline.appendChild(message);
-  inline.appendChild(allow.parentElement);
+  // Keep the ad preferences control at the bottom of the page.
   inline.appendChild(desktop);
   inline.appendChild(root.querySelector('[data-cc-mobile]'));
  }
@@ -60,24 +61,23 @@
  function show(v){
   if(gpc)v='no';
   allowed=v==='yes';desktopBanner();mobileBanner();sidebarBanner();
-  if(inline){inline.querySelector('[data-inline-label]').hidden=!allowed;inline.hidden=gpc;}
-  allow.hidden=v!==null;deny.hidden=v!==null;reset.hidden=v===null||gpc;message.hidden=v!==null&&!(direct&&v==='yes');
-  reset.textContent=v==='yes'?'Turn off ads':'Change ad choice';
+  if(outer)outer.hidden=!allowed&&!direct;
+  if(inline){inline.querySelector('[data-inline-label]').hidden=!allowed;inline.hidden=!allowed;}
+  allow.hidden=true;deny.hidden=true;reset.hidden=!direct||gpc;message.hidden=!direct||!allowed;
+  reset.textContent=v==='yes'?'Turn off ads':'Enable ads';
   if(direct&&v==='yes'){message.innerHTML='Advertising supports this free fiction archive. Ad partners may use cookies and device information. <a href="/privacy/" style="color:inherit;text-decoration:underline">Privacy details</a>. You can turn off ads below.';}
   if(v==='yes'&&!loaded){
    loaded=true;
    const s=document.createElement('script');s.async=true;s.setAttribute('data-cfasync','false');s.setAttribute('fetchpriority','low');s.src='https://bauval.org/21/ec6622b090be62bbf75c4ce8397515d5';root.appendChild(s);
   }
  }
- allow.addEventListener('click',function(){interacted=true;if(!gpc){save('yes');show('yes')}});
- deny.addEventListener('click',function(){interacted=true;save('no');show('no')});
- reset.addEventListener('click',function(){interacted=true;if(allowed||loaded){save('no');location.reload()}else{direct=false;show(null)}});
- if(gpc||choice==='yes'||choice==='no'){show(gpc?'no':choice)}
+ reset.addEventListener('click',function(){if(!direct||gpc)return;if(allowed){save('no');location.reload()}else{save('yes');location.reload()}});
+ if(gpc){show('no')}
  else{
   fetch('/api/ad-mode',{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(3500)})
    .then(r=>{if(!r.ok||!(r.headers.get('content-type')||'').includes('application/json'))throw Error('ad mode unavailable');return r.json()})
-   .then(data=>{if(interacted)return;direct=data&&data.mode==='direct';show(direct?'yes':null)})
-   .catch(()=>{if(!interacted)show(null)});
+   .then(data=>{direct=data&&data.mode==='direct';show(direct&&choice!=='no'?'yes':'no')})
+   .catch(()=>{direct=false;show('no')});
  }
 })();
 </script>
