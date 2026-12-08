@@ -1,0 +1,84 @@
+{
+  "id": 28,
+  "title": "The Thirteenth Leaf",
+  "category": "Folk Horror",
+  "dread": 4,
+  "midnight": false,
+  "summary": "A clock repairer’s inherited family ritual leaves one hour for the dead, until her cousin winds a clock that should never run again.",
+  "paragraphs": [
+    "The cuckoo clock in my aunt's workshop had thirteen painted leaves around its dial. The thirteenth leaf was smaller than the others, tucked beneath the little wooden bird. My aunt had told me never to repaint it. When I asked her why, she said it wasn't a leaf at all. It was a door.",
+    "I remembered that conversation when I came to help clear the workshop after her death. She had repaired clocks in a little town in the Swiss Jura for more than forty years. Her workbench was narrow and immaculate, with drawers of screws, springs and tiny brass wheels. Her customers had already collected the things she had been repairing. The clocks that remained belonged to her.",
+    "My cousin Stefan was helping me catalogue them. He was an accountant and had little patience for the family stories about the workshop. He said his mother had always been eccentric. Every clock in the room showed a slightly different time, which he found irritating. He wanted to set them all correctly before we photographed them for sale.",
+    "I asked him not to touch the cuckoo clock. It hung above the workbench, with its weights drawn up and its hands pointing at eleven minutes past four. I remembered hearing it strike when I was a child. The little bird would come out, make its call and disappear again. At the end of each hour my aunt would touch the thirteenth leaf with the tip of her finger. She told me our family had a custom of leaving one clock unwound on the evening after a funeral. The empty hour was for the dead to spend as they pleased. I had always thought it a gentle superstition, peculiar to our family.",
+    "Stefan rolled his eyes, then went to make coffee. I found a folded piece of paper behind the clock. On it my aunt had written a list of dates and times. The last entry was the morning she died. Beneath it, in shaky handwriting, she had added: I have paid for all of mine. Do not wind it for someone else.",
+    "I put the paper in my pocket. When Stefan returned, he was carrying two cups. I showed him the note. He was silent for a while, then said that his mother had been very ill towards the end. He did not want me turning her final days into a mystery.",
+    "We agreed to leave that clock alone. But when I came back from lunch, I found Stefan holding one of its weights. He had pulled the chain down without thinking. He looked embarrassed when he saw me, as if he had been caught breaking something valuable.",
+    "The hands began to move. The clock struck once, although it was nearly half past two. A little wooden bird emerged from the door above the dial. It turned its head towards Stefan, opened its beak, and a woman's voice said, \"You're late.\"",
+    "Stefan dropped the weight. The bird disappeared.",
+    "A few minutes later he answered a telephone call from his daughter. She was standing outside the workshop, he said. He went to the front door. Nobody was there. He called her back, and this time she answered from her flat, several towns away. She had no idea what he was talking about.",
+    "We looked at the clock. It was showing eleven minutes past four again. The small painted leaf had opened a little, revealing a patch of darkness behind the wood.",
+    "Stefan wanted to take it apart. I said we should photograph it first and ask another clock repairer to inspect it. While I was taking the pictures, I noticed a number scratched beneath the leaf: 13. Below it were three smaller numbers. They matched the last three times on my aunt's list.",
+    "There was a notebook in the workbench drawer. Its early pages contained ordinary repairs. The later ones described the clock. My aunt had discovered that she could make it repeat an hour from her own life. Each repeat had a cost: an hour elsewhere, taken from a day when she would otherwise have been awake. She had stopped using it after missing the beginning of Stefan's first school concert. Near the end of her life she had begun winding it again.",
+    "I read the last page aloud. She had wound it for herself, one final time, hoping to revisit the afternoon when her husband had come home from the hospital. She had never asked it to change anything. She only wanted to see him walk through the door. She had written that the clock had started taking hours from other people instead, and she had spent her last weeks returning them.",
+    "The clock gave a little click. The thirteenth leaf opened wider. I could see the workshop through it, but the workbench was new, and a woman with dark hair was sitting beside it. My aunt looked up. Behind her stood Stefan as a boy, holding a model train.",
+    "Stefan whispered, \"Mum.\"",
+    "I caught his hand before he touched the opening. He was crying. I understood why. But the boy in the workshop was not moving. Neither was my aunt. They were waiting, like actors who could not begin until someone paid for the scene.",
+    "I showed Stefan the list of dates. The last line had a tiny tick beside every time except one. We compared it with the clock's dial. Four eleven. It was the only hour that had not been marked as returned.",
+    "We did not wind the clock again. Instead we lowered the weights carefully, under guidance from a local repairer, and placed the mechanism in a padded box. The hands stopped. The leaf closed. Stefan called his daughter again. She was safe, and she remembered their entire conversation. We donated the ordinary clocks to a museum collection, but kept this one out of public display.",
+    "I thought the missing hour had been returned. Then Stefan found an old photograph of himself at a school concert. The empty chair beside his father was still there. But his mother was standing at the edge of the photograph, watching him from behind the curtain. In the picture she had a hand against the wall, as though someone had opened a tiny door there.",
+    "Stefan keeps the photograph on his desk. I have asked him to leave the clock alone. He promises he will.",
+    "Last night he sent me a message at four eleven in the morning. It contained a photograph of the workbench, freshly painted, with a pot of coffee and two cups. Underneath it he had written, \"She’s making enough for three this time.\"",
+    "I did not reply. I opened the old notebook and began looking for the hours my aunt had given back. If my cousin can be persuaded to leave one of them empty, perhaps she will finally be allowed to rest."
+  ],
+  "image": {
+    "src": "/story-images/the-thirteenth-leaf.webp",
+    "alt": "A carved wooden clock with an open dark bird door and golden leaves around the dial.",
+    "rights": "Original commissioned-for-this-post digital illustration created for Creepy Chronicles; no external image assets used.",
+    "width": 1200,
+    "height": 675
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "CH",
+    "primaryKeyword": "cursed clock folk horror",
+    "secondaryKeywords": [
+      "Swiss clock horror fiction",
+      "family ritual horror story"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Swiss museums directory confirms clock and mechanical instrument museum tradition; family ritual and workshop invented, not claimed as authentic Swiss custom. Compared The Keeper of Borrowed Hours and The Bell Under the Snow; unwound funeral hour and inherited clock debt create a distinct family ritual. https://www.museums.ch/de/museumsbesuch/museen/museen/museum-fuer-uhren-und-mechanische-musikinstrumente-2197.html; descriptive search-intent phrase, no volume claimed."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "Thirteenth leaf, note, clock debt and missed school concert reviewed; added the invented family custom and revised the final dilemma. No claims of real folklore. Full individual proofread; 1146 words, original English fiction, no graphic gore. Fiction label outside narrative."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Exact existing build generated 46 unique sitemap URLs and 31 stories; canonical, one H1, title/description uniqueness, CreativeWork JSON-LD, Open Graph image, home/category discovery, RSS and three related links passed the output audit. Descriptive keyword selected without a search-volume claim."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original 1200×675 stylized illustration, inspected contact sheet; WebP 9600 bytes, responsive aspect, no graphic gore, accurate alt and rights. Browser screenshots checked; actual image SHA-256 40d5af59fdd4320307fc7f24ef254a4956df74b23c31f2d36897f0f93eb6a365."
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Actual Chromium offline preview of exact page SHA-256 7b137de73a923a376e8254a161916e3082d24e4c3feab9cd831432af37b3dca2; 8/8 tests passed, direct desktop 1440/1200/1024/800 and mobile 390/320, consent accept/reject, full paragraph count, visible image, 1 H1, 3 related stories, no horizontal overflow/page errors; mock ad requests only, no actual impressions. Desktop/mobile screenshots inspected."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Full existing 23-story baseline and 31-story candidate built with exact repository build and audit logic; all generated URLs preserved, strict final source and output checks required before main update; candidate HTML SHA-256 matches actual offline Chromium preview, images match verified binary hashes. Production live verification remains separate."
+      }
+    },
+    "scores": {
+      "originality": 18,
+      "suspense": 23,
+      "charactersEnding": 14,
+      "language": 10,
+      "seo": 9,
+      "visual": 7,
+      "technical": 10
+    }
+  }
+}

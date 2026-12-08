@@ -1,0 +1,82 @@
+{
+  "id": 29,
+  "title": "The Ferry That Never Docked",
+  "category": "Urban Legends",
+  "dread": 4,
+  "midnight": true,
+  "summary": "A Norwegian ferry worker receives an impossible paper ticket and sees a duplicate vessel drawing passengers toward journeys they once missed.",
+  "paragraphs": [
+    "The first passenger to board the ferry that night handed me a paper ticket with a hole punched through the date. There was nothing unusual about his coat or his face. What disturbed me was the photograph on the ticket. It showed our ferry lying at the bottom of the fjord, with all its lights on.",
+    "I worked on a small passenger and vehicle ferry in western Norway. The route connected two communities on opposite shores of a narrow fjord. Our final crossing was usually quiet: a few cars, a delivery van, perhaps a person returning from an evening shift. We knew many of the passengers by sight. On a winter night the mountains disappeared into darkness above us, and the lights on the far shore seemed to float without land beneath them.",
+    "The man with the paper ticket was not someone I recognised. I explained that we did not use tickets like that anymore. He apologised and asked whether he could wait in the lounge while I checked with the other crew members. I told him to wait on the shore. He nodded and stepped away.",
+    "When we prepared to depart, I saw him sitting in the lounge.",
+    "I asked the captain to check the passenger count. We had recorded seventeen people and the count was still seventeen, but I could see eighteen faces in the lounge and on deck. The captain took the matter seriously. He asked me to recount, then held the vessel at the quay while we resolved the discrepancy.",
+    "I went through the lounge one seat at a time. The unfamiliar man had disappeared. In his place lay the paper ticket. I put it in an envelope and wrote down where I had found it. When I counted again, the number was correct. After confirming conditions and the manifest, the captain made the crossing.",
+    "Halfway across the fjord the lights in the lounge flickered. Through the windows I saw an identical ferry moving beside us. Its deck was empty. The vessel was travelling in precisely the same direction and at precisely the same speed, but the water beneath it was perfectly smooth. I could see the hull stretching down into the black water much farther than it should have done.",
+    "The captain could not see it from the bridge. Neither could my colleague. The passenger beside me, an elderly woman named Ingrid, turned her head towards the window and said, \"That's the one I missed.\"",
+    "I asked her what she meant. She told me that when she was young, an old ferry on this route had been replaced. She remembered its last day because her brother had promised to come home on it. He had missed the sailing, phoned from the other shore and arrived the next morning instead. There had been no accident. The old vessel had simply been taken out of service.",
+    "The ferry beside us had the same windows as the one in the photograph on the ticket. Ingrid described its old lounge, the faded blue seats, and the little shelf where someone used to leave a newspaper. I looked at the paper ticket again. The photograph no longer showed an empty deck. A woman was standing at the rail, looking back at us.",
+    "It was Ingrid, much younger.",
+    "She rose from her seat. I asked her to remain inside. Her eyes were fixed on the other ferry. She said her brother was waiting for her and she had promised not to miss the crossing again. I reminded her that he had arrived safely the next morning, according to her own story. She looked confused. The memory had begun changing as she spoke.",
+    "I called another crew member to stay with her. The captain was already aware of the strange passenger count, and we followed his instructions to keep the lounge calm. The shape outside the window drew closer. Its lights were the same colour as ours, but I noticed that they did not illuminate the water. They seemed to hang inside it.",
+    "The paper ticket was warm inside the envelope. Beneath the punched-out date, a line had appeared: VALID FOR ONE RETURN. Under it was Ingrid's name.",
+    "I wondered whether the ticket was trying to make a memory into a missed journey. Ingrid had not actually lost her brother that evening. Something had taken an ordinary regret and enlarged it until she believed there was a life she needed to recover. I asked her to tell me what he had brought her when he arrived the following morning.",
+    "She frowned. Then she smiled. He had brought a loaf of bread and a ridiculous pair of woollen socks. She had teased him about the colour for years. She told the story twice, each time with more details. The other ferry fell a little behind.",
+    "When we approached the far shore, I could see the outline of its empty wheelhouse. The younger Ingrid was gone. The unidentified man stood in the lounge instead, holding a paper ticket up to the glass. I could see that his face was changing. For a moment it resembled my father's, although my father was alive and lived far from the fjord.",
+    "Our ferry reached the quay. We completed the passenger checks, reported what had happened, and made sure Ingrid was collected by her family. The envelope containing the ticket was stored with the incident report. None of the crew found another ticket like it during the following weeks.",
+    "I have not told Ingrid's family the strangest part. The photograph in the ticket changed once more before I handed it over. It showed the old lounge, blue seats and all, with several people sitting in the dark. Each of them was holding something: a loaf of bread, a letter, a photograph, a pair of socks. The things they had missed.",
+    "At the very back of the lounge sat the unidentified man. He was looking straight at the camera. In his hand was a ticket with my name printed on it.",
+    "I no longer work the last crossing. But when I look across the fjord from my kitchen, there are evenings when two sets of navigation lights move between the shores. One of them never reaches the other side."
+  ],
+  "image": {
+    "src": "/story-images/the-ferry-that-never-docked.webp",
+    "alt": "Two passenger ferries crossing dark water between shadowy Norwegian mountains.",
+    "rights": "Original commissioned-for-this-post digital illustration created for Creepy Chronicles; no external image assets used.",
+    "width": 1200,
+    "height": 675
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "NO",
+    "primaryKeyword": "ghost ferry urban legend",
+    "secondaryKeywords": [
+      "Norway fjord horror story",
+      "haunted ferry fiction"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Visit Norway describes fjord ferries and coastal boat transport. Imagined route, vessel and legend. Compared The Last Train Home and The Snowplow That Never Passed; this ferry tempts living passengers with false regret, not a journey to a dead relative. https://www.visitnorway.com/plan-your-trip/getting-around/by-boat/; descriptive search-intent phrase, no volume claimed."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "Manifest discrepancy, actual uneventful old crossing, memory anchoring and arrival reviewed; passenger stays safe, ticket reveals ongoing legend. Full individual proofread; 1040 words, original English fiction, no graphic gore. Fiction label outside narrative."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Exact existing build generated 46 unique sitemap URLs and 31 stories; canonical, one H1, title/description uniqueness, CreativeWork JSON-LD, Open Graph image, home/category discovery, RSS and three related links passed the output audit. Descriptive keyword selected without a search-volume claim."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original 1200×675 stylized illustration, inspected contact sheet; WebP 4988 bytes, responsive aspect, no graphic gore, accurate alt and rights. Browser screenshots checked; actual image SHA-256 2fa22866b1cfe3c1fa41441784ef7b83f4ae5a6cd256a03b7b964f2f28a410d3."
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Actual Chromium offline preview of exact page SHA-256 dd92a89cef0dfe12c293ac4efc2871dd3e11c364da5ed0f3afffe4df5d886488; 8/8 tests passed, direct desktop 1440/1200/1024/800 and mobile 390/320, consent accept/reject, full paragraph count, visible image, 1 H1, 3 related stories, no horizontal overflow/page errors; mock ad requests only, no actual impressions. Desktop/mobile screenshots inspected."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Full existing 23-story baseline and 31-story candidate built with exact repository build and audit logic; all generated URLs preserved, strict final source and output checks required before main update; candidate HTML SHA-256 matches actual offline Chromium preview, images match verified binary hashes. Production live verification remains separate."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 22,
+      "charactersEnding": 14,
+      "language": 10,
+      "seo": 9,
+      "visual": 7,
+      "technical": 10
+    }
+  }
+}

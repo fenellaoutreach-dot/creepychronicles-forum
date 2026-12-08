@@ -1,0 +1,84 @@
+{
+  "id": 30,
+  "title": "The Courtyard Letter",
+  "category": "Psychological Horror",
+  "dread": 4,
+  "midnight": false,
+  "summary": "A Berlin tenant receives a mysterious letter about her courtyard, then a video records twelve minutes of her life she cannot remember.",
+  "paragraphs": [
+    "On the first Monday of February, the tenants of number forty-three received a letter asking them to stop using the courtyard after dark. It was typed on thin grey paper, signed by the property manager, and delivered in envelopes that smelled faintly of damp plaster. Lena received hers at breakfast. She read it, folded it and put it under her coffee cup.",
+    "She had moved into the Berlin apartment six months earlier. The building was arranged around a narrow paved courtyard, with several entrances and rows of windows facing one another. In summer people left bicycles against the walls and talked while watering plants. In winter the space was mostly empty. Lena liked to sit by her window and watch the little squares of light appear when the neighbours returned from work.",
+    "The letter did not say why the courtyard should be avoided. It gave no dates for repairs and no telephone number for questions. Lena emailed the property manager, who replied that he had sent no such letter. He asked her to forward a photograph of it. When she went to retrieve the paper, she discovered the signature had disappeared.",
+    "She decided it was a prank. Her neighbour, Markus, had received an identical letter. He was annoyed rather than frightened. He went downstairs that evening and stood beside his bicycle for several minutes, looking up at the windows.",
+    "Nothing happened until Lena turned off her kitchen light.",
+    "Markus looked directly at her window. He waved. Lena waved back, then remembered he could not see her properly in the dark. He continued waving, his expression fixed in a polite smile. After a while he stopped, picked up his bicycle and went inside.",
+    "The next day Markus could not remember going downstairs. He had found his bicycle in the corridor outside his apartment, but he insisted he had left it in the courtyard. Lena showed him the short video she had taken from her window. The screen showed him standing in the courtyard, alone, looking up. But the video lasted twelve minutes. Lena had been at the window for less than one.",
+    "They watched the recording together. At the three-minute mark, Markus lowered his hand. A light came on in a window on the ground floor. At five minutes another window lit up. One by one the windows illuminated, forming a pattern that moved upwards around the courtyard. At the end of the recording, only Lena's window remained dark.",
+    "In the bottom corner of the frame, someone stepped out of her entrance. It was Lena, wearing the same clothes she had been wearing when she filmed the video. She crossed the courtyard and entered the opposite stairwell.",
+    "She remembered none of it.",
+    "Markus suggested the two of them talk to the building's caretaker. They found her in a little room beside the main entrance, repairing a broken lock. She listened carefully, then asked whether Lena had lived in the apartment long enough to know every sound it made. Lena thought the question strange. The caretaker explained that in older buildings, sounds travelled through pipes and shafts. The tenants often mistook someone else's footsteps for their own.",
+    "\"And sometimes,\" she said, \"they mistake someone else's life for their own.\"",
+    "She had a folder containing photographs of the courtyard, taken when each apartment changed tenants. She showed Lena a picture of her kitchen from twenty years earlier. The furniture was different, but on the table stood Lena's coffee cup. It had a little chip in the rim, which Lena had made only a few weeks before.",
+    "In another photograph the cup sat beside a half-written letter. Lena could make out the first words: Dear tenants, please do not use the courtyard after dark.",
+    "The caretaker refused to speculate. She said she had learned to keep a written record of things that happened in the building. People who tried to explain them often became convinced their neighbours were spying on them, or that strangers were replacing their family. She advised Lena and Markus to stay with friends for a few days and speak to someone they trusted. They agreed.",
+    "That evening Lena packed a bag. Before she left she heard someone knock on the wall beside her bed. Three knocks, a pause, then three more. Her phone rang. It was Markus, calling from his apartment. He had heard the same sound. They went downstairs together and found the caretaker waiting at the entrance.",
+    "The courtyard was dark. Across from them a window opened. A voice called Lena's name. It sounded like her own voice, but older. Lena did not answer. She kept walking until they reached the pavement outside the building. The caretaker closed the entrance door behind them.",
+    "They stayed separately with friends. Lena slept badly for several nights, then began to feel better. She spoke with a doctor about the unexplained memory lapses and arranged to return to the apartment only with someone accompanying her. The manager had the lighting and locks checked. Nobody found an explanation for the letter. The caretaker's photographs remained in her folder.",
+    "Lena moved out a month later. On the day she collected the last box, she stood at her kitchen window for the final time. The courtyard below was bright with afternoon sun. A bicycle leaned against the wall, a child was drawing with chalk, and two neighbours were discussing the weather. It looked entirely ordinary.",
+    "She took a photograph to remember the view. When she examined it later, she saw that every window reflected the same room. It was her kitchen, with her coffee cup on the table. In each reflection someone was seated at the table, writing a letter.",
+    "Lena deleted the photograph. She did not return to the building.",
+    "In her new apartment she keeps the curtains closed at night. Last week a neighbour knocked to introduce himself. He was friendly, carrying a plant as a housewarming gift. As he left, he asked whether she had received the letter about the courtyard.",
+    "Her new building does not have a courtyard."
+  ],
+  "image": {
+    "src": "/story-images/the-courtyard-letter.webp",
+    "alt": "A dark apartment courtyard with lit windows and an anonymous letter on the paving.",
+    "rights": "Original commissioned-for-this-post digital illustration created for Creepy Chronicles; no external image assets used.",
+    "width": 1200,
+    "height": 675
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "DE",
+    "primaryKeyword": "apartment psychological horror story",
+    "secondaryKeywords": [
+      "Berlin horror fiction",
+      "mysterious courtyard story"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Berlin district resource supports local residential architecture and courtyard context; invented apartment and residents. Compared Someone in the Mirror and The Night Shift at Window Six; collective memory lapses and an anonymous building letter replace individual identity claims. https://www.berlin.de/en/districts/tiergarten/901336-6654136-hansaviertel.en.html; descriptive search-intent phrase, no volume claimed."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "Third-person perspective, video duration, photographs, tenant support and relocation reviewed; story distinguishes mystery from real medical diagnosis and ends with a deliberate impossible detail. Full individual proofread; 1007 words, original English fiction, no graphic gore. Fiction label outside narrative."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Exact existing build generated 46 unique sitemap URLs and 31 stories; canonical, one H1, title/description uniqueness, CreativeWork JSON-LD, Open Graph image, home/category discovery, RSS and three related links passed the output audit. Descriptive keyword selected without a search-volume claim."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original 1200×675 stylized illustration, inspected contact sheet; WebP 7482 bytes, responsive aspect, no graphic gore, accurate alt and rights. Browser screenshots checked; actual image SHA-256 b4972886dc33a9c426029d283c418a7d4376be956cfa695ee8106bd9bf3d0e5f."
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Actual Chromium offline preview of exact page SHA-256 f44bb1d9821a0f6aa429e310ee7e0737746228885d4a22e251740dd723c531cb; 8/8 tests passed, direct desktop 1440/1200/1024/800 and mobile 390/320, consent accept/reject, full paragraph count, visible image, 1 H1, 3 related stories, no horizontal overflow/page errors; mock ad requests only, no actual impressions. Desktop/mobile screenshots inspected."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Full existing 23-story baseline and 31-story candidate built with exact repository build and audit logic; all generated URLs preserved, strict final source and output checks required before main update; candidate HTML SHA-256 matches actual offline Chromium preview, images match verified binary hashes. Production live verification remains separate."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 23,
+      "charactersEnding": 14,
+      "language": 10,
+      "seo": 9,
+      "visual": 7,
+      "technical": 10
+    }
+  }
+}

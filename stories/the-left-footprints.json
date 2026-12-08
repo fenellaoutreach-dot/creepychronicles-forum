@@ -1,0 +1,85 @@
+{
+  "id": 25,
+  "title": "The Left Footprints",
+  "category": "Ghost Stories",
+  "dread": 3,
+  "midnight": false,
+  "summary": "A New Brunswick museum worker discovers one-sided wet footprints that grow closer with each low tide, leading back to a donated lantern.",
+  "paragraphs": [
+    "At low tide, a line of wet footprints appeared on the floor of our museum. They began in the cabinet containing the old lifeboat lantern and ended at the wall where we had hung a photograph of the harbour. We checked the ceiling, the windows and every pipe in the building. There was no leak. The prints were left feet, every one of them.",
+    "The museum occupied two rooms above a former shop near the Bay of Fundy in New Brunswick. I worked there three days a week, cataloguing small objects donated by families: fishing hooks, handwritten recipes, tools and photographs. The harbour in our town emptied dramatically with the tide. On certain mornings, boats rested on the mud like enormous sleeping animals. Nobody who grew up there underestimated the returning water.",
+    "The lantern had arrived with a bundle of letters from a retired boatbuilder named Len. He lived in a nursing home and had asked his daughter to deliver the objects. The label on the lantern said it had been found in an empty boat many years before. There was nothing remarkable about it except a dent in the handle.",
+    "I took photographs of the footprints and sent them to my colleague Anna. She called back almost immediately. Her first question was whether I had opened the lantern. I had, to inspect the inside for corrosion. There had been a little grit at the bottom, which I had left in place until we could identify it.",
+    "\"Put it back in the cabinet,\" she said. \"Don't clean anything out of it.\"",
+    "I told her she was being dramatic. She said that her grandmother used to tell a story about a boat that came home without a crew. The boat had carried a lantern that never cast a shadow. The grandmother had always insisted it wasn't the boat that was haunted. It was the empty space the boat left behind when the tide took it away.",
+    "I called Len's daughter. She laughed at the story, then went quiet when I described the prints. She asked me to visit her father before doing any more work on the object. I went the following afternoon with my photographs and a notebook.",
+    "Len was sitting by a window overlooking the car park. He looked through the pictures without saying a word. On the third one he pressed his finger to a mark in the mud.",
+    "\"That's my boot,\" he said. \"Left foot. I lost the other one.\"",
+    "He told me that as a young man he had helped recover a little wooden boat that drifted into the harbour. A friend of his, Gabriel, had been aboard when it left. The boat returned empty. Inside was the lantern, still burning, although its fuel had run out. Len had taken it home because he hoped there would be some clue in it. The first time he opened it, a wet footprint appeared on his kitchen floor.",
+    "The prints always came at low tide. They travelled farther each day. After a week they reached the door to his bedroom. Len had found a way to stop them, but his explanation made no sense until I saw the museum photograph again.",
+    "\"It's looking for a second foot,\" he said. \"Someone to finish the walk.\"",
+    "He had placed his own right boot inside the lantern's cabinet and left it there until the next tide. In the morning the boot was dry, but the prints were gone. When he moved house decades later he threw the boot away. He had forgotten the lantern was still wrapped in a box in the attic.",
+    "Back at the museum, Anna and I found the footprints had passed the photograph and reached the doorway to the catalogue room. A damp impression of a hand rested on the frame. We locked the museum, notified our manager and stayed in the front room while we waited for her to arrive. I would not have gone out onto the tidal flats in the dark even if someone had been calling for help. We could hear the harbour outside and the ordinary hiss of cars on the road.",
+    "At the next low tide, a sound came from the cabinet: one slow step, then a pause. I could see a shape in the glass, a person standing on the other side of my reflection. He wore a torn raincoat and only one boot. The uncovered foot was hidden behind the lantern. When I moved to the left, the shape moved to the right.",
+    "Anna grabbed my arm before I opened the cabinet. She pointed to my reflection. The figure's face was not Gabriel's. It was mine, and it was looking down at my right shoe.",
+    "We remembered Len's instruction. I fetched an old right boot from the pile of discarded work clothes in the storeroom. Anna placed it inside the cabinet without touching the lantern. The figure in the glass bent slowly, as though it had seen something interesting on the ground. The cabinet door rattled once.",
+    "The footprints stopped advancing. For an hour we watched them dry, beginning with the oldest and ending at the catalogue room. Then the museum manager arrived. We explained what we had seen and showed her the photographs. She agreed to isolate the object in storage while the collection committee decided what to do. The lantern and the boot remain together in their box.",
+    "Len died peacefully that autumn. His daughter asked whether she could have the letters back, and we returned them with copies of the catalogue records. She did not ask for the lantern.",
+    "I still work in the museum. During the winter, when visitors are scarce, Anna and I sometimes hear a slow knock from the storage room. We don't open the box. We have put a note on the inventory requiring two members of staff to be present for any inspection.",
+    "This morning a school group arrived early. One child pointed at the harbour photograph and asked why the man in the picture had only one shoe. I went to look. There, in a corner of the photograph where the original print had shown nothing but empty mud, was a man in a raincoat holding an unlit lantern.",
+    "At his feet lay two footprints, a left and a right. They faced the camera.",
+    "I looked down. My right shoe was dry. My left was full of seawater. I took it off, set it beside the lantern’s box and walked home in one stocking.",
+    "The next low tide came and went without a single footprint. Anna says we can finally put the harbour photograph back on display. I think we will leave that corner covered."
+  ],
+  "image": {
+    "src": "/story-images/the-left-footprints.webp",
+    "alt": "An old golden lantern and a trail of dark footprints across a misty tidal shore.",
+    "rights": "Original commissioned-for-this-post digital illustration created for Creepy Chronicles; no external image assets used.",
+    "width": 1200,
+    "height": 675
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "CA",
+    "primaryKeyword": "haunted museum ghost story",
+    "secondaryKeywords": [
+      "Bay of Fundy ghost fiction",
+      "haunted lantern story"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Parks Canada documents the Bay of Fundy tidal flats and dramatic tides; invented town, museum and lantern lore. Compared Beneath the Floorboards and The Last Seat in the Cinema; a maritime object seeking the missing foot drives its own plot. https://parks.canada.ca/pn-np/nb/fundy/nature/environment/marees-tides; descriptive search-intent phrase, no volume claimed."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "Footprint direction and low tide schedule, Len’s old boot and replacement, photo reveal and final resolution reviewed; ending revised to resolve the recurring footprint threat. Full individual proofread; 1115 words, original English fiction, no graphic gore. Fiction label outside narrative."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Exact existing build generated 46 unique sitemap URLs and 31 stories; canonical, one H1, title/description uniqueness, CreativeWork JSON-LD, Open Graph image, home/category discovery, RSS and three related links passed the output audit. Descriptive keyword selected without a search-volume claim."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original 1200×675 stylized illustration, inspected contact sheet; WebP 5628 bytes, responsive aspect, no graphic gore, accurate alt and rights. Browser screenshots checked; actual image SHA-256 1e3156677d8ec9c154d9e3590c839cc6e295736b295445e2db8091c9925bf151."
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Actual Chromium offline preview of exact page SHA-256 3e64ea810222661c04a5bf3f41bc0e7db5ebb6dab8b7eec2baa2e76c65f15463; 8/8 tests passed, direct desktop 1440/1200/1024/800 and mobile 390/320, consent accept/reject, full paragraph count, visible image, 1 H1, 3 related stories, no horizontal overflow/page errors; mock ad requests only, no actual impressions. Desktop/mobile screenshots inspected."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Full existing 23-story baseline and 31-story candidate built with exact repository build and audit logic; all generated URLs preserved, strict final source and output checks required before main update; candidate HTML SHA-256 matches actual offline Chromium preview, images match verified binary hashes. Production live verification remains separate."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 22,
+      "charactersEnding": 15,
+      "language": 10,
+      "seo": 9,
+      "visual": 7,
+      "technical": 10
+    }
+  }
+}

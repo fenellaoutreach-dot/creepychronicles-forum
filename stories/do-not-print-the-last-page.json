@@ -1,0 +1,82 @@
+{
+  "id": 31,
+  "title": "Do Not Print the Last Page",
+  "category": "Creepypasta",
+  "dread": 4,
+  "midnight": true,
+  "summary": "A library worker finds an impossible microfilm reel displaying future newspaper pages, and a catalogue notice that lists a person instead of a book.",
+  "paragraphs": [
+    "I should explain why I still have the photographs of the newspaper reader, because otherwise somebody will accuse me of making the whole thing up. I work in a library, and part of my job is helping visitors find articles on microfilm. Most people have never used a reader before. I take pictures of the equipment when something goes wrong so I can describe the fault to our technician. That is why I took these pictures.",
+    "The library is in a small American city. We have reels of local newspapers going back more than a century, including issues that have never been digitised. The reader in the corner is an older machine with a screen that throws a magnified image onto a flat surface. It is reliable, if a little noisy. For the first several years I worked there, nothing more interesting happened than the occasional torn reel.",
+    "One Tuesday a man asked for the newspaper from a particular day in 1978. He said he was looking for an obituary, but he could not remember the person's name. I showed him how to advance the film and left him to work. When I returned, the chair was empty. He had left a note beside the machine: Please don't print the last page.",
+    "I checked the reader. The film showed a page of advertisements, followed by a photograph of the library's reading room. The photograph included the reader itself. That was odd, because the furniture in the picture was the furniture we had bought only two years earlier. There was a person in the chair, his back to the camera.",
+    "I assumed the film had been spliced or mislabelled. I wrote down the reel number, photographed the screen, and advanced to the next frame. It showed the same room from a slightly different angle. The person in the chair had turned around. I could see his face clearly.",
+    "It was the visitor who had left the note.",
+    "I called my supervisor, Maya. She looked at the film and saw nothing unusual, only the advertisements. We examined the reel under a light and found no obvious alteration. She suggested taking it out of circulation until the technician had a chance to inspect the machine. I put the reel in its box and placed it on the designated shelf.",
+    "The following morning I found the reel loaded again. I asked the opening staff whether anyone had used the reader. They had not. The screen displayed a newspaper page dated that very morning. The headline was about a council meeting that had not yet taken place. Beneath it, in a tiny box, was an advertisement for a memorial service. The photograph showed a member of our staff.",
+    "I will call her Ellen. She was alive and well, and nothing happened to her that day. I did not show her the advertisement. Instead, I told Maya the equipment was producing disturbing images and asked to have it disconnected. We recorded the incident and unplugged the reader.",
+    "The next day a visitor approached the desk and asked whether we could print a page from an old newspaper. He had brought a photograph on his phone. It showed the same reader, the same screen, and the advertisement I had seen. The visitor said somebody had emailed him the photograph. He wanted to know who the woman was.",
+    "I told him we could not identify a person from an unverified image and took down the relevant newspaper details instead. When he left, I looked at the date on his photograph. It was the day after tomorrow.",
+    "At closing time I checked the box containing the reel. Inside was a strip of film about as long as my forearm. It had not been there before. I did not put it into the reader. I took it to Maya and we examined it together using a light source. The frames were small, but we could make out a series of faces in the photographs. Each face belonged to someone who had visited our library that week.",
+    "The last frame was blank except for a line of type. It read: PUBLICATION IS PENDING.",
+    "Maya and I agreed that the film should not be copied or distributed. We stored it securely, documented its condition, and made arrangements for a technician to collect the reader. I believed the problem was over. Whatever was producing the images had no machine left to display them.",
+    "A week later, a colleague forwarded me a link to a local history discussion board. Someone had started a thread about a mysterious newspaper page. The attached image showed a list of names beneath the heading Corrections. The names were the names of the people in the strip of film. One of them was mine.",
+    "I contacted the moderator and asked them to remove the image because it contained personal information. They did. They also told me something I wish I had not learned. The person who posted the image had never opened an account. The thread had appeared as a scheduled post in the system, with no author attached.",
+    "That night I checked my original photographs of the reader. The first two had changed. Instead of the empty reading room, they showed my kitchen table. In one photograph a newspaper lay open beside a cup of tea. In the other, a person was standing behind the chair at which I usually sat. Only the lower half of the person was visible.",
+    "I stopped opening the photographs. I have saved the original files offline, and I have told Maya about the changes. She has not seen anything unusual in her copies. The reader is gone, the reel is locked away, and nobody has been harmed.",
+    "But yesterday I received an email from the library's automated catalogue system. It was an ordinary notice asking me to return an item. The title of the item was my name. The due date was tomorrow. I showed Maya. She disabled the compromised account and asked the technician to preserve the logs. I went home with instructions not to open anything else from that address.",
+    "At the bottom of the email was a link labelled Print last page.",
+    "I have not clicked it."
+  ],
+  "image": {
+    "src": "/story-images/do-not-print-the-last-page.webp",
+    "alt": "A vintage microfilm reader displaying an old newspaper with an ominous silhouette and reel beside it.",
+    "rights": "Original commissioned-for-this-post digital illustration created for Creepy Chronicles; no external image assets used.",
+    "width": 1200,
+    "height": 675
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "US",
+    "primaryKeyword": "microfilm creepypasta",
+    "secondaryKeywords": [
+      "library horror story",
+      "cursed newspaper fiction"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Library of Congress documents historical newspapers on microfilm, in print and digital formats. Invented library, forum and equipment incident. Compared The Light at Mile 13 and Please Hold; corrupted archival publication and future notices differ from a roadside video or telephone call. https://guides.loc.gov/united-states-newspapers/historical-newspapers; descriptive search-intent phrase, no volume claimed."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "Reel, forbidden print, upcoming article, moderator response and catalogue due date checked; revised final staff response, first-person internet confession framed as fiction. Full individual proofread; 1038 words, original English fiction, no graphic gore. Fiction label outside narrative."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Exact existing build generated 46 unique sitemap URLs and 31 stories; canonical, one H1, title/description uniqueness, CreativeWork JSON-LD, Open Graph image, home/category discovery, RSS and three related links passed the output audit. Descriptive keyword selected without a search-volume claim."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original 1200×675 stylized illustration, inspected contact sheet; WebP 5602 bytes, responsive aspect, no graphic gore, accurate alt and rights. Browser screenshots checked; actual image SHA-256 1a84d1e29ae2a815ef5a0c3ba4071d12f75d0e137d02b233f8cc9a73590b58c0."
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Actual Chromium offline preview of exact page SHA-256 7460f8ee636ab4f5d66eee777ab5698084b31b8ba5cf232e408dd5628a5e78da; 8/8 tests passed, direct desktop 1440/1200/1024/800 and mobile 390/320, consent accept/reject, full paragraph count, visible image, 1 H1, 3 related stories, no horizontal overflow/page errors; mock ad requests only, no actual impressions. Desktop/mobile screenshots inspected."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Full existing 23-story baseline and 31-story candidate built with exact repository build and audit logic; all generated URLs preserved, strict final source and output checks required before main update; candidate HTML SHA-256 matches actual offline Chromium preview, images match verified binary hashes. Production live verification remains separate."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 24,
+      "charactersEnding": 14,
+      "language": 10,
+      "seo": 9,
+      "visual": 7,
+      "technical": 10
+    }
+  }
+}
