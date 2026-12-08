@@ -8,7 +8,7 @@ const text=v=>typeof v==='string'&&v.trim().length>0;
 const words=s=>s.paragraphs.join(' ').trim().split(/\s+/).length;
 const norm=s=>s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 export function auditSources(stories){
- const bodies=new Set(),titles=new Set(),summaries=new Set(),images=new Set();
+ const bodies=new Set(),titles=new Set(),summaries=new Map(),images=new Set();
  for(const s of stories){
   const f=s.url.split('/').filter(Boolean).at(-1)+'.json';
   const title=norm(s.title),body=norm(s.paragraphs.join(' ')),summary=norm(s.summary);
@@ -16,7 +16,7 @@ export function auditSources(stories){
   titles.add(title);bodies.add(body);
   if(!legacy.has(f)){
    const n=words(s);if(n<900||n>2500)fail(f,'story must be 900–2500 words');
-   if(!text(s.summary)||s.summary.length<80||s.summary.length>180)fail(f,'unique summary must be 80–180 characters');
+   if(!text(s.originalSummary)||s.summary.length<80||s.summary.length>180)fail(f,'unique summary must be 80–180 characters');
    if(typeof s.midnight!=='boolean'||s.paragraphs.length<6)fail(f,'invalid midnight flag or story structure');
    if(!s.audit||s.audit.version!==1)fail(f,'missing audit version 1');
    const a=s.audit;
@@ -34,7 +34,7 @@ export function auditSources(stories){
    if(s.image.src.endsWith('.webp')?!webp:!avif)fail(f,'image signature mismatch');
    const digest=createHash('sha256').update(data).digest('hex');if(images.has(digest))fail(f,'duplicate image bytes');images.add(digest);
   }
-  if(summaries.has(summary)&&!legacy.has(f))fail(f,'duplicate story summary');summaries.add(summary);
+  if(summaries.has(summary)&&(!legacy.has(f)||!legacy.has(summaries.get(summary))))fail(f,'duplicate story summary');summaries.set(summary,f);
  }
 }
 export function auditOutput(stories,base,adEnabled){

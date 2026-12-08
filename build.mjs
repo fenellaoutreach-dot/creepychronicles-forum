@@ -8,7 +8,7 @@ const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll
 const S=fs.readdirSync('stories').filter(f=>f.endsWith('.json')).map(f=>{
  const s=json('stories/'+f)
  if(!/^[a-z0-9]+(-[a-z0-9]+)*\.json$/.test(f)||!Number.isSafeInteger(s.id)||s.id<1||!s.title?.trim()||!C.slice(0,8).some(c=>c[0]===s.category)||![1,2,3,4,5].includes(s.dread)||!Array.isArray(s.paragraphs)||!s.paragraphs.length||s.paragraphs.some(p=>!p.trim()))throw Error(f)
- return {...s,summary:s.summary?.trim()||s.paragraphs[0].slice(0,160),url:'/stories/'+f.slice(0,-5)+'/',time:Math.ceil(s.paragraphs.join(' ').trim().split(/\s+/).length/210),num:String(s.id).padStart(3,'0')}
+ return {...s,originalSummary:s.summary,summary:s.summary?.trim()||s.paragraphs[0].slice(0,160),url:'/stories/'+f.slice(0,-5)+'/',time:Math.ceil(s.paragraphs.join(' ').trim().split(/\s+/).length/210),num:String(s.id).padStart(3,'0')}
 }).sort((a,b)=>b.id-a.id)
 for(const field of ['id','title','url'])if(new Set(S.map(s=>s[field])).size!==S.length)throw Error('Duplicate '+field)
 auditSources(S)
