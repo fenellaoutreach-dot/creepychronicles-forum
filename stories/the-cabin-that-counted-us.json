@@ -31,5 +31,12 @@
     "We changed our numbers. I never returned the brass key. Last week a parcel arrived without a return address. It contained the guest book.",
     "The latest page has my brother's name, his daughter's name and mine. The line underneath reads: three guests checked out.",
     "I have been trying to remember who the fourth person was. My brother says he has never had a daughter."
-  ]
+  ],
+  "image": {
+    "src": "/story-images/the-cabin-that-counted-us.webp",
+    "alt": "A brass key and an open register sit by a window overlooking a wintry cabin.",
+    "width": 1200,
+    "height": 675,
+    "rights": "Original AI-generated illustration for Creepy Chronicles, December 2026."
+  }
 }

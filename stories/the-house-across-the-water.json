@@ -31,5 +31,12 @@
     "I watched her take the boat back alone.",
     "She waves to me every morning. I’m working on lifting an arm."
   ],
-  "summary": "Through binoculars, a couple watch their lives play out across the lake. One small difference sends them out in a boat."
+  "summary": "Through binoculars, a couple watch their lives play out across the lake. One small difference sends them out in a boat.",
+  "image": {
+    "src": "/story-images/the-house-across-the-water.webp",
+    "alt": "A figure waves from a bright window across a misty lake.",
+    "width": 1200,
+    "height": 675,
+    "rights": "Original AI-generated illustration for Creepy Chronicles, December 2026."
+  }
 }
