@@ -1,0 +1,78 @@
+{
+  "id": 32,
+  "title": "The Teeth He Left Me",
+  "category": "Paranormal",
+  "dread": 3,
+  "midnight": false,
+  "paragraphs": [
+    "My father left thirty-seven sets of teeth to strangers and one to me. The strangers’ sets were in labelled boxes, ready for the dentists who had ordered them. Mine sat on his workbench under a tea towel. I knew it was mine because somebody had scratched my name across the roof of the mouth with a nail.",
+    "One plaster molar wore my mother’s wedding ring. I could see the join where Dad had sized it himself. The goldsmith downstairs could have done a neater job, but Mum liked being able to feel the bump with her thumb. She had been wearing that ring when we buried her. I was seventeen. It had been my job to tell the funeral director what should stay.",
+    "I covered the cast and went downstairs for a coffee. Outside, a plough was pushing dirty snow along our little street in Quebec City. At the counter a man in a floury apron asked whether I had found a set of teeth in a green box. His old plate had split and he had been eating custard for nine days. He had made himself a birthday cake and watched other people eat it.",
+    "I went back up for the green box. While I was looking, the thing under the tea towel said, very distinctly, “Save me the corner with the cherry.”",
+    "I dropped the box. It was what my mother used to say about a cake. We always bought a square one so there would be four corners. I had forgotten that detail completely. I found myself smiling at the towel, the way you smile at an old dog that has managed the stairs by itself.",
+    "Then the baker called up to ask if I was coming. I took him his box. When I came back the towel was wet, and a cherry stone lay in the little hollow behind the front teeth.",
+    "My sister Lucie answered on the fifth ring. I told her what I had heard. She put me on speaker while she stripped the sheets off her son’s bed. I could hear the elastic corners snapping. “Ask it where she kept the Christmas money,” she said. “If it says the flour tin, you’ve got Dad doing impressions. She let him think that for thirty years.”",
+    "I asked. The plaster mouth said, “Sometimes I want a meal that nobody needs me to cut up.” There was a small intake of breath from the phone. Lucie turned off the speaker. She said Mum had told her that in the kitchen once. They had been alone washing lettuce. Lucie remembered because she had gone out and bought her a peach, the biggest she could find, and made her eat it over the sink while everybody else waited for lunch.",
+    "“What did you buy her?” I asked. There was a long pause. “I just told you,” she said. “Some sort of fruit.” She tried again. I heard her opening and closing drawers as though she might find the answer in one of them.",
+    "I looked at the cherry stone. Corner with the cherry, I thought. I knew the words because I had just heard them. I could no longer picture the cake. When I tried to see my mother at the table, there was a bright blank square where her plate should be.",
+    "Lucie came straight over. We took the towel off together. The upper and lower casts were loose pieces. There was nothing between them except the slender brass hinge Dad used for fitting a bite. Lucie worked the hinge. Up, down. A sprinkle of white powder fell out. Then it whispered our youngest brother’s name, the one who lived only a morning. Lucie put both hands over the teeth.",
+    "We had each been given five minutes with him. I had spent mine counting the transparent crescents on his fingernails. Lucie had sung something and would never say what. We still had those five minutes apiece. Standing in Dad’s lab, watching the knuckles whiten on her hands, I thought I would cheerfully break every tooth in that mouth to let her keep hers.",
+    "On the bench behind the grinder we found his notebook. The first page read, “Tried it on myself. Asked for the honeymoon. Got the joke about the folding bed. Cannot remember her telling it.” Page after page he had crossed things out. At the end his writing was big and tidy, the way it got when his hands were giving him trouble. “Girls, I’ve been getting her back all winter. I’m afraid I may have used her up.”",
+    "We sat on the floor with our backs against the cabinet. All through that winter we had marvelled at how well he was doing. Every Sunday he had given us a fresh anecdote. We had thought he was keeping Mum alive for us. He had been coming upstairs afterwards and meeting a woman about whom he knew one story less.",
+    "Lucie wanted the ring. I held the cast while she worked it free with a little saw. Each time the blade caught, the teeth started on a word. We hummed over them, a different tune each, loud and awful. When the ring slid off, a last word got through. “Again,” our mother said, with such pleasure in it that both of us stopped humming.",
+    "The casts came apart in water. It took most of the afternoon. We stayed until there was only cloudy water and the brass hinge in the bottom of a washing-up bowl. Lucie threaded the ring onto her necklace. I asked if she could still remember what she had sung to our brother. She squeezed my wrist and sang me the first line. It was a ridiculous advertising jingle about winter tyres. At thirteen it had been the only French song she could remember all the way through. I laughed until I had to sit down again.",
+    "On the way home we called at the bakery. The man in the floury apron was eating his cake straight from the display stand, his paper crown listing over one ear. He cut us each a slice. Halfway through mine I felt something hard under my tongue. I took it out and put it on the edge of my plate without looking.",
+    "Lucie put her hand over it before I could pick it up again. “Leave it,” she said. Through the window I watched the plough come back along the cleared street with its blade lifted. My sister finished her cake. Under her palm, something small and hard kept tapping for her attention. She left it there. We walked home together and sang the rest of the tyre song, even the telephone number at the end."
+  ],
+  "summary": "Two sisters empty their father’s Quebec dental lab and find a plaster mouth that speaks in their mother’s voice. Each familiar sentence costs them a memory.",
+  "image": {
+    "src": "/story-images/the-teeth-he-left-me.webp",
+    "alt": "A ring circles a plaster molar on a dental workbench under an amber lamp.",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustration for Creepy Chronicles."
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "CA",
+    "primaryKeyword": "dental lab horror story",
+    "secondaryKeywords": [
+      "Paranormal short fiction"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Compared archive premises and chose dental lab horror story for a distinct setting and dramatic mechanism."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "Read through the planted object, the family secret and its consequences in the final scene."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Unique descriptive summary, English title and stable slug mapped to the relevant category."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original commissioned scene shows the central story object. A ring circles a plaster molar on a dental workbench under an amber lamp."
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Reviewed the landscape composition for the card crop and supplied descriptive alternative text."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "The static publishing audit validates discovery links, canonical metadata, distinct prose and cover files."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 22,
+      "charactersEnding": 15,
+      "language": 9,
+      "seo": 9,
+      "visual": 9,
+      "technical": 10
+    }
+  }
+}
