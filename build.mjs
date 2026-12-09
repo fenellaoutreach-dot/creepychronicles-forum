@@ -47,11 +47,11 @@ const intro=[
 'The Midnight Collection gathers selected stories across the archive for readers who enjoy lingering dread. Choose a tale by synopsis and reading time, then explore its genre for more.'
 ]
 const id=c=>'cat-'+c[1].replaceAll('/','-')
-const publicationFormat = new Intl.DateTimeFormat('en-GB', {
- timeZone: 'Asia/Karachi', day: 'numeric', month: 'short', year: 'numeric',
- hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
+const publicationFormat = new Intl.DateTimeFormat('en-US', {
+ timeZone: 'America/New_York', day: 'numeric', month: 'short', year: 'numeric',
+ hour: 'numeric', minute: '2-digit', hour12: true, timeZoneName: 'short'
 })
-const publicationTime = s => `<time datetime="${s.publishedAt}">${publicationFormat.format(new Date(s.publishedAt))} PKT</time>`
+const publicationTime = s => `<time datetime="${s.publishedAt}">${publicationFormat.format(new Date(s.publishedAt))}</time>`
 const card=(s,cls='note')=>`<a class="${cls}" style="--r:${(s.id%5-2)*.7}deg" href="${s.url}">${cls==='note'&&s.image?`<img loading="lazy" decoding="async" src="${esc(s.image.src)}" alt="" width="${s.image.width}" height="${s.image.height}" style="display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center ${s.id===18?8:s.id===30?100:50}%;margin-bottom:16px">`:''}<small><span>CASE ${s.num}</span><span>${s.time} MIN</span></small><b>${esc(s.title)}</b><small>Published ${publicationTime(s)}</small>${cls==='note'?'<p class="teaser">'+esc(s.summary)+'</p>':''}<span>${s.category} · ${'☠'.repeat(s.dread)}</span></a>`
 const rooms=C.map((c,k)=>{
  const list=S.filter(s=>k===8?s.midnight:s.category===c[0]);c[2]=list.length
