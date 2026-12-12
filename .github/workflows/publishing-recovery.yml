@@ -31,6 +31,7 @@ jobs:
             const context = await browser.newContext({viewport});
             await context.route('**/*',route=> {
               const url=new URL(route.request().url());
+              if(url.origin===base && url.pathname==='/api/ad-mode') return route.fulfill({json:{mode:'direct'}});
               return url.origin===base ? route.continue() : route.fulfill({status:200,body:'',contentType:'application/javascript'});
             });
             const page=await context.newPage();
@@ -40,6 +41,7 @@ jobs:
               const response=await page.goto(base+path,{waitUntil:'domcontentloaded'});
               if(response.status()!==200) throw Error(path+' HTTP '+response.status());
               await page.locator('h1').first().waitFor({state:'attached'});
+              await page.evaluate(async()=>{await Promise.all([...document.images].map(i=>{i.loading='eager';return i.decode().catch(()=>{});}));});
               const bad=await page.evaluate(()=>({overflow:document.documentElement.scrollWidth>innerWidth+2,broken:[...document.images].filter(i=>i.complete&&!i.naturalWidth).map(i=>i.src)}));
               if(bad.overflow||bad.broken.length) throw Error(path+' '+JSON.stringify(bad));
               if(path==='/'||path.startsWith('/stories/')) await page.screenshot({path:'preview-evidence/'+name+'-'+i+'.png',animations:'disabled'});
@@ -54,3 +56,5 @@ jobs:
         with:
           name: preview-evidence
           path: preview-evidence/
+          retention-days: 7
+          if-no-files-found: error
