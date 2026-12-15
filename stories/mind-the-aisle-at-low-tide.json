@@ -1,0 +1,103 @@
+{
+  "publishedAt": "2026-12-15T08:45:57Z",
+  "id": 41,
+  "title": "Mind the Aisle at Low Tide",
+  "category": "Haunted Places",
+  "dread": 4,
+  "midnight": false,
+  "paragraphs": [
+    "At low tide we carried Mrs Pike out to her seat. It took four of us since the stroke, one on each corner of the old quilt. She wore her good black suit and a dab of something behind each ear that brought the flies down on us in a cloud.",
+    "“Mind the aisle,” she said.",
+    "There was half a mile of brown mud on either side of her. We took a little dogleg to the left anyway. Last time we went straight across, my brother came home with his shins bruised at regular intervals all the way up to his knees.",
+    "The seat was red plush, bolted to something deep in the floor of the Bay of Fundy. Every tide brought it a fresh apron of weeds. I cleared the cushion with my sleeve and helped her settle in. She took a bag of lemon drops out of her purse and offered them round.",
+    "We had a little over an hour to get back. My brother Joel pointed at his watch.",
+    "“You boys go,” she said. “I'll keep Ruth for company.”",
+    "Joel gave me the look that meant I was to charge her for the extra time. We ran a small home care business on the Nova Scotia side of the bay. We had exactly one client willing to pay four people for a trip to the beach and a van that needed a new transmission.",
+    "I sat on the quilt at her feet. For a while we watched two gulls quarrel over a length of pink intestine. Then a small, intensely white light came on under the mud.",
+    "A woman's hands appeared in it. They were peeling an apple in a long continuous spiral. I knew the blue enamel bowl she was peeling it into. I knew the little rubber finger stall over the cut on her thumb.",
+    "“That's my kitchen,” I said.",
+    "Mrs Pike put a sweet in her mouth.",
+    "The view widened. There I was at my own table last Tuesday morning, making a pie for Joel's birthday. I watched myself spoon sugar into the bowl. A soft rustling went through the air behind us, the sound of several hundred people settling down at once.",
+    "I had the ridiculous impulse to explain that I'd used sour apples.",
+    "On Tuesday morning, just as I got the lid on the pie, I'd heard a noise in the pantry. I'd gone over and opened the door. A jar of beans had fallen off the shelf. I'd spent ten minutes sweeping them up.",
+    "From where we sat we could see the top of the pantry cupboard. There was a man lying flat along it, his chin hanging over the edge. As I bent down with the dustpan he let one white bean fall out of his mouth.",
+    "There was a delighted little ripple of laughter.",
+    "“Do you know him?” I asked.",
+    "“Everybody knows Leonard,” she said.",
+    "He dropped another bean. I went after it on my hands and knees. This time there was applause.",
+    "I stood up. Behind us, all the way to the bank, the mud was sinking in pairs of little hollows where heels were digging in. A handbag snapped shut somewhere near my elbow.",
+    "“How long have you been coming here?”",
+    "“Since your mother was a girl. She was very good too. Had a lovely way of looking round just a second too late.”",
+    "The light went out. I could hear water running in the channels now. Joel was coming back across the flats with the others. Mrs Pike had gone pink in the cheeks.",
+    "“Friday's the big one,” she told me. “I want to be down early.”",
+    "On Thursday I took the pantry cupboard apart. There was barely six inches between the top and the ceiling. In the greasy dust I found a fine impression of a man's ear and a little heap of beans gone soft and yellow at the tips.",
+    "I slept at Joel's. At breakfast he told me he'd arranged for another girl to take my corner of the quilt. Mrs Pike had specifically requested that I be home at four.",
+    "“Did she say why?”",
+    "“She said you'd be expecting a package.”",
+    "At three I went down to the beach with a pair of binoculars. I watched them carry her out. I watched Joel take the envelope of cash. Then I saw him pull a folding stool from under the quilt and set it up beside her.",
+    "I ran.",
+    "By the time I reached them the light was on. My kitchen was full of flowers. A banner hung crookedly across the window. There was Joel in his good shirt, lighting candles on a cake. I could see him sitting next to Mrs Pike and I could see him in my kitchen, shaking out a match.",
+    "“It's a repeat,” he said when he saw me. “Ruth, it's your eighth birthday.”",
+    "Our mother came in carrying a big cardboard box. She'd been dead twenty years. I sat down hard in the mud.",
+    "I remembered a kitten. I remembered the way its claws caught in the sleeve of my dress. I'd forgotten how young she was, how she wore her hair tucked into the neck of her sweater when she came in from the cold.",
+    "On the cupboard Leonard raised his head.",
+    "I shouted at her. A hundred voices hissed for quiet. Mum glanced up, straight at me, and put a finger to her lips.",
+    "Then she handed the box to my brother and climbed up on a chair.",
+    "The audience began to stamp. Water jumped in the hollows all around us. Mum reached up with both hands and took hold of Leonard by the ears.",
+    "Joel covered my eyes. He was crying.",
+    "“She made me promise you could keep the bit with the kitten,” he said.",
+    "When he let me look again the flats were empty. Mrs Pike was on her feet, walking briskly towards shore.",
+    "Joel was holding the birthday box now. A wet rectangle of white light clung to its underside. From inside came the dry rattle of a handful of beans."
+  ],
+  "summary": "Ruth carries a paying customer out onto the tidal flats. The show begins with footage of Ruth in her kitchen, filmed from above the pantry.",
+  "image": {
+    "src": "/story-images/mind-the-aisle-at-low-tide.webp",
+    "alt": "A red theatre seat sits among kelp on a foggy beach.",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustration for Creepy Chronicles."
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "CA",
+    "primaryKeyword": "Nova Scotia coastal horror",
+    "secondaryKeywords": [
+      "haunted tidal flats"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Archive comparison with The Last Seat in the Cinema. Original fictional premise for haunted tidal flats."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "An outdoor audience watches a family's private history. The birthday box crosses the boundary at the end."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Reviewed title, individual synopsis and category for Nova Scotia coastal horror."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original AI cover checked at thumbnail size. A red theatre seat sits among kelp on a foggy beach."
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Chromium previews inspected at 390 and 1366 pixels. Cover decoded, EST date visible, no overflow. Mock direct mode rendered one mobile and two desktop frames with external requests blocked."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Local build passed for 45 stories and 60 sitemap URLs including metadata and feed checks."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 22,
+      "charactersEnding": 15,
+      "language": 9,
+      "seo": 9,
+      "visual": 9,
+      "technical": 10
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "publishedAt": "2026-12-15T08:45:58Z",
+  "id": 42,
+  "title": "Please Collect Your Radio",
+  "category": "Paranormal",
+  "dread": 4,
+  "midnight": false,
+  "paragraphs": [
+    "Dear Frau Winter,",
+    "Your radio is ready for collection. I have replaced the cracked dial and polished the cabinet as agreed. There will be no charge. Please bring a shopping bag big enough for the radio and a second, smaller bag for the things in the refrigerator.",
+    "I appreciate that my last telephone call upset you. My German gets worse when I am excited. I did mean refrigerator. I have looked it up to be sure.",
+    "When you brought the set into my shop on Monday you complained of a smell of frying onions during the evening news. I assumed you lived above a restaurant. You said you lived above a dentist. We laughed about the dentist and I gave you a yellow ticket with the number eighty on it. I mention this because yesterday you told me we had never met.",
+    "I took the back off the set after lunch. Above the loudspeaker everything was very much as I expected. Below it I found a kitchen about the size of a shoe box. A little yellow lamp was burning over the table. In the sink a very small quantity of rice was swelling in a very small quantity of water.",
+    "My wife used to build rooms like this. There is a whole street of hers in a museum outside Berlin. She once spent a fortnight making a fly out of wire for a butcher's window. Even she would have had difficulty with the soft brown spots on the bananas.",
+    "I fetched my magnifying visor. While I was adjusting the strap, somebody opened the refrigerator.",
+    "You will understand my interest when I tell you that the woman bending down to look in the vegetable drawer was wearing a skirt I had made myself out of a pair of old workshop trousers. You can still see the pale rectangle where I took off the pocket. My wife loved that skirt. We buried her in it in April.",
+    "I said her name. She straightened up so quickly she struck her head on the freezer compartment. She turned towards me, rubbing the sore place. Then she hurried out through a door beside the stove.",
+    "She came back with a pencil and a piece of paper. She wrote in large letters and held it up.",
+    "PLEASE PUT THE WALL BACK.",
+    "I did. You may think this showed considerable restraint. In fact I was so happy to have been asked to do something for her again that I would have put the whole shop back together brick by brick if she'd asked.",
+    "At six I heard the familiar little tune that introduces the news. The plug was lying on my workbench. There followed a report on a strike by refuse collectors, a short item about a bridge and the sound of onions going into hot fat.",
+    "Then the announcer began to describe my shop.",
+    "He gave the dimensions, the number of drawers, the position of the till relative to the street entrance. He mentioned the loose board under the mat. He described me sitting on my stool and gave a very unkind estimate of my weight.",
+    "There was a pause during which I could hear cutlery being distributed.",
+    "“Today,” he said, “we shall see whether the widower can be induced to open the back a second time.”",
+    "I put my hands under my thighs.",
+    "A minute passed. A fork scraped a plate. Somebody coughed.",
+    "Then through the speaker came my wife's voice, calling me by the name she used only when we were alone. She said she had caught her hand in the door. She said it hurt terribly.",
+    "I had two screws out before I noticed the piece of paper sliding through the ventilation slot. It was folded into a very narrow fan. I opened it with tweezers.",
+    "On one side were the words about the wall. On the other she had drawn a picture of a fish looking up at a worm. Above the worm, in a boat, sat a second fish. Above the boat she had left a great deal of empty paper.",
+    "I stopped turning the screwdriver.",
+    "Something struck the outside of the shop window with sufficient force to knock three clocks off the shelf. Beyond the glass, where the tram stop ought to be, I saw the whorls of an immense thumb.",
+    "You rang at that point. Or I rang you. I am less certain of the order of events now. I remember asking whether you could see a man in a blue apron through the back of anything in your flat. You said you had no radio and asked how I had got your number. Then you began to scream.",
+    "This morning the trams are running again. I can see the dentist across the road buying his usual poppy seed roll. Inside the set my wife has packed a little suitcase. She has emptied the refrigerator and lined everything up on the table. There is a jar of mustard, half a lemon, some milk and a brown paper parcel that moves every few minutes.",
+    "She has made another drawing. In this one the two fish are swimming away together. I have put my coat on.",
+    "I am leaving this letter with the radio in case you come while we are out. I have included the small bag after all. Please forgive the confusion at the beginning of the letter. It has taken most of the day to write and circumstances have changed.",
+    "One more thing. If you find that the street door sticks, please leave it alone. I have tried it several times myself. The brass handle turns quite freely but the door is painted onto the brickwork.",
+    "There is a much easier way in.",
+    "Behind the dentist's building you will find four screws. The top two are already loose.",
+    "Yours sincerely,",
+    "Emil"
+  ],
+  "summary": "A Berlin repairman writes to a customer about the miniature kitchen inside her radio and the woman who wants him to put the wall back.",
+  "image": {
+    "src": "/story-images/please-collect-your-radio.webp",
+    "alt": "A tiny illuminated kitchen fills an antique radio beneath glowing valves.",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustration for Creepy Chronicles."
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "DE",
+    "primaryKeyword": "haunted radio story",
+    "secondaryKeywords": [
+      "Berlin miniature kitchen horror"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Archive comparison with Please Hold. Original fictional premise for Berlin miniature kitchen horror."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "The letter moves from a practical repair to recursive observation. The screws return in the closing instructions."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Reviewed title, individual synopsis and category for haunted radio story."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original AI cover checked at thumbnail size. A tiny illuminated kitchen fills an antique radio beneath glowing valves."
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Chromium previews inspected at 390 and 1366 pixels. Cover decoded, EST date visible, no overflow. Mock direct mode rendered one mobile and two desktop frames with external requests blocked."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Local build passed for 45 stories and 60 sitemap URLs including metadata and feed checks."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 22,
+      "charactersEnding": 15,
+      "language": 9,
+      "seo": 9,
+      "visual": 9,
+      "technical": 10
+    }
+  }
+}

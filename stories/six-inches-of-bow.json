@@ -1,0 +1,98 @@
+{
+  "publishedAt": "2026-12-15T08:45:58Z",
+  "id": 44,
+  "title": "Six Inches of Bow",
+  "category": "Ghost Stories",
+  "dread": 4,
+  "midnight": false,
+  "paragraphs": [
+    "The first time Sabine heard the glass violin she was halfway through a pear. She kept the bite in her mouth for the entire performance. Afterwards, in the cloakroom, she spat it into a tissue and saw that every seed had put out a long white root.",
+    "She saved the tissue. For the rest of her life it lived in a little silver box among the spare buttons in her sewing basket. I found it when we cleared her flat in Basel last winter. By then I had heard the instrument myself and knew what a kindness she had done me by keeping it.",
+    "I was her page turner. For six years I sat to her left at the piano, watching the print and the small movements of her chin. We travelled cheaply and ate well. She taught me how to iron a concert shirt with a saucepan of hot water and how to tell when a violinist was about to blame the accompanist for something.",
+    "There was only one engagement she ever asked me to miss. It was a private recital in a house above the lake near Lucerne. She gave me the evening off and enough money for a very good dinner. I spent it on a ticket to the recital.",
+    "I was twenty and in love with her. That explains most of what follows.",
+    "The audience sat on gilt chairs in a long room with windows down one side. Snow lay on the terrace. A man in a grey suit went from chair to chair collecting wristwatches in a felt bag. He missed me because I was standing behind a rubber plant, trying to work out why Sabine had brought no music.",
+    "On the piano lay an open case lined in blue velvet. The violin inside was the green of an old mineral water bottle. Through its back I could see a small white moth moving about in the lining.",
+    "The man with the bag took up the instrument. Sabine played a single low chord. He drew the bow very slowly towards his right hand and a woman in the front row began to grow old.",
+    "It happened beautifully. Her hair lightened in streaks. Small lines came out around her mouth as if she were suppressing a smile. Her shoulders settled. A wedding ring slipped off her finger and rolled under the piano.",
+    "Beside her, an elderly man was growing young. His neck filled out above his collar. The brown marks on the backs of his hands faded. When the bow reached the end of its travel he leaned over and kissed the woman on the forehead.",
+    "“Again,” he said.",
+    "Sabine lifted her hands from the keys.",
+    "“You agreed to one length.”",
+    "“She's my wife.”",
+    "“Then you can ask her.”",
+    "The woman had bent down to look for her ring. I crawled under the piano from the other side and picked it up. When I put it into her palm she closed her fingers round mine.",
+    "“I was his nurse on Tuesday,” she said.",
+    "The violinist raised his bow. I felt her grip tighten. Through the soles of my shoes came the faint vibration of Sabine putting her foot on the pedal.",
+    "I did the only thing I could think of. I pushed the piano stool backwards.",
+    "Sabine landed on the carpet. The chord came out in a terrible loose handful. The bow travelled perhaps six inches before the man could stop it.",
+    "All along the windows the snow rose off the terrace and hung in the air. In the room every head turned towards me. I saw the same smooth pink face on each of them, the face of a baby just beginning to take an interest in the world.",
+    "Then the snow fell and everybody started shouting.",
+    "We got the nurse out through the kitchen. She was sixty or so by then, with a young woman's easy way of taking stairs two at a time. At the station Sabine bought her a ticket to Bern. I offered to go with her. She asked me what year I thought it was.",
+    "When I told her she shook her head and got on the train alone.",
+    "For a long time afterwards I thought I had saved somebody. Sabine let me think it. We married in the spring and had a fairly ordinary life together, full of missed trains and arguments about whether a dog belonged in a bed.",
+    "I never asked her how she had paid for the house. I knew what an accompanist earned. I knew she went back to the lake every winter. Once I found a man's watch in the pocket of her coat and was almost relieved at the thought of an affair.",
+    "In the silver box under the tissue was a receipt for six inches of bow, paid in full. The date was the night of the recital. Beside my name, in Sabine's neat hand, was the word beneficiary.",
+    "I took the box to the kitchen and ate a pear. It was a stupid experiment. I sat there in my shirtsleeves until the heating came on, waiting for something to happen to the seeds.",
+    "At dusk a woman knocked. She was about twenty, with a nurse's old silver buckle on her belt. I recognised the wedding ring on a chain round her neck.",
+    "“Is she finished with you?” she asked.",
+    "I let her in. She went straight to the piano and opened the lid. Inside, where the strings should have been, lay a green violin in a bed of blue velvet. A little white moth was still trying to get out.",
+    "The woman handed me a photograph. It showed her standing beside a narrow hospital bed. An old man lay propped up against the pillows, his mouth open, his fingers bent into claws on the sheet.",
+    "On his left wrist was the watch I had found in Sabine's coat.",
+    "I laid my left hand over his. The same two fingers joined at the first knuckle. The same little crescent of brown glass under the thumbnail from a bottle I had broken when I was nine.",
+    "For the first time I understood why Sabine had always asked me to turn her pages. She liked to watch those fingers move.",
+    "The woman sat down at the keys.",
+    "“Dad,” she said gently, “it's my turn to be twenty.”"
+  ],
+  "summary": "At a private recital near Lucerne, a page turner watches a violinist draw years out of a woman in the front row, one bow stroke at a time.",
+  "image": {
+    "src": "/story-images/six-inches-of-bow.webp",
+    "alt": "A green glass violin rests in a blue velvet case beside a snowy window.",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustration for Creepy Chronicles."
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "CH",
+    "primaryKeyword": "glass violin ghost story",
+    "secondaryKeywords": [
+      "Swiss concert horror"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Archive comparison with The Hollow Choir. Original fictional premise for Swiss concert horror."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "A concert transfers age through the length of a bow stroke. The hands and watch establish the concealed identity."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Reviewed title, individual synopsis and category for glass violin ghost story."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original AI cover checked at thumbnail size. A green glass violin rests in a blue velvet case beside a snowy window."
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Chromium previews inspected at 390 and 1366 pixels. Cover decoded, EST date visible, no overflow. Mock direct mode rendered one mobile and two desktop frames with external requests blocked."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Local build passed for 45 stories and 60 sitemap URLs including metadata and feed checks."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 22,
+      "charactersEnding": 15,
+      "language": 9,
+      "seo": 9,
+      "visual": 9,
+      "technical": 10
+    }
+  }
+}

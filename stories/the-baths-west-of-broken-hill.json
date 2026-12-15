@@ -1,0 +1,111 @@
+{
+  "publishedAt": "2026-12-15T08:45:58Z",
+  "id": 43,
+  "title": "The Baths West of Broken Hill",
+  "category": "Urban Legends",
+  "dread": 4,
+  "midnight": false,
+  "paragraphs": [
+    "By the time the rain reached the first bathtub, Elsie had been driving alongside the line of them for nine kilometres. Most were stained orange with dust. A few still had their taps. In one, a galah was walking round the rim, putting one careful pink foot in front of the other.",
+    "Her passenger wound up his window.",
+    "“Keep going,” he said.",
+    "“Was planning to.”",
+    "“Whatever you see in yours.”",
+    "Elsie glanced at him. She'd picked him up outside a service station west of Broken Hill, a sunburnt bloke in a pearl snap shirt carrying a supermarket bag full of peaches. He'd offered her petrol money and fallen asleep before she could take it. Until now he'd been an excellent passenger.",
+    "“Which one's mine?”",
+    "“You'll know the bathroom.”",
+    "The storm was moving along the road behind them. In the mirror she could see each bath fill in turn. Rain hit the white enamel and leapt out again in silver sheets. Then a patch of blue tiles went up behind one, complete with a towel rail and a green towel hanging off it. The whole thing stood there in the scrub under a sky the colour of a ripe plum.",
+    "Elsie eased off the accelerator.",
+    "Another bath grew a shower curtain printed with yellow ducks. A third acquired a frosted window through which somebody was trying to see out. Two hands rubbed at the glass in quick impatient circles.",
+    "“Mate,” she said, “I'm going to need you to start talking.”",
+    "His name was Len. He'd been out here three times looking for his wife. The first time they'd been travelling together, taking a load of furniture to their son in Adelaide. She'd seen her childhood bathroom by the road and made him stop so she could get a picture of the tiles for her sister.",
+    "“She got in?”",
+    "“She leaned over to pull the plug. Her mum always left the water in for the roses.”",
+    "He turned a peach over in his hands. There was a little brown bruise where his thumb had been.",
+    "“Did you go after her?”",
+    "“Course I did. Got my arm in up to here.” He touched his collar. “Felt her hair go through my fingers. Then it was just a bloody bath in a paddock.”",
+    "The wipers began to squeak. Up ahead a strip of flowered wallpaper unrolled in the rain. Elsie saw a yellow plastic stool and a string bag of toys. Her foot came down on the brake before she had time to think.",
+    "On the stool was a folded pair of glasses with one arm held on by white tape.",
+    "She'd been wearing those glasses the summer she and her little sister tried to see who could stay underwater longest. They'd taken turns counting. When it was Elsie's turn to count she'd got bored and gone to answer the phone in the hall.",
+    "For thirty years she'd been able to tell herself she'd only been gone a minute. There on the wallpaper in front of her was the shadow of a skinny girl twisting a telephone cord round her wrist.",
+    "She could hear herself laughing.",
+    "Len reached across and took the keys out of the ignition.",
+    "“I thought you wanted me to keep going.”",
+    "“I do. But have a good look at the taps first.”",
+    "There were two little porcelain buttons, one red and one blue. A piece of elastic stretched between them. Suspended from the elastic by its long white ears was a toy rabbit with a face drawn on in green pen.",
+    "“That's wrong,” she said. “She got that in hospital.”",
+    "Len nodded. “My wife saw the roses. Her mum didn't put those in till years after they'd sold the place.”",
+    "In the bath a small brown knee broke the surface. It had a pale seam down the middle from a bicycle accident the year her sister turned fifteen.",
+    "Elsie grabbed her phone. No signal. She'd spoken to Kay that morning about the cost of putting their dad into care. They'd had a filthy row. Kay had hung up on her and Elsie had spent most of the drive composing a text designed to hurt her as precisely as possible.",
+    "The knee went under. A hand came up in its place. On the third finger was Kay's new wedding ring.",
+    "“Give me the keys.”",
+    "Len opened his door instead. “Help me tip it over.”",
+    "They got their hands under the rolled edge. The bath was surprisingly light. When they tipped it, a great weight shifted inside and something hit the ground on the far side with a wet, indignant grunt.",
+    "A woman in a pearl snap shirt sat up in the mud. She had a supermarket bag clutched against her chest.",
+    "Len dropped to his knees beside her. They made a terrible noise together, half laughing and half trying to get their breath. Elsie took a step back. The bag had split. Peaches rolled out across the road.",
+    "She looked into the car. On the passenger seat lay the single bruised peach Len had been holding. His bag was gone.",
+    "The woman caught her looking.",
+    "“How far did he get?” she asked.",
+    "“Nine kilometres. Maybe ten.”",
+    "“That's better.” She wiped mud from his cheek. “Last time he couldn't get past the servo.”",
+    "The rain slackened. Through the windscreen Elsie saw the line of baths dwindling into plain white troughs again. Len handed her the keys. His fingertips were wrinkled almost smooth.",
+    "“We take turns trying to get out,” he said. “You were very good to stop.”",
+    "Her phone rang as she pulled away. Kay's name filled the screen. Elsie answered on speaker and started to apologise.",
+    "“Hang on,” Kay said. “There's a woman waving me down. Poor thing's absolutely soaked.”",
+    "In the mirror Elsie could see the couple standing together in the road.",
+    "“What does she look like?”",
+    "There was a click as Kay unlocked the passenger door.",
+    "“Christ, Else. She looks just like you.”"
+  ],
+  "summary": "Elsie drives past miles of abandoned baths in the Australian outback. When the rain catches up, one of them grows her childhood bathroom.",
+  "image": {
+    "src": "/story-images/the-baths-west-of-broken-hill.webp",
+    "alt": "Old enamel bathtubs line a red dirt road beneath a thunderstorm.",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustration for Creepy Chronicles."
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "AU",
+    "primaryKeyword": "Australian outback horror story",
+    "secondaryKeywords": [
+      "roadside bathtub legend"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Archive comparison with The Light at Mile 13. Original fictional premise for roadside bathtub legend."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "The wrong rabbit and wedding ring expose a composite memory. Peaches connect the two travellers."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Reviewed title, individual synopsis and category for Australian outback horror story."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original AI cover checked at thumbnail size. Old enamel bathtubs line a red dirt road beneath a thunderstorm."
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Chromium previews inspected at 390 and 1366 pixels. Cover decoded, EST date visible, no overflow. Mock direct mode rendered one mobile and two desktop frames with external requests blocked."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Local build passed for 45 stories and 60 sitemap URLs including metadata and feed checks."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 22,
+      "charactersEnding": 15,
+      "language": 9,
+      "seo": 9,
+      "visual": 9,
+      "technical": 10
+    }
+  }
+}
