@@ -1,0 +1,105 @@
+{
+  "publishedAt": "2026-12-16T09:32:31Z",
+  "id": 47,
+  "title": "Seven Hooks",
+  "category": "Folk Horror",
+  "dread": 4,
+  "midnight": false,
+  "paragraphs": [
+    "On the third day without a bite, my father suggested we use the village.",
+    "He said it quite casually, his head inside the cupboard where we kept the coffee. I was seventeen and anxious to be taken seriously on the boat, so I said I thought we could probably manage another day with what we had.",
+    "He came out with an empty jar in each hand.",
+    "“Fine,” he said. “You can tell your aunt.”",
+    "Aunt Liv owned the boat. She also owned our house, the drying shed and the good half of a dog that spent its mornings with us and its afternoons asleep under the counter of the grocery shop. She was waiting on the quay when we got in.",
+    "“How many?”",
+    "“Seven,” I said.",
+    "“Fish?”",
+    "“Hooks we lost.”",
+    "She gave me the key to the shed.",
+    "The village hung from a beam among the drying cod, in a ball of amber glass big enough to put your arms around. My grandfather had knitted a net of thick brown rope to hold it. As a little boy I'd been allowed to stand on a fish box and watch the lights come on along the tiny waterfront. The church lit up first. Then the houses on the hill. Last of all a little green lamp came on at the end of the breakwater.",
+    "Outside the shed our own village went through the same routine in the same order. For years I thought I was looking at a reflection.",
+    "Then one winter we painted our house yellow. Inside the glass it stayed red.",
+    "I got the stepladder and eased the rope off the hook. Something rattled down inside the ball. A little white van had come loose from the road and fallen into the harbour. I watched two men run out onto the quay with a ladder.",
+    "“Keep it level,” Liv said behind me.",
+    "We sailed that evening into the long blue twilight of a northern Norwegian winter. At a place where the mountains on opposite shores seemed to touch, my father stopped the engine. Liv tied a line to the net and handed me a pair of gloves.",
+    "“Let them get the van out first,” I said.",
+    "She looked through the glass. “Oh, that's a shame. He'd only just bought it.”",
+    "She tipped the ball over the side.",
+    "For the first ten metres I could see the church going down like a match through green bottle glass. Then I had only the line sliding between my hands and a faint vibration that made my teeth tick together.",
+    "At thirty metres somebody rang the church bell.",
+    "The sound came up through the deck. Dad put his coffee down. Off our port side the water began to boil with fish. You could have walked across their backs to the mountain. We worked until my shoulders burned and the boat sat low in the water.",
+    "All the while that bell kept ringing.",
+    "When the hold was full, I started hauling the line in. A terrific weight came on it. The rope jerked hard enough to snatch one of my gloves clean off. Dad helped me get the ball over the rail.",
+    "Every house in the glass was dark. The church steeple had snapped off. At the end of the breakwater, under the green lamp, a crowd stood looking up. I could make out the white ovals of their faces.",
+    "Among them was a boy holding my glove over his head like a tent.",
+    "“Where do they go when the glass breaks?” I asked.",
+    "Dad sat down on the wet deck. Liv kept looking out to sea.",
+    "“We've had this one since your grandfather was a baby,” she said. “Be careful with it.”",
+    "Back home the grocery shop was open late. The dog came out to meet us carrying a wet woollen mitten. I went in to buy coffee and found the owner talking on the phone. His free hand was shaking so badly the coins in it made a little tune.",
+    "His son had driven off the quay that afternoon. Two men had got him out with a ladder. He was upstairs in a hot bath, quite all right apart from a cut on his head.",
+    "Through the shop window I could see the roof of a white van just under the water.",
+    "I ran to the shed. I got the ball down and turned it in my hands until I found our red house. A boy was climbing the steps with a hammer. He had my long nose and my habit of taking the last two steps in one hop.",
+    "I looked down at my own empty hand.",
+    "He went inside. A moment later there came a sharp little blow from somewhere high above the shed. Dust fell from the rafters. Another blow. Out on the quay the dog began to howl.",
+    "I carried the ball outside.",
+    "Across the sky, from the tip of the mountain down to the mouth of the harbour, ran a thin white crack. Through it I could see daylight, a great expanse of wet boards and the toe of a rubber boot.",
+    "My father came up beside me. He took my bare hand in both of his. I was surprised by how warm he was.",
+    "“Now you know why we have to catch so many,” he said.",
+    "Beyond the crack somebody was counting. The voice was a woman's, deep enough to set the windows trembling. At seven she stopped.",
+    "Around us the harbour began to tilt. The white van slid out into deep water. I held the village level against my chest for as long as I could.",
+    "The last thing I saw through the crack was the woman bending down to put her eye to it.",
+    "“How many?” she asked.",
+    "And from far above our heads a boy answered, very politely, “Hooks we lost.”"
+  ],
+  "summary": "A teenage deckhand lowers a glass village into the sea as bait. Down on its tiny quay, two men are still trying to save a driver.",
+  "image": {
+    "src": "/story-images/seven-hooks.webp",
+    "alt": "An amber fishing float holds a glowing village inside a snowy Norwegian shed.",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustration for Creepy Chronicles."
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "NO",
+    "primaryKeyword": "Norwegian fishing horror story",
+    "secondaryKeywords": [
+      "glass float folk horror"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Compared The Ferry That Never Docked in the archive. Original fiction developed for glass float folk horror."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "The van rescue establishes the link between scales. The seven lost hooks return in the final conversation."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Title, category, individual synopsis and descriptive slug checked for Norwegian fishing horror story."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original generated cover reviewed for subject clarity. An amber fishing float holds a glowing village inside a snowy Norwegian shed."
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Chromium rendered the linked story at 390 and 1366 pixels. Cover and time visible, no overflow. Mock direct mode showed one mobile and two desktop frames with external requests blocked."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Local build passed for 51 stories and 66 sitemap URLs including feed and metadata checks."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 22,
+      "charactersEnding": 15,
+      "language": 9,
+      "seo": 9,
+      "visual": 9,
+      "technical": 10
+    }
+  }
+}

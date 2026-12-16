@@ -1,0 +1,117 @@
+{
+  "publishedAt": "2026-12-16T09:32:32Z",
+  "id": 50,
+  "title": "Two Birds on a Wire",
+  "category": "Psychological Horror",
+  "dread": 4,
+  "midnight": false,
+  "paragraphs": [
+    "Dad put the telephone under the house because that's where the best reception was, he said. This was a peculiar thing to say about a telephone with a cord.",
+    "It was a heavy red one with a dial that took ages to get back from zero. Every evening after the dishes were done he'd lift the square of lino beside the fridge, open the hatch and lower the whole thing down on a piece of clothesline. Then he'd sit on the edge with his legs dangling and wait for it to ring.",
+    "When I try to remember Cal as a baby I get a very clear picture of a yellow blanket. I can even count the satin stitches where the binding came loose. Beyond that I have to take his word for things.",
+    "We lived on a steep street in Wellington. At the front of the house there was barely room under the floor for a cat. At the back you could stand up there and hang washing on a wet day. My brother Cal and I kept a fort in the middle, built out of the boxes our new kitchen came in.",
+    "From the fort we had a good view of Dad's slippers and the phone turning slowly on its string.",
+    "When it rang, a hand came out of the dirt and answered it.",
+    "Cal was eight. He thought everybody had one.",
+    "I was eleven and already conscious of the things about our family that wouldn't go down well at school. I made him swear on his best cricket bat that he'd keep quiet. Then we lay on our stomachs every night for the rest of the school holidays trying to hear what the hand had to say.",
+    "It wore a gold ring on the middle finger. The nails were cut square. It would lift the receiver, hold it down against the dirt for a minute or two and put it back. Dad would lean forward.",
+    "“Well?”",
+    "One finger for yes. Two for no.",
+    "The questions got more interesting as the summer went on.",
+    "“Does she like the place?”",
+    "One.",
+    "“Has she made any friends?”",
+    "Two.",
+    "“Would it help if the boys came?”",
+    "The hand closed into a fist so tight we could see the knuckles go white in the light from the kitchen.",
+    "Dad pulled the phone up. We heard him walk down the hall and shut himself in the bathroom. He ran the shower a long time.",
+    "Our mother had gone to live in Auckland in October. Every Wednesday a postcard came with a picture of a boat or a tall building and a few lines about her new job. She always signed off with a drawing of two little birds on a wire. One was fat and one was skinny. Cal and I had a long running dispute about which was which.",
+    "On the last Wednesday of the holidays the postcard was blank.",
+    "Cal took it under the house. I followed him as far as the fort and watched him slide it across the dirt with a pencil balanced on top.",
+    "The hand came up. It felt along the edges of the card, turned it over and drew two birds on a wire. Then it drew a third bird upside down underneath them.",
+    "Cal looked back at me with his mouth open.",
+    "A second hand came out of the dirt and took the pencil away.",
+    "We got out so fast we took the front wall of the fort with us. Cal lost a jandal. Dad found us on the pavement in our pyjamas and put us in the car. He drove round and round the bays until Cal fell asleep with his cheek against the cold window.",
+    "“Did you know there were two?” I asked.",
+    "Dad pulled into a lay-by. For a while he sat watching the lights blink across the water.",
+    "“Which hand had the ring?”",
+    "“The one that draws.”",
+    "He let his head fall forward against the steering wheel. The horn gave a little embarrassed toot.",
+    "“Thank God,” he said. “I thought I'd been talking to your mother.”",
+    "That was when he told me about the woman who'd owned the place before us. She'd stayed on for a week after settlement because her new flat wasn't ready. Mum used to make her tea. On the last night she'd shown Mum how to get a call through to anybody you missed, however long they'd been gone.",
+    "Mum wanted to speak to her little sister, who'd drowned before I was born.",
+    "“Somebody has to go down and hold the phone,” Dad said. “The old girl offered to do it first.”",
+    "“And Mum took a turn?”",
+    "He nodded.",
+    "“How do they get back?”",
+    "“You give them a hand.”",
+    "I thought of Cal kneeling on the dirt with his small brown fingers just touching the edge of the postcard.",
+    "“Dad,” I said. “Where's his other shoe?”",
+    "In the back seat Cal was asleep with both feet bare. There was a smear of fresh earth up the inside of his leg. His right hand was tucked under his cheek. On the middle finger, held in place with a twist of grass, was a gold ring several sizes too big.",
+    "We drove straight home. Dad carried him in. I went round the back and crawled through the wreckage of the fort.",
+    "A woman lay curled up in the dirt with a red telephone cradled against her chest. I knew the smell of her shampoo before I could see her face.",
+    "Mum opened her eyes.",
+    "“Did he get my postcards?”",
+    "I nodded. I wanted to climb into her arms so badly my teeth hurt.",
+    "“Both of us did.”",
+    "She sat up very slowly. Above us a chair scraped back. Dad was singing the silly song he used to sing when he washed our hair, making up rhymes for all the parts of the head.",
+    "“Both?” she said.",
+    "She took the pencil and drew the two birds again. She tapped the fat one.",
+    "“That's you.”",
+    "She tapped the skinny one.",
+    "“That's me.”",
+    "Overhead the singing stopped. Through the open hatch came the slow sound of a dial going all the way back from zero.",
+    "My brother's voice, quite wide awake now, said, “Hello, Mum. I've found us a dad.”"
+  ],
+  "summary": "Two brothers spy on their father lowering a telephone through the kitchen floor each evening. Then a blank postcard arrives from their mother.",
+  "image": {
+    "src": "/story-images/two-birds-on-a-wire.webp",
+    "alt": "A red telephone hangs in an open floor hatch in a green kitchen.",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustration for Creepy Chronicles."
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "NZ",
+    "primaryKeyword": "New Zealand family horror story",
+    "secondaryKeywords": [
+      "telephone under the house"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Compared Please Hold in the archive. Original fiction developed for telephone under the house."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "The yellow blanket signals unreliable childhood memory. The ring and upside down bird clarify the last conversation."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Title, category, individual synopsis and descriptive slug checked for New Zealand family horror story."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original generated cover reviewed for subject clarity. A red telephone hangs in an open floor hatch in a green kitchen."
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Chromium rendered the linked story at 390 and 1366 pixels. Cover and time visible, no overflow. Mock direct mode showed one mobile and two desktop frames with external requests blocked."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Local build passed for 51 stories and 66 sitemap URLs including feed and metadata checks."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 22,
+      "charactersEnding": 15,
+      "language": 9,
+      "seo": 9,
+      "visual": 9,
+      "technical": 10
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "publishedAt": "2026-12-16T09:32:32Z",
+  "id": 48,
+  "title": "The Birthday Rental",
+  "category": "Ghost Stories",
+  "dread": 4,
+  "midnight": false,
+  "paragraphs": [
+    "Everybody who worked the Saturday birthday shift at Orbit Skate knew how to tell a real parent from a rental. A real parent waved every time their kid went by. A rental waved once on the first lap and kept the hand up, turning slowly on the stool to follow the child around the rink.",
+    "You could get dizzy watching a whole row of them.",
+    "My first job there was tying laces. I was fourteen, my fingers were quick, and I could get a knot out of a wet lace with the little hook on a nail clipper. They paid me in cash and gave me all the fountain soda I wanted. For a kid spending the summer in Toledo with a grandmother who drank hot water with lemon, that was a considerable attraction.",
+    "The rentals came with the deluxe party package. Most kids got one because somebody had to work a double or lived too far away to drive in. You gave the lady at the counter a photograph and something with the person's smell on it. She gave you a pair of white skates with red wheels and told you to leave them by the rail.",
+    "When the mirror ball came on, the skates rolled off by themselves. On the far side of the rink, where the lights were bad, a person stepped into them.",
+    "I'd seen a dad come back in a bowling shirt so accurate it had a little patch of mustard on the belly. I'd seen a mom in a hospital gown. Once a little boy brought in a picture of a German shepherd and we all had a pretty good afternoon.",
+    "At closing time we played the national anthem. Everybody stood up, the rentals rolled into the dark, and I went around collecting shoes.",
+    "Then my grandmother booked my birthday.",
+    "I told her I was too old for a party. She said she'd put down a deposit. I told her I didn't have any friends in Ohio. She said she'd invited the kids from her building. Finally I asked her straight out whose picture she'd given them.",
+    "She buttered a piece of toast all the way to the corners.",
+    "“Mine,” she said.",
+    "She had an operation coming up. She was going to be in the hospital on my birthday and she wanted somebody there to take pictures. She'd left her good camera with the lady at the desk along with a square of flannel from her nightgown.",
+    "“I'll look ridiculous in those shoes,” she said, pleased as punch.",
+    "On the day, six kids from her building came and one brought a cousin. We ate pizza. The lights went down. Across the rink a woman in a yellow cardigan stepped into the skates and came sailing backward through the crowd, one leg extended, her silver hair lifting in the breeze.",
+    "My grandmother walked with two canes.",
+    "I laughed so hard I had to sit down. She did a neat little turn in front of me and held out both hands.",
+    "“Up you get, Ronnie.”",
+    "Rentals could say a few things. Mostly names and words printed on the party napkins. I took her hands.",
+    "We went around twice. She smelled of face powder and the scorched place on her ironing board. On the third lap she leaned in close to my ear.",
+    "“There's a blue envelope taped under the drawer with the dish towels. Take it off before your uncle gets there.”",
+    "I missed a step. She held me up easily.",
+    "“Did the hospital call?”",
+    "“Look at me, honey. Do I look like I've got a phone?”",
+    "She took a picture of me with a mouthful of cake. She took one of the kids making rabbit ears behind my head. Then she asked the lady at the counter to take one of us together.",
+    "When the anthem started she held on to my hand.",
+    "There was a sharp tug. Her feet shot out behind her. For a second she hung horizontal in the air, her cardigan buttons digging into my wrist. I heard the lady at the counter yell to let go.",
+    "I did.",
+    "The hospital called at six. Grandma came through fine. I took the bus home, got the envelope out and opened it on the kitchen floor.",
+    "Inside were thirty-one photographs of my birthday parties.",
+    "In the first I was a baby with icing on my fist. In the next I was two. I went through them slowly, watching my teeth come and go. At fourteen there I was with my mouth full of cake. At fifteen I had a black eye. At twenty-five I was holding a baby of my own.",
+    "In every picture my grandmother was sitting beside me in her yellow cardigan with one hand raised.",
+    "The last photograph showed a man of thirty-one kneeling on the floor of an empty skating rink. He had my crooked front tooth. He was working at the knot in a wet white lace with a little silver hook.",
+    "On the back she'd written, in the shaky handwriting I knew from a hundred grocery lists, You get one chance when the music starts.",
+    "I went to see her in the morning. She was sitting up eating ice chips. I put the pictures on her blanket.",
+    "“Did you let go?” she asked.",
+    "I nodded.",
+    "She shut her eyes. “Well. We've got seventeen years to get you some practice.”",
+    "I'm thirty-one today. Orbit Skate closed ten years ago. My uncle bought the building for storage and kept the floor in beautiful condition under the pallets. He gave me the keys this morning without asking what I wanted them for.",
+    "I've been here since noon with a portable speaker and the square of flannel I took out of Grandma's sewing box after she died.",
+    "I thought I was here to bring her back.",
+    "But the white skates rolled right past the dark corner. They stopped at my knees. The laces were wet and tied so tight it took me twenty minutes to get them loose.",
+    "On the other side of the rail a little boy is waiting with a photograph of me and the shirt I put in the wash this morning.",
+    "My son is six. He waves every time I look up.",
+    "In a minute the anthem will start. I hope he knows how hard to hold on.",
+    "I can feel my arm getting tired."
+  ],
+  "summary": "At an Ohio skating rink, children can rent a missing parent for a birthday. Ronnie’s grandmother books herself and leaves him thirty-one photographs.",
+  "image": {
+    "src": "/story-images/the-birthday-rental.webp",
+    "alt": "White roller skates under a disco ball on an empty purple rink.",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustration for Creepy Chronicles."
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "US",
+    "primaryKeyword": "roller rink ghost story",
+    "secondaryKeywords": [
+      "haunted birthday party"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Compared Which Picture Should I Cut Out? in the archive. Original fiction developed for haunted birthday party."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "Checked the age of the child against the family photographs. The raised hand and anthem signal the final shift in roles."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Title, category, individual synopsis and descriptive slug checked for roller rink ghost story."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original generated cover reviewed for subject clarity. White roller skates under a disco ball on an empty purple rink."
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Chromium rendered the linked story at 390 and 1366 pixels. Cover and time visible, no overflow. Mock direct mode showed one mobile and two desktop frames with external requests blocked."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Local build passed for 51 stories and 66 sitemap URLs including feed and metadata checks."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 22,
+      "charactersEnding": 15,
+      "language": 9,
+      "seo": 9,
+      "visual": 9,
+      "technical": 10
+    }
+  }
+}
