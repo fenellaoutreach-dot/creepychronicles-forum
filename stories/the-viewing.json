@@ -1,0 +1,105 @@
+{
+  "publishedAt": "2026-12-17T20:18:27Z",
+  "id": 59,
+  "title": "The Viewing",
+  "category": "Psychological Horror",
+  "dread": 5,
+  "midnight": false,
+  "paragraphs": [
+    "For the first few minutes inside the mould you can still tell which face is yours.",
+    "You can wrinkle your forehead a little. You can swallow. If you move your tongue over your front teeth you can feel the chip in the left one from the summer you tried to open a bottle with your mouth. These things will be of enormous comfort to you later. Take your time with them.",
+    "I wish somebody had told me that before I sat down in the green chair.",
+    "The studio was in the attic of a former button factory in Leipzig. I'd come to have a cast made of my face for a theatre production in which my character was to lose his head in full view of the audience. It was my first speaking part in two years. I had eleven lines and a very good death.",
+    "The woman doing the casting was called Gisela. She wore a man's watch on the inside of her wrist. While she worked she told me about a holiday she'd taken with her sister, a disastrous week on a houseboat with a toilet that flushed into the kitchen sink.",
+    "I was laughing when she covered my mouth. She tapped my wrist twice to tell me to be still.",
+    "I could breathe through my nose. I could hear the radio playing in the next room and a pigeon walking about on the metal sill. I heard Gisela wash out a bowl. Then I heard her open a door and say, “You've got about twelve minutes.”",
+    "Somebody came over in stocking feet.",
+    "I felt a fingertip touch the outside of the mould exactly where the chip in my tooth was. There was a faint scratching, as if somebody were making a pencil mark.",
+    "A tongue went over my front teeth.",
+    "Mine was flat against the floor of my mouth.",
+    "I put my hands up. Gisela caught them and laid them back on the arms of the chair. Two taps on the wrist. The other tongue explored the gap where I'd had a molar out. It was small and rough and tasted strongly of the little pink tablets my grandmother took for indigestion.",
+    "A voice spoke inside my mouth.",
+    "“Plenty of room back here.”",
+    "I came out of the chair so fast I took Gisela with me. We hit a shelf and about a dozen plaster heads came down. One of them went on screaming long after the others had stopped rolling.",
+    "When she got the mould off, I was on my knees with both hands in my mouth. I could feel only my own tongue. I could taste blood from a scratch I'd made with my thumbnail.",
+    "Gisela sat on the floor beside me. She picked little bits of plaster out of my eyebrows. She said sometimes people panicked when they couldn't see. She asked if I wanted her to ring somebody.",
+    "Behind her, in the wreckage, a white face opened one brown eye.",
+    "I went home on the tram. At every stop I read the name of the street aloud. An old man moved away from me. I kept going because every time I fell silent I could feel somebody behind my teeth getting ready to speak.",
+    "At home I called my grandmother.",
+    "She'd been dead nine years. I knew that. I remember standing in my kitchen looking down at my finger as it dialled a number I thought I'd forgotten. A young woman answered. I tried to apologise.",
+    "“Is the little room still available?” my mouth asked.",
+    "The woman hung up.",
+    "That evening I wrote all eleven lines on the back of an electricity bill. I stood in front of the bathroom mirror and delivered them with my tongue pressed hard against the chip in my tooth. It sounded terrible. I got to the end without interruption.",
+    "Then my reflection opened its mouth a little wider than I had.",
+    "Far back, past the soft arch of the palate, I could see a green chair. A woman sat in it with her face covered, her thin hands folded neatly in her lap. I knew the raised blue veins and the missing tip of the finger she'd caught in a sewing machine.",
+    "I leaned in until my breath clouded the glass.",
+    "My grandmother lifted one hand and tapped twice on the arm of the chair.",
+    "I took the first tram back to the factory in the morning. The door was open. The heads were back on the shelves, each with a strip of paper stuck to its forehead. On the nearest was a name, two dates and a forwarding address. The address was mine.",
+    "Gisela was sitting by the window eating a boiled egg. I showed her the electricity bill. Below my lines, in a cramped old-fashioned hand, somebody had written that the room was damp and the neighbours kept her awake grinding their teeth.",
+    "“She was supposed to have a viewing,” Gisela said. “You left before I could get her out.”",
+    "I asked her to do it now.",
+    "She looked at the watch on her wrist. “Has she had anyone over?”",
+    "I thought about the telephone call. I shook my head.",
+    "Gisela put me back in the chair. She worked quickly this time. As the darkness came down over my eyes I felt a ridiculous little rush of affection for the old woman. I hadn't heard her laugh in nine years. I wondered if I might ask her one thing before she went.",
+    "Then Gisela tapped twice.",
+    "All along my spine, from the base of my skull to the small of my back, somebody started knocking on doors.",
+    "Bedsprings creaked. A baby coughed. I heard a great many pairs of feet coming out onto a landing.",
+    "Gisela tried to pull the mould away. Something on my side held it fast.",
+    "A man's watch fell ticking into my lap.",
+    "You can hear it now, can't you? Just below your chin. You were wondering what that little ticking sound was.",
+    "I've been trying to warn you since she started telling you about the houseboat.",
+    "In a moment she'll say you've got twelve minutes. Whatever you do, keep your tongue on that broken tooth.",
+    "It's the only way I can tell us apart."
+  ],
+  "summary": "An actor sits for a plaster cast of his face. While his mouth is sealed, a second tongue begins to explore the gap left by a missing tooth.",
+  "image": {
+    "src": "/story-images/the-viewing.webp",
+    "alt": "A cracked plaster face with a partly open eye in a dim workshop.",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustration for Creepy Chronicles."
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "DE",
+    "primaryKeyword": "death mask horror story",
+    "secondaryKeywords": [
+      "theatre casting nightmare"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Compared The Teeth He Left Me in the archive. Original fiction developed for theatre casting nightmare."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "The reader’s identity emerges through repeated sensory cues including the chipped tooth and watch."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Title, category, individual synopsis and descriptive slug checked for death mask horror story."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original AI cover reviewed for subject clarity. A cracked plaster face with a partly open eye in a dim workshop."
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Chromium rendered the linked story at 390 and 1366 pixels. Cover and time visible, no overflow. Mock direct mode showed one mobile and two desktop frames with external requests blocked."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Local build passed for 61 stories and 76 sitemap URLs including feed and metadata checks."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 22,
+      "charactersEnding": 15,
+      "language": 9,
+      "seo": 9,
+      "visual": 9,
+      "technical": 10
+    }
+  }
+}

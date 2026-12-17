@@ -1,0 +1,111 @@
+{
+  "publishedAt": "2026-12-17T20:18:27Z",
+  "id": 58,
+  "title": "Seven Press Studs",
+  "category": "Folk Horror",
+  "dread": 5,
+  "midnight": false,
+  "paragraphs": [
+    "We found the yellow coat standing upright half a metre above the water. Sea ran out of its sleeves in two steady streams. In the pocket a mobile phone was ringing.",
+    "My brother Eirik put the engine in neutral. I got the beam of the searchlight on the hood. We could see straight through the neck to the white label sewn inside.",
+    "“That'll be his wife,” Eirik said.",
+    "We'd spent most of the night looking for a man who'd gone out to check a string of pots and failed to come back for supper. His boat had drifted into a little cove north of our village in western Norway. There was a dog aboard, a flask of soup and a tin of tobacco with the lid still off.",
+    "The dog was with us now. When the phone rang again he pushed his muzzle into the space behind my knees so hard I nearly fell.",
+    "Eirik brought us alongside. I slipped the hook through the loop at the back of the coat and pulled.",
+    "The boat went over so far the gunwale took water.",
+    "I let go. The hook hung there at an angle, its wooden shaft trembling under the strain. Far below us, down where the light gave out, something pale turned over.",
+    "The phone stopped.",
+    "A woman's voice came over our radio. She asked if we'd found her husband. Eirik told her we had his coat.",
+    "“Is it hanging up?”",
+    "He looked at me.",
+    "“Yes.”",
+    "“Then he's still at work. Please get the dog off the water.”",
+    "We knew the missing man as Knut. He'd been a diver before his hands went bad. He could still tie a knot if you gave him time, but he needed both palms to lift a cup. I'd seen him on the quay once trying to fasten the press studs of that yellow coat with his teeth.",
+    "One by one, while we watched, the studs began to come undone.",
+    "Inside the coat was a narrow flight of iron rungs going down through the surface of the fjord. Water curved away from the opening like the lip of a glass. A little square of light moved about at the bottom.",
+    "Then we heard Knut call up for a spanner.",
+    "Eirik laughed once, the way you do when you've been worried sick about somebody and find them doing something ordinary and stupid. He fetched the tool roll. He asked what size.",
+    "“Seventeen. And keep your voices down. I've got most of them asleep.”",
+    "I took the radio into the wheelhouse and asked his wife what he was doing down there.",
+    "“Have you ever had a bad tooth?” she asked.",
+    "I said I had.",
+    "“Did you ever lie awake trying to leave it alone with your tongue?”",
+    "Outside, my brother had tied the spanner to a length of cord. He was paying it down the hole.",
+    "“That's what the boats are like for them,” she said. “All day going back and forth over the same sore spot. He used to go down twice a year to tighten the plates. Now it's every week.”",
+    "The cord went slack. Eirik wound it in. In place of the spanner there was a small silver spoon with a crooked handle.",
+    "I knew that spoon. Our mother had bent it to fit the grip of our father's right hand after his stroke. We'd put it in the pocket of his good suit before they closed the coffin.",
+    "Eirik turned the spoon over. Dad's initials were scratched on the back.",
+    "From the bottom of the ladder our father said, “Boys, my soup's gone cold.”",
+    "The dog began to howl.",
+    "I got to Eirik just as he put a boot on the first rung. He shoved me hard against the rail. He was crying, making the same awful gulping sound he'd made at the funeral when the music started too soon.",
+    "Dad called again. This time he used the name he'd given Eirik when he was small and couldn't pronounce his own.",
+    "My brother went down.",
+    "I lay across the opening with my arm through the sleeve of the coat and caught him by the belt. In the light below I saw Knut on his knees on a broad sheet of metal, turning a bolt with both hands. Around him, stretching away into the dark, were thousands of sheets just like it.",
+    "Under each one a pair of lips worked at the edges.",
+    "The nearest had got a corner up. A grey tongue as broad as our boat slid underneath and ran lovingly along the underside of the plate. On its wet surface stood my father's upper dentures, rocking a little with each word.",
+    "“Come and give me a kiss.”",
+    "Eirik saw them. I felt him start to climb.",
+    "Knut looked up. He had the spanner between his teeth now. With considerable difficulty he got one hand up to his chest and made a little pinching motion with his fingers.",
+    "I understood. I waited until my brother was over the rail. Then I snapped the coat shut.",
+    "The last stud caught a little tuft of white hair.",
+    "At dawn we took the dog to Knut's wife. She fed him soup out of the flask and asked me how many fastenings I'd closed.",
+    "“Six,” I said.",
+    "She put the flask down.",
+    "We went out to the shed where she kept his old work clothes. She took an identical coat off a peg and laid it on the floor. There were seven studs. The lowest was tucked away under a fold of yellow rubber.",
+    "As we stood looking at it the dog came in. He sniffed along the hem. His tail began to beat against the boards.",
+    "Out in the kitchen a chair scraped back. A cup rattled violently against a saucer. Knut's wife took a step towards the sound.",
+    "Then the rattling stopped.",
+    "Through the open door we watched a man with Knut's face lift the cup quite steadily in one hand. With the other he took my father's teeth out of his mouth and set them on the table to cool."
+  ],
+  "summary": "Two brothers searching a Norwegian fjord find an empty coat suspended above the water. Their dead father calls up through its open collar.",
+  "image": {
+    "src": "/story-images/seven-press-studs.webp",
+    "alt": "A yellow raincoat hangs above the water in a fishing boat’s searchlight.",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustration for Creepy Chronicles."
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "NO",
+    "primaryKeyword": "Norwegian fjord horror story",
+    "secondaryKeywords": [
+      "deep sea folk horror"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Compared Seven Hooks in the archive. Original fiction developed for deep sea folk horror."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "The bent spoon, dentures and diver’s injured hands identify the speaking presence and the impostor."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Title, category, individual synopsis and descriptive slug checked for Norwegian fjord horror story."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original AI cover reviewed for subject clarity. A yellow raincoat hangs above the water in a fishing boat’s searchlight."
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Chromium rendered the linked story at 390 and 1366 pixels. Cover and time visible, no overflow. Mock direct mode showed one mobile and two desktop frames with external requests blocked."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Local build passed for 61 stories and 76 sitemap URLs including feed and metadata checks."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 22,
+      "charactersEnding": 15,
+      "language": 9,
+      "seo": 9,
+      "visual": 9,
+      "technical": 10
+    }
+  }
+}

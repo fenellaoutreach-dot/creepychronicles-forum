@@ -1,0 +1,106 @@
+{
+  "publishedAt": "2026-12-17T20:18:27Z",
+  "id": 60,
+  "title": "Turn the Footage Upside Down",
+  "category": "Urban Legends",
+  "dread": 5,
+  "midnight": false,
+  "paragraphs": [
+    "At the inquiry they played the first forty seconds of my helmet footage six times. They wanted to know why I'd stopped walking. On the big projection screen you could see a red tricycle, a shopping trolley on its side and a band of brown water running along the bottom of the drain.",
+    "I asked them to turn the picture upside down.",
+    "The woman operating the laptop looked at the chairman. He gave her a little nod.",
+    "When the picture turned, one of the men at the back got up and left. He was the only other person in the room who'd been down there with me.",
+    "My name is Mae Ellis. I spent eleven years inspecting stormwater tunnels around Brisbane. Most of what we found was ordinary rubbish. Balls, tyres, the occasional set of false teeth. You get interested in the way things travel. Once I found the two halves of a plastic dinosaur four suburbs apart.",
+    "The tricycle interested me because I'd seen it that morning in the locked yard at our depot. I'd put it there myself after pulling it out of a culvert the previous week. I'd even fixed the bell. My niece was coming up for the holidays.",
+    "On the recording you can hear the bell go twice.",
+    "That's when I stopped.",
+    "Above the tricycle, on the curved roof of the tunnel, were two black handprints. As I watched, the fingers of the left one peeled away from the concrete, one at a time, and the hand moved forward about half a metre.",
+    "My torch was pointed straight at it. I could see the little trembling cords in the wrist. Beyond the wrist there was only the ordinary grey of damp concrete.",
+    "I told Rob to back up.",
+    "He was twelve metres behind me at the junction, marking a crack. He asked if I'd seen a snake. I said I didn't know what I'd seen. Then the bell went twice more and he came up beside me.",
+    "“Who's the little bloke?” he asked.",
+    "I couldn't see a child. Rob pointed to the screen on his inspection camera. He'd been filming the crown of the pipe and had the display rotated so he could read the markings.",
+    "In the upside-down picture a little boy sat on the tricycle with his bare feet on the pedals. Behind him a very long woman crawled on her hands and knees. She'd stretched her neck around his shoulder so that her mouth was right beside his ear.",
+    "The boy was looking at us with the exhausted patience of a child who's been told to do something difficult for company.",
+    "He rang the bell.",
+    "In front of us the empty tricycle rolled a few centimetres upstream.",
+    "Rob turned the display the right way up. The boy and the woman disappeared. On the ceiling the black hands kept coming.",
+    "We started back for the junction. There was a ladder there and daylight coming down through a grate. I could smell cut grass from the oval above us. Somebody was mowing in long passes. Every time the engine noise faded I could hear the woman whispering.",
+    "“Try the lady this time.”",
+    "A small voice said, “Auntie Mae?”",
+    "I don't have a nephew. I have a niece called Georgia who was six that summer and had a whistle in her nose when she slept. The voice had that same little whistle between the words.",
+    "I turned round.",
+    "The tricycle was right up against my boots. A wet patch the size of a child's bottom spread across the front of my shirt. I felt the weight of someone settling on my hip and two little arms sliding round my neck.",
+    "I put my hand under the weight. Pure reflex. I've carried Georgia like that since she was big enough to hold her head up.",
+    "Rob shouted at me to put him down.",
+    "On his screen the little boy was still sitting on the tricycle.",
+    "The woman had gone.",
+    "The weight on my hip increased. Something hard and narrow pressed into the soft place under my jaw. I could hear a sound like a dog drinking very fast. In the recording my face comes close to the wall and stays there for nineteen seconds.",
+    "What the microphone didn't pick up was the perfectly ordinary conversation taking place against my ear.",
+    "The woman asked how old Georgia was. She asked which side of the bed she slept on. She asked if the tooth under her pillow was still there or if somebody had been in to get it.",
+    "I kept saying I didn't know. It was the truth. My sister and I had barely spoken since our father's funeral.",
+    "Rob got us out. He won't talk about how. In the footage you see him take the bell off the handlebars. You see him hold it up to the grate and ring it twice.",
+    "Then the picture fills with grass.",
+    "The groundskeeper was missing when the ambulance came. His mower went on in a straight line until it hit the cricket nets.",
+    "That's why there was an inquiry.",
+    "After they turned the picture over, the chairman asked if I could identify the woman. I told him I'd never seen her before. He asked me to look closely at what she was wearing.",
+    "There, above the breast pocket on a grey shirt exactly the colour of the concrete, was my name in blue stitching.",
+    "I resigned that afternoon. I drove to my sister's house and we had the long ugly talk we'd been putting off for a year. Georgia came downstairs in her pyjamas and asked if I wanted to see the gap in her teeth.",
+    "I got down on my knees. She took my face between her hands and tipped my head slowly to one side. Then further, until my ear was almost touching my shoulder.",
+    "She looked past me into the empty hall.",
+    "“You were right,” she said. “She looks just like you when you turn her over.”",
+    "From upstairs came two bright little rings.",
+    "My arms went out to catch her before I knew which way she was going to fall."
+  ],
+  "summary": "At an inquiry, a tunnel inspector asks for her helmet footage to be turned upside down. Only then can the panel see who was pushing the tricycle.",
+  "image": {
+    "src": "/story-images/turn-the-footage-upside-down.webp",
+    "alt": "A red tricycle stands in shallow water beneath black handprints on a drain ceiling.",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustration for Creepy Chronicles."
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "AU",
+    "primaryKeyword": "storm drain horror story",
+    "secondaryKeywords": [
+      "Brisbane tunnel horror"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Compared The Baths West of Broken Hill in the archive. Original fiction developed for Brisbane tunnel horror."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "Camera orientation changes the apparent rescue. The bell and the niece’s whistle connect the tunnel to the final visit."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Title, category, individual synopsis and descriptive slug checked for storm drain horror story."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original AI cover reviewed for subject clarity. A red tricycle stands in shallow water beneath black handprints on a drain ceiling."
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Chromium rendered the linked story at 390 and 1366 pixels. Cover and time visible, no overflow. Mock direct mode showed one mobile and two desktop frames with external requests blocked."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Local build passed for 61 stories and 76 sitemap URLs including feed and metadata checks."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 22,
+      "charactersEnding": 15,
+      "language": 9,
+      "seo": 9,
+      "visual": 9,
+      "technical": 10
+    }
+  }
+}
