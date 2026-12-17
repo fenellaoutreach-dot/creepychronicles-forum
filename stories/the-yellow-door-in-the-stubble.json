@@ -1,0 +1,106 @@
+{
+  "publishedAt": "2026-12-17T07:51:17Z",
+  "id": 55,
+  "title": "The Yellow Door in the Stubble",
+  "category": "Time Slips",
+  "dread": 4,
+  "midnight": false,
+  "paragraphs": [
+    "There are seventeen doors in the county museum. Sixteen open into rooms. The yellow one opens into a Wednesday in August when the wheat was already off and my father still had both his legs.",
+    "I used to take school groups through the building. On rainy days the teachers liked to let the children work the butter churn for a while. It wore them out nicely before the bus ride home. On clear days we went out back to look at the yellow door, which stood in a frame of its own in the stubble field behind the museum.",
+    "I told them about the tornado that carried it six kilometres across the Saskatchewan prairie without breaking the little pane of glass at the top. I showed them the twisted nail in the jamb and the dent where a piece of gravel had hit the brass knob.",
+    "I never took the key off the chain around my neck.",
+    "One afternoon a girl in a purple windbreaker raised her hand.",
+    "“Why is that man waving his pants?”",
+    "I was tall enough to see through the glass without standing on anything. The children usually needed a boost. This girl had come prepared with a pair of little pink binoculars and was lying on her stomach looking through the gap under the door.",
+    "I got down beside her.",
+    "Across the field on the other side my father was standing in his underwear, swinging his work trousers above his head. Behind him a long grey funnel hung from a green sky. He had about a minute before the roof came off the machine shed.",
+    "I sent the children inside with their teacher. Then I unlocked the door.",
+    "Dad came through at a run. He knocked me over and landed on top of me, smelling of diesel and the peppermints he kept in the glove box. I kicked the door shut with my boot.",
+    "For a little while we lay there in the sun. He was thirty-two. I was fifty last Christmas. He had a smear of axle grease across his forehead that I'd spent most of my life remembering as a deep cut.",
+    "“Where's the boy?” he said.",
+    "I told him who I was. He took it better than I'd expected. He asked me the name of the dog we'd buried under the lilacs and what I'd put in the grave with her. When I said a wooden spoon because she'd liked to lick the gravy off it, he started to cry.",
+    "Then he got up and tried the door.",
+    "“Open it. I left you under the tractor.”",
+    "I knew where he'd left me. I still had a little patch on the back of my head where the hair grew in white. The tractor had rolled when the shed came down. Dad got his legs under the rear wheel trying to pull me clear. We spent the next twenty years arranging the world so he could get around it in a chair.",
+    "He died the year we finally got the bathroom right.",
+    "“You go back in there and you'll lose your legs,” I said.",
+    "He looked at me as if I'd just reminded him to take his lunch.",
+    "“Right. Can I borrow your trousers?”",
+    "I had a better idea. In the museum we had a long steel jack from a railway maintenance crew. We had chains and a good length of oak and a pair of stout boots that had belonged to the first woman to carry mail in the district. Dad got the boots on. I dragged the jack out on a handcart.",
+    "When we opened the door the sky was blue. A boy of six sat in the stubble eating a peppermint. Behind him the machine shed stood whole and square.",
+    "Dad took a step forward. The boy raised a hand.",
+    "“Have you got them?”",
+    "Dad stopped.",
+    "I asked what he meant.",
+    "“My pants,” Dad said quickly. “I promised him a ride on my shoulders if he found my pants.”",
+    "The boy spat the peppermint into his palm. It was a little white tooth.",
+    "“Last time you said you needed more time to grow some new ones.”",
+    "I looked at Dad. He had backed up against the handcart. The brass knob was jumping in my grip as something on the far side tried to pull the door wide.",
+    "“How many times have you been through here?” I asked.",
+    "Dad looked down at the boots.",
+    "“Sometimes I get as far as the road.”",
+    "In the distance the funnel began to form. The boy got to his feet. Under his shirt I could see two long shapes moving against each other like the knees of somebody pedalling a bicycle.",
+    "I caught Dad round the waist. We fell backwards through the door together. For one terrible second something had hold of his boot. Then the old leather gave and the door slammed shut.",
+    "We took the hinges off that evening. We put the yellow door flat on the floor of the museum basement and piled forty boxes of municipal records on top of it. Dad slept on my couch. In the morning I found him in the kitchen making toast, standing first on one foot and then the other for the sheer pleasure of it.",
+    "He stayed for eleven days.",
+    "On the twelfth I woke to the sound of a wooden spoon tapping on the front door. I went downstairs. The girl in the purple windbreaker was on the front step with her class photograph and a question about the man in the field.",
+    "Behind her, all the way along the pavement, stood children holding wooden spoons.",
+    "Dad called from the kitchen to ask who it was.",
+    "I looked down at the photograph. In the back row, peering over the shoulders of the other children, was a boy with a patch of white hair. His smile showed a single gap.",
+    "It came to me then that Dad had asked about the dog and the spoon every time he'd come home from hospital. Even when I was grown.",
+    "I turned to warn him.",
+    "He was already halfway across the lawn in his underwear, waving his trousers at a yellow rectangle of sunlight on the road."
+  ],
+  "summary": "A museum guide unlocks a door into the afternoon of a tornado. His young father runs through it, desperate to rescue the boy he left behind.",
+  "image": {
+    "src": "/story-images/the-yellow-door-in-the-stubble.webp",
+    "alt": "A yellow door stands in a stubble field beneath green clouds and a distant tornado.",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustration for Creepy Chronicles."
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "CA",
+    "primaryKeyword": "Saskatchewan tornado horror story",
+    "secondaryKeywords": [
+      "prairie museum time slip"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Compared The Door That Wasn’t There in the archive. Original fiction developed for prairie museum time slip."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "The spoon changes from a family memory to a repeated identity test. The door opens on a recurring harvest afternoon."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Title, category, individual synopsis and descriptive slug checked for Saskatchewan tornado horror story."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original generated cover reviewed for subject clarity. A yellow door stands in a stubble field beneath green clouds and a distant tornado."
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Chromium rendered the linked story at 390 and 1366 pixels. Cover and time visible, no overflow. Mock direct mode showed one mobile and two desktop frames with external requests blocked."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Local build passed for 56 stories and 71 sitemap URLs including feed and metadata checks."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 22,
+      "charactersEnding": 15,
+      "language": 9,
+      "seo": 9,
+      "visual": 9,
+      "technical": 10
+    }
+  }
+}

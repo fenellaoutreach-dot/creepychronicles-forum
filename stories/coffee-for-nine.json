@@ -1,0 +1,109 @@
+{
+  "publishedAt": "2026-12-17T07:51:16Z",
+  "id": 53,
+  "title": "Coffee for Nine",
+  "category": "Creepypasta",
+  "dread": 4,
+  "midnight": false,
+  "paragraphs": [
+    "According to the police report, I served the same cup of coffee to nine different men between midnight and six in the morning. I'll give them that. It was the part about me knowing what was in it that cost me my job.",
+    "I was a waitress at the Lucky Penny off the interstate in Kentucky. We had six booths, a counter and a pie case that hummed the first three notes of Happy Birthday. On a quiet night you could get a surprising amount of sewing done between customers.",
+    "The first man came in at twelve ten. He had a split lip and a clean white shirt buttoned wrong. He asked for coffee and a needle and thread.",
+    "“Want me to fix that for you?” I said, pointing at his shirt.",
+    "He put a hand over his mouth.",
+    "“I can do it myself.”",
+    "I gave him my little hotel sewing kit and a cup with two red stripes. He sat down by the window. I went back to hemming a pair of pants for my sister's wedding.",
+    "When I looked up he'd knocked his cup over. Coffee had run across the yellow table in the shape of a man's face in profile. You could see the bump on the nose and the little dip between the mouth and chin. A line of bubbles made a row of teeth.",
+    "The man in the booth had stitched his lips together with blue thread.",
+    "I dropped my sewing and ran for the phone. By the time the dispatcher asked for the address he was out the door and running across the wet parking lot. A truck went between us. I lost sight of him in the rain.",
+    "Earl came out of the kitchen with a towel over his shoulder. He listened to my account of things, looked at the table and asked me if anybody had touched the coffee.",
+    "I said no.",
+    "“Good. Go get a straw.”",
+    "He put the straw against the edge of the spill and blew gently until the face slid back into the cup. Then he set it upright and put it on the warmer.",
+    "I asked him what the hell he was doing.",
+    "“Waiting for somebody who can keep it down.”",
+    "The second man was a trucker I knew slightly. He'd been coming in for years for the hot brown and a slice of pie to go. Earl put the striped cup on my tray. I took it off. He put it back.",
+    "“You saw that fella's mouth,” he said. “You think he'd have done that if he had somewhere else to put it?”",
+    "I should have walked out then. Instead I took the trucker his coffee. I told myself Earl had washed the cup. You can convince yourself of just about anything when you owe your little sister four hundred dollars and she's already paid for the dress.",
+    "The trucker took a sip. His face went soft. He put both hands flat on the counter.",
+    "In a high, sweet voice he said, “Daddy, I got my foot caught.”",
+    "Then he threw up black coffee all over his plate.",
+    "Earl caught most of it in the cup. The trucker left without his pie.",
+    "By the fifth man I had the story in pieces. A little girl. A gravel pit full of rainwater. A car with the back window down two inches. Somebody standing on the bank trying to decide whether to get his good shoes wet.",
+    "Every man got a few words further before the coffee came back up. Every time, Earl was waiting with the cup.",
+    "At four I went into the kitchen looking for my purse. On the shelf above the grill was a photograph of Earl in a white shirt beside a little girl in a paper crown. They were sitting in the window booth. Between them was a birthday cake with a slice missing.",
+    "I took it out to him.",
+    "“Was she yours?”",
+    "He rubbed a spot of grease off the glass with his thumb.",
+    "“She would've been about your age now.”",
+    "For the first time that night I felt sorry for him. I thought I understood why he was making strangers swallow the worst thing that had ever happened to him. I thought he wanted to hear his daughter's voice.",
+    "Then the ninth man got to the end.",
+    "He was a state trooper who'd come to take my statement about the first customer. I watched him drink the coffee. He tried to get up halfway through and Earl leaned over the counter and held him down by the shoulders.",
+    "“Daddy,” the trooper said, “I got my foot caught. Go get that man in the white shirt. He's got a hammer in his car.”",
+    "He swallowed hard.",
+    "“Daddy, why are you giving him money?”",
+    "Earl let go.",
+    "The trooper drew a long breath through his nose. He looked down at his hands as if he'd just been given a pair he'd always wanted. Then he reached across the counter and picked up the photograph.",
+    "“That's him,” he said in the little girl's voice.",
+    "I locked Earl in the walk-in cooler and called the police again.",
+    "They found the car in the pit that afternoon. They found a hammer in the trunk. They found the girl's father living in a nice brick house outside Louisville with two grown sons and a fishing boat.",
+    "They never found the trooper. His cruiser sat out front for a week with a little pink paper crown cut from a takeout menu on the driver's seat.",
+    "My sister got married in June. At the reception a tall man in a dark suit asked me to dance. I recognized the split lip, healed now, and the little blue dots around his mouth.",
+    "“You got her out,” he said.",
+    "I told him I thought we had.",
+    "He smiled with enormous relief. Then he handed me my sewing kit. Every needle was threaded.",
+    "Across the room the best man tapped his glass to start the speeches. My sister leaned toward her new husband for a kiss.",
+    "In every cup on every table, the coffee turned to look at her."
+  ],
+  "summary": "A waitress serves nine men the same cup of coffee. Each gets a little further through a missing girl’s story before he has to spit it out.",
+  "image": {
+    "src": "/story-images/coffee-for-nine.webp",
+    "alt": "Spilled coffee forms a face beside a striped mug in a neon-lit diner.",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustration for Creepy Chronicles."
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "US",
+    "primaryKeyword": "Kentucky diner horror story",
+    "secondaryKeywords": [
+      "night shift waitress fiction"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Compared The Night Shift at Window Six in the archive. Original fiction developed for night shift waitress fiction."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "The witness statement links the sewing kit and wedding reception. The photograph creates a false assumption about Earl."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Title, category, individual synopsis and descriptive slug checked for Kentucky diner horror story."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original generated cover reviewed for subject clarity. Spilled coffee forms a face beside a striped mug in a neon-lit diner."
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Chromium rendered the linked story at 390 and 1366 pixels. Cover and time visible, no overflow. Mock direct mode showed one mobile and two desktop frames with external requests blocked."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Local build passed for 56 stories and 71 sitemap URLs including feed and metadata checks."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 22,
+      "charactersEnding": 15,
+      "language": 9,
+      "seo": 9,
+      "visual": 9,
+      "technical": 10
+    }
+  }
+}

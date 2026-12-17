@@ -1,0 +1,100 @@
+{
+  "publishedAt": "2026-12-17T07:51:16Z",
+  "id": 52,
+  "title": "The Candles Under the Chairlift",
+  "category": "Haunted Places",
+  "dread": 4,
+  "midnight": false,
+  "paragraphs": [
+    "Nobody who fell from the old chairlift ever hit the ground. This was the part the village council wanted me to leave out of the anniversary booklet.",
+    "“Could we say we had an excellent safety record?” asked the mayor.",
+    "We were sitting in the bakery in a little village in Valais, eating the broken biscuits my aunt put aside for municipal business. I asked him what we were going to say about the candles.",
+    "“Atmosphere,” he said, after some thought.",
+    "There were twenty-three of them. Every evening in winter a member of the ski club walked up through the pines under the cable and lit a stub of white wax in each of the little hollows in the snow. You had to do it in order, starting at the bottom. You carried a long match in a pair of kitchen tongs. You kept your face well away from the hollow.",
+    "My aunt had a round white scar on her chin where a man had tried to kiss her in 1974.",
+    "I had come home from Lausanne for six weeks to interview the surviving employees. The lift was coming down in March. A hotel was going up on the site of the lower station and the owners wanted something handsome to leave beside the beds.",
+    "My first interview was with Paul, who had operated the lift for forty years. He brought a tobacco tin full of little paper tickets. Each had a name on it in pencil, a date, and two numbers separated by a short vertical line.",
+    "“Age and weight?” I asked.",
+    "“Height of the seat. Height of the snow.”",
+    "The difference in the first case was eleven metres. In the last it was less than half a metre. A woman had slipped off while reaching for a dropped glove. Her husband had seen the pompom on her hat disappear through a crust of snow thin enough to see the grass underneath.",
+    "Paul tipped the tin towards me. Under the tickets was a small red pompom with a bit of scalp still attached.",
+    "“Her husband tried,” he said.",
+    "That night I took my aunt's turn with the candles. I had a recorder in my pocket. At the first hollow I lowered the match and heard a faint pleased intake of breath. At the second I heard somebody chewing. At the third a woman's voice asked me in French if the bus still stopped outside the post office.",
+    "I said it did.",
+    "All along the slope above me the snow began to settle with a soft succession of thumps. Little dishes appeared in the surface between the trees. Hundreds of them. Some no bigger than a saucer, others wide enough to park a car in.",
+    "The woman said, “Oh, good. We can go in groups.”",
+    "I ran back down to the bakery. My aunt made me stand in the sink in my socks while she poured warm water over my ankles. With the last of the snow a set of small clear fingernails went down the plughole.",
+    "“You answered,” she said.",
+    "I played her the recording. After the woman's question came my own cheerful voice giving directions to the bus stop. I had no memory of offering directions. I went on to describe the bakery, the side entrance, the location of the spare key and the little room under the eaves where I slept.",
+    "My aunt listened twice. Then she rang Paul.",
+    "We spent the rest of the night getting the red chair out of storage. It was the first chair they'd taken off the line, a heavy steel bench with a wooden seat. We dragged it uphill on a sledge and Paul fixed it to the cable above the third hollow. By morning the snow had risen to within a hand's breadth of the seat.",
+    "“Sit,” he said.",
+    "I sat. My aunt tucked a blanket over my knees. Paul went down to the station. The motor coughed into life and I felt the familiar little kick in the back of my legs.",
+    "We travelled downhill at walking pace. Behind me the snow rose up in two neat columns, like the wake of a boat. My aunt walked alongside, lighting the candles in reverse order.",
+    "At the second hollow a weight came down beside me. The bench creaked. A wet woollen shoulder pressed against mine.",
+    "“Do you have change for the bus?” the woman whispered.",
+    "I kept my mouth shut.",
+    "At the first hollow my aunt blew out her match. The chair swung round the big wheel at the bottom. The weight lifted. Through the falling snow I saw a crowd on the pavement outside the post office, standing in pairs with their backs to me.",
+    "The morning bus came round the corner. My aunt held her breath until it had gone.",
+    "The pavement was empty.",
+    "We finished the booklet in February. On the last page I put a photograph of the red chair and a paragraph about the volunteers who kept the mountain lit. The mayor ordered six hundred copies.",
+    "Yesterday a woman from the hotel sent me a proof of the little map they'd added inside the back cover. She wanted to know if the dotted line was a public footpath.",
+    "I enlarged it on my screen. It began at the bus stop, went round the bakery and climbed three flights of stairs. At the end of the line someone had drawn a tiny bed.",
+    "I rang my aunt. She answered on the first ring, breathless and cross.",
+    "“Where are you?” she said. “I've been knocking for ten minutes.”",
+    "“I'm in Lausanne.”",
+    "There was a long pause. I heard the little brass handle of my bedroom door turn in her hand.",
+    "“Then who's been telling me to come in?”"
+  ],
+  "summary": "A village historian goes out to light twenty-three candles beneath a Swiss chairlift. The woman under the third one wants directions to the bus.",
+  "image": {
+    "src": "/story-images/the-candles-under-the-chairlift.webp",
+    "alt": "A red chairlift hangs above a winding trail of candles in snowy pines.",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustration for Creepy Chronicles."
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "CH",
+    "primaryKeyword": "Swiss Alps chairlift horror story",
+    "secondaryKeywords": [
+      "haunted mountain lift"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Compared The Bell Under the Snow in the archive. Original fiction developed for haunted mountain lift."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "The bus question leads to the spoken directions and the map of the bedroom. Winter setting in a fictional village."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Title, category, individual synopsis and descriptive slug checked for Swiss Alps chairlift horror story."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original generated cover reviewed for subject clarity. A red chairlift hangs above a winding trail of candles in snowy pines."
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Chromium rendered the linked story at 390 and 1366 pixels. Cover and time visible, no overflow. Mock direct mode showed one mobile and two desktop frames with external requests blocked."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Local build passed for 56 stories and 71 sitemap URLs including feed and metadata checks."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 22,
+      "charactersEnding": 15,
+      "language": 9,
+      "seo": 9,
+      "visual": 9,
+      "technical": 10
+    }
+  }
+}
