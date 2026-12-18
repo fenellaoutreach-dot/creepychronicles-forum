@@ -1,0 +1,108 @@
+{
+  "publishedAt": "2026-12-18T18:22:08Z",
+  "id": 62,
+  "title": "The Weight of a Sock",
+  "category": "Creepypasta",
+  "dread": 5,
+  "midnight": false,
+  "paragraphs": [
+    "My sister called me at work to ask if I was pulling her hair.",
+    "I told her I was a little old for that now. Besides, she was in bed in Pawtucket and I was eight miles away, up to my elbows in somebody else’s underwear.",
+    "“Okay,” Jo said. “Do whatever you just did again.”",
+    "I took my hand off the phone and tugged at the black hair caught in the cuff of a white athletic sock.",
+    "“Ow. Jesus, Annie.”",
+    "We did it twice more. On the third pull she told me exactly how many times I’d wound it around my finger.",
+    "There were four of us girls growing up and a single bathroom. I could tell whose hair I’d fished out of the drain in the dark. Jo’s had that funny kink every few inches where it tried to curl and gave up. The hair in the sock was hers.",
+    "I let go. She said she could still feel the weight of the sock.",
+    "For six years I ran the overnight wash and fold at a place on a corner across from a funeral home. We got a lot of restaurant work and the occasional sad bag of clothes from the nursing home up the hill. This was a new customer. A man with a little silver hoop in each ear had dropped off a mesh sack of white socks and paid in advance.",
+    "“He wanted the big dryer on the end,” said Lucy, who’d stayed late to do her own sheets. “I told him he could have whatever he wanted for twenty bucks.”",
+    "The big dryer had twelve minutes left. Through the round window I could see the rest of the socks falling in a slow white avalanche. Something dark was beginning to collect in the spaces between them.",
+    "Jo made a little noise like she’d stepped into a hot bath.",
+    "I opened the dryer.",
+    "“Oh, thank God,” she said.",
+    "Lucy took one look inside and went for the broom. I got her to bring the big orange scissors instead. We stood there with the phone on speaker trying to decide how much of the hair we could safely cut.",
+    "“Just do the one in the sock,” Jo said. “See what happens.”",
+    "I snipped it.",
+    "She laughed. I knew that laugh. When she was nine she’d put her hand through a storm door and laughed like that all the way to the hospital.",
+    "“Annie, there’s a little piece of my room missing.”",
+    "She sent a picture. There was her bed with the iron headboard, the glass of water on the radiator, the yellow wallpaper our father had put up thirty years ago. A narrow strip of the picture, running from the ceiling to the carpet, showed a bright green tile wall.",
+    "I looked up at the tiles behind the big dryer.",
+    "Lucy had already cut through a handful.",
+    "Across the front of my sister’s nightgown a row of tiny green squares opened like the holes on a roll of movie film. I could see her through them. She was sitting upright against the pillows, holding her phone out in front of her with both hands.",
+    "A very thin man was standing in the gap beside her bed.",
+    "I recognized the earrings.",
+    "He had to stand sideways. His nose and chin made bumps in the wallpaper. As I watched, he took a long breath and worked one shoulder through to Jo’s side.",
+    "“Get out of there,” I said.",
+    "She ran for the hall. The hair came streaming out of the dryer so fast it burned a line across my wrist. Hundreds of white socks hit the floor. At the end of its run the hair went taut and I heard my sister fall.",
+    "Lucy got down on her knees and started working the knots out with a fork from her dinner. Every inch she freed I fed through the holes. Jo crawled down the stairs on her stomach, sobbing with the effort of keeping her head up.",
+    "Behind her the man was having trouble with his hips.",
+    "“Where did you meet him?” I asked.",
+    "“I didn’t.”",
+    "“Think, honey.”",
+    "Then I remembered something. Sunday afternoon, Jo cutting my bangs over the kitchen sink. A knock at the back door. A man collecting for a charity that made wigs. We’d laughed about how little he’d get for his trouble.",
+    "I’d emptied the hairbrushes into his envelope myself.",
+    "There was a buzzer at the front of the laundry. It went off as Lucy teased the last knot loose. My sister got to her feet and out the front door of the house.",
+    "The man with the earrings came in to pick up his order.",
+    "I could still see his other end struggling in the wall upstairs. He followed my eyes and gave a little shrug.",
+    "“Hard to get a good fit on the first try,” he said.",
+    "Lucy hit him in the mouth with the broom handle. He folded up sideways like a lawn chair and slipped between the tiles. For a while we could hear him sliding around behind the plumbing.",
+    "Jo spent the rest of the night at the police station. In the morning we bought clippers and shaved each other’s heads in the parking lot. We burned the hair in a coffee can.",
+    "That was in April. The landlord has painted over the green strip six times. Jo keeps a heavy wardrobe pushed up against it now.",
+    "I went back to work last night. I owe Lucy nearly three months of rent and she pulled a few strings for me.",
+    "On the folding table was a little brown envelope with my name on it. Inside were the short, blunt ends of my bangs.",
+    "I felt the first prickling just above my eyebrows.",
+    "Across the street the embalmer was switching on the lights in the basement of the funeral home. A bright little rectangle appeared in the pavement at my feet.",
+    "Somebody down there was opening a drawer."
+  ],
+  "summary": "An overnight laundry worker pulls a hair from a sock. Eight miles away in Pawtucket, her sister feels every tug.",
+  "image": {
+    "src": "/story-images/the-weight-of-a-sock.webp",
+    "alt": "Black hair tangled inside a glowing laundromat dryer",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustration for Creepy Chronicles."
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "US",
+    "primaryKeyword": "laundromat horror story",
+    "secondaryKeywords": [
+      "Rhode Island night shift horror"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Compared The Night Shift at Window Six in the archive. Original fiction developed for Rhode Island night shift horror."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "The Sunday haircut establishes how the customer collected both sisters’ hair."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Title, category, individual synopsis and descriptive slug checked for laundromat horror story."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original AI cover reviewed for subject clarity. Black hair tangled inside a glowing laundromat dryer"
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Chromium rendered the linked story at 390 and 1366 pixels. Cover and time visible, no overflow. Mock direct mode showed one mobile and two desktop frames with external requests blocked."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Local build passed for 66 stories and 81 sitemap URLs including feed and metadata checks."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 23,
+      "charactersEnding": 15,
+      "language": 9,
+      "seo": 9,
+      "visual": 9,
+      "technical": 10
+    }
+  }
+}

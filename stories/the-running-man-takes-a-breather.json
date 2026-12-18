@@ -1,0 +1,112 @@
+{
+  "publishedAt": "2026-12-18T18:22:10Z",
+  "id": 65,
+  "title": "The Running Man Takes a Breather",
+  "category": "Urban Legends",
+  "dread": 5,
+  "midnight": false,
+  "paragraphs": [
+    "For the first six months of his working life the little green man above the fire door did exactly what I’d paid him to do. Then one Friday in March I caught him taking a breather.",
+    "He had both hands on his knees and his head down.",
+    "I stood on the bonnet of my van for a closer look. The white vinyl was smooth under my thumb. I could feel the edges of the little bent legs and the curve of the back. Somebody had gone to a fair bit of trouble with a craft knife.",
+    "I took a photo for the boys at the shop and went upstairs to get my daughter from ballet.",
+    "By the time we came back down he was off again.",
+    "“Good,” said Ruby. “He’s nearly there.”",
+    "“Nearly where?”",
+    "She pointed down the long concrete aisle of the car park to the next illuminated sign. The little man was halfway through his door.",
+    "“That same one was back by the pay machine when we got here.”",
+    "I make signs for a living. I’d done the whole job under that shopping centre in Adelaide, right down to the stencils for the parents with prams. There were twenty-six exits across three levels. Every last one of those blokes had come off the same roll.",
+    "At home I pulled up the pictures I’d taken for the invoice.",
+    "Twenty-five empty doorways. One little white man leaning forward at a terrific angle on the sign nearest the vehicle entrance.",
+    "I rang my apprentice.",
+    "“Did you go back and finish the basement job after I did the photos?”",
+    "A long silence. Then Dylan said, “You got that call too?”",
+    "He’d been back four times. Each time the centre manager had walked him round pointing out the missing figures. Each time he’d put up another twenty-five.",
+    "“Where are they all going?” I said.",
+    "“Have you looked in the stairwell?”",
+    "I dropped Ruby at her mum’s and drove back with a ladder and a scraper.",
+    "There’s a landing between the bottom two levels where the builders left a patch of concrete so rough we’d had to fix the floor number to a sheet of aluminium. The sheet was hanging off by one screw. A soft white substance was coming out from behind it in thick curls like butter through a grater.",
+    "I swung the sheet aside.",
+    "A hundred little people were trying to get through a crack in the wall. The ones at the back were still running. Their legs went round and round, grinding the ones in front into paste.",
+    "I put the tip of the scraper into the crack and levered it open a fraction.",
+    "An eye looked out at me.",
+    "It was brown with a little yellow wedge in the iris. I know that eye. I’ve had to put drops in it every spring since Ruby was four.",
+    "“Dad,” she whispered, “get away from the door.”",
+    "My phone rang. Ruby’s mum wanted to know if I’d packed the pink tights.",
+    "“Put her on,” I said.",
+    "Ruby came on chewing something crunchy. I could hear the telly in the background. I asked her what she could see.",
+    "“The back of your head.”",
+    "I turned round.",
+    "On the painted wall opposite, right where my shadow fell, a small white girl in a tutu had her face pressed to the surface. One of her eyes was missing. Through the hole I could see the bright green of a fire exit sign.",
+    "“What’s behind me, Rubes?”",
+    "She started crying.",
+    "“It’s getting its shoes on.”",
+    "From the other side of the fire door came the squeak of rubber soles on polished concrete. A double tap as somebody settled a heel. Then the same again, and again, and again, going on for so long I stopped trying to picture the thing that needed all those shoes.",
+    "The little people broke loose. They poured over my boots, up the wall and into the white outline of my daughter. She swelled like a balloon. I could see their tiny elbows pushing out against her cheeks.",
+    "I ran.",
+    "All the way up the ramp the signs went dark behind me. I could hear hundreds of shoes striking the ground in perfect time. At the vehicle entrance I ducked under the boom gate and something took a neat slice off the back of my shirt.",
+    "In the street I looked down. On the footpath my shadow had a small white hand fastened round its wrist.",
+    "I got to Ruby’s mum’s place in twelve minutes. They were in the kitchen. Ruby was sitting on the bench in her pyjamas eating dry cereal out of a mug.",
+    "She held out her hand. I took it.",
+    "For a moment I felt all those little elbows moving under her skin. Then she gave a tremendous burp and a curl of white vinyl came out of her nose.",
+    "We spent the night on the sofa with all the lights off. I told her stories about when she was a baby until the sun came up.",
+    "On Monday I sent Dylan out to cover every sign in the basement with the old fashioned EXIT panels we still had in stock. Big plain letters. No people.",
+    "He sent me a photo when he’d finished. I paid him for the full day and told him to take the van home.",
+    "I still do the ballet run on Fridays. We park in the street now and take the long way round past the bakery. Ruby likes to stop and watch the machine that cuts the bread.",
+    "Today she asked me why the word on the bakery window was spelt funny.",
+    "I looked at the gold letters I’d put up there myself last winter.",
+    "BAK RY.",
+    "Down by the skirting board the E was making surprisingly good progress on its three short legs."
+  ],
+  "summary": "An Adelaide sign maker keeps replacing missing figures on fire exits. His daughter has been watching where they go.",
+  "image": {
+    "src": "/story-images/the-running-man-takes-a-breather.webp",
+    "alt": "Green running man sign above an empty underground car park",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustration for Creepy Chronicles."
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "AU",
+    "primaryKeyword": "exit sign horror story",
+    "secondaryKeywords": [
+      "Adelaide car park horror"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Compared The Last Seat in the Cinema in the archive. Original fiction developed for Adelaide car park horror."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "Clarified the runner travels between panels and checked the apprentice’s count against the hundred trapped figures."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Title, category, individual synopsis and descriptive slug checked for exit sign horror story."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original AI cover reviewed for subject clarity. Green running man sign above an empty underground car park"
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Chromium rendered the linked story at 390 and 1366 pixels. Cover and time visible, no overflow. Mock direct mode showed one mobile and two desktop frames with external requests blocked."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Local build passed for 66 stories and 81 sitemap URLs including feed and metadata checks."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 22,
+      "charactersEnding": 15,
+      "language": 9,
+      "seo": 9,
+      "visual": 9,
+      "technical": 10
+    }
+  }
+}

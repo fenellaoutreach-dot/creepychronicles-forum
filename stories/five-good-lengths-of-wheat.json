@@ -1,0 +1,114 @@
+{
+  "publishedAt": "2026-12-18T18:22:09Z",
+  "id": 64,
+  "title": "Five Good Lengths of Wheat",
+  "category": "Folk Horror",
+  "dread": 5,
+  "midnight": false,
+  "paragraphs": [
+    "The wheat at the head of the table had my mother’s wedding ring on its left hand. By the soup course it had got the ring off and was rolling it back and forth across its knuckles, a trick my mother used to do when she wanted a cigarette.",
+    "My uncle Peter caught me staring.",
+    "“Eat while it’s hot,” he said in English, for the benefit of my husband.",
+    "Will had been taking photographs of the thing all afternoon. He wanted to get a shot of it with the mountains behind it for a calendar he was putting together back home in Bristol. He’d even carried it out onto the balcony, one arm under its knees like a bride.",
+    "Now he leaned close to me and whispered, “Does it get soup?”",
+    "I translated. Nobody laughed.",
+    "It was my first autumn back in Switzerland since Mum had died. My cousins had invited us to the farm above Thun to help clear out her share of the attic. So far we’d found a suitcase of school reports and a box containing the plaster casts of every tooth she’d ever had straightened.",
+    "We’d also found a stack of calendars very much like the one Will had in mind.",
+    "In each October photograph a figure made of wheat sat at the head of this table. The early ones were crude bundles in old clothes. By the time I was born somebody had got good at making hands.",
+    "My grandmother had taught me a little of the craft. You soak the stalks until they bend without breaking. For the fingers you want five good lengths folded double over a loop of string. Pull the string and the fingers close.",
+    "I looked under the table.",
+    "There were strings everywhere. They ran from the wrists of the figure through little brass eyes screwed into the underside of the table and down to the ankles of my relatives. Uncle Peter had three tied to each shoe.",
+    "I came up grinning, relieved to be the butt of a joke.",
+    "“Show him how you do the trick with the ring,” I said.",
+    "Peter put his spoon down.",
+    "“Would you mind getting my tobacco from the kitchen?”",
+    "I followed him in. He had to take little sliding steps to get there. Behind us the wheat scraped its chair back an inch at a time.",
+    "“Your mother wanted to be buried here,” he said.",
+    "“I know.”",
+    "“You scattered her in England.”",
+    "“She changed her mind.”",
+    "He took a long time packing his pipe. Through the open door I could see Will showing my cousins pictures on his camera.",
+    "“Did she tell you why?”",
+    "I thought of Mum in her hospital bed asking me to check between her toes for bits of chaff. I’d spent hours running a damp flannel over her poor swollen feet.",
+    "“She was frightened of something.”",
+    "Peter nodded. “When she was a girl we let her do the mouth. She was the only one who could make our father whistle.”",
+    "He lifted his right heel. In the dining room the wheat put a finger to its lips.",
+    "“Every year we make somebody we miss. We sit together and remember how they used to move. Somewhere around dessert they start helping. For a few minutes you can ask them anything.”",
+    "He let his heel down. The finger stayed where it was.",
+    "“And then?”",
+    "“Then we take them to the grave and give them back.”",
+    "Outside, the church bell struck seven. My cousins began to sing the silly song about the three Chinese men with a double bass that Mum had sung to me in the bath.",
+    "“Where are you going to take her?” I asked.",
+    "He looked so ashamed I knew before he spoke that he’d counted on me bringing the ashes.",
+    "At the table Will was trying to get my attention. He pointed to the empty chair beside him.",
+    "The figure was gone.",
+    "A length of string tightened around Peter’s ankle and he went backwards through the kitchen door. His chin struck the tiles. Every person at the table stood up at once, their knees bending the wrong way under the strain.",
+    "From upstairs came a low familiar whistle.",
+    "I found her in the attic kneeling over the box of plaster teeth. She was trying them on. Each time she closed her jaws a little cloud of white dust came out of her face.",
+    "“Oh, darling,” she said through a set of braces I recognized from her school photographs. “You brought me a lovely strong one.”",
+    "Downstairs my husband cried out.",
+    "I grabbed the string at her wrist and wound it round my palm. I thought I could pull her fingers shut.",
+    "My own hand closed so hard I felt the bones shift.",
+    "She went down the stairs on my legs. I felt every step in my knees as I knelt there in the dust. Through the boards I heard Will pleading with her in the few words of German he knew.",
+    "Then came the quick dry rustle of someone getting into a bed of straw.",
+    "By the time I could move, my cousins were cutting the strings. Peter sat on the floor holding a tea towel to his chin. Will was out on the balcony smoking one of my uncle’s cigarettes.",
+    "He gave up smoking eleven years ago.",
+    "We flew home together. At passport control he put his hand in mine and I felt a small hard circle pressed into my palm.",
+    "“Don’t make a fuss,” he said. “He can still hear you.”",
+    "I’ve had the October photograph printed. It hangs over my desk where I can study the knots. I’ve bought a bale of wheat and a big tin bath and I’ve been practising every night.",
+    "I can do his hands now. Yesterday I got the little finger to bend where he broke it playing cricket.",
+    "Tonight I’m going to try the mouth.",
+    "I need to know where he wants to be buried."
+  ],
+  "summary": "At a family supper above Thun, a woman watches a figure woven from wheat perform her late mother’s favourite trick.",
+  "image": {
+    "src": "/story-images/five-good-lengths-of-wheat.webp",
+    "alt": "A seated wheat figure between two burning candles",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustration for Creepy Chronicles."
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "CH",
+    "primaryKeyword": "harvest doll horror story",
+    "secondaryKeywords": [
+      "Swiss autumn folk horror"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Compared The Thirteenth Leaf in the archive. Original fiction developed for Swiss autumn folk horror."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "The knuckle trick and smoking habit reveal the same presence in two different hosts."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Title, category, individual synopsis and descriptive slug checked for harvest doll horror story."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original AI cover reviewed for subject clarity. A seated wheat figure between two burning candles"
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Chromium rendered the linked story at 390 and 1366 pixels. Cover and time visible, no overflow. Mock direct mode showed one mobile and two desktop frames with external requests blocked."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Local build passed for 66 stories and 81 sitemap URLs including feed and metadata checks."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 23,
+      "charactersEnding": 15,
+      "language": 9,
+      "seo": 9,
+      "visual": 9,
+      "technical": 10
+    }
+  }
+}
