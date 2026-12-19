@@ -1,0 +1,111 @@
+{
+  "publishedAt": "2026-12-19T01:52:43Z",
+  "id": 67,
+  "title": "The House Inside the Spiral",
+  "category": "Paranormal",
+  "dread": 5,
+  "midnight": false,
+  "paragraphs": [
+    "The boy who came to collect his father’s ear brought a bicycle.",
+    "I showed him the size of the thing through the glass doors of the workshop. He stood for a minute doing sums in his head and then asked if we had any string.",
+    "“You could get a piano in the lift,” I told him. “The problem is going to be the tram lines.”",
+    "He laughed politely. He was about nineteen, with the long delicate hands of somebody who spends his evenings taking little screws out of expensive things.",
+    "“I only need the bit he’s in,” he said.",
+    "We were clearing out the teaching collection of a medical museum in Leipzig. I’d spent the morning taking inventory of a cabinet of glass eyes. All afternoon I’d had the sensation of somebody looking over my shoulder to see what I was writing.",
+    "It was a relief to have company.",
+    "The ear was a plaster enlargement of the inner ear, a lovely old piece mounted on iron wheels. You could follow the curl of the cochlea all the way in with your finger. In the dust at the centre of the spiral somebody had drawn a tiny house.",
+    "The boy put his mouth to it.",
+    "“Papa, I’ve got the blue bike. The chain on the other one’s gone again.”",
+    "I heard a man sigh.",
+    "The boy straightened up. “He thinks I ought to learn how to fix it myself.”",
+    "I went round the back looking for a speaker. There was a little tin plate with the maker’s name on it and a brass drain plug about the size of a coin.",
+    "“Please leave that alone,” the boy said.",
+    "A vibration came up through the floor and settled in my bottom teeth. Somewhere in the building a great volume of water was moving through a narrow pipe.",
+    "The boy took off his coat and spread it on the floor under the plug.",
+    "“On second thoughts,” he said, “would you mind?”",
+    "I should have called the director. Instead I fetched a pair of pliers. The plug came away with a small wet pop and a teaspoon of warm brown liquid spilled onto the wool.",
+    "Something pink followed it. I thought it was a worm until it bent at the knee.",
+    "A naked man about the length of a match fell into the lining of the coat. He was quite bald and had a little blue tattoo over his heart. He lay there coughing while the boy carefully folded the coat around him.",
+    "I sat down on the trolley.",
+    "“Would you like some water?” the boy asked.",
+    "I nodded. He got a paper cup from the cooler and held it for me because my hands were shaking.",
+    "“How long was he in there?”",
+    "“Since I was little. He worked here with my mother. She used to bring me in on Sundays so he could hear me read.”",
+    "The little bundle in his lap stirred. A voice as big as any man’s said, “Ask her about the house.”",
+    "I told him the house had been there when I came in that morning.",
+    "“Is there smoke coming out of the chimney?”",
+    "I went to look. A fine line had appeared in the dust above the roof. As I watched it curled back on itself and another little puff rose to take its place.",
+    "The man began to swear.",
+    "His son put him in the breast pocket of his shirt and buttoned it up tight.",
+    "“Have you got a rubber?” he asked me.",
+    "I gave him the one off my desk. He rubbed out the house with such force that the trolley rocked on its wheels. A woman screamed in the next room.",
+    "We went through together. The cabinet of eyes stood open. Every glass eye in it had turned in its socket to look at the wall.",
+    "Against the plaster a patch of yellow light was growing. It had four panes and a little pot of geraniums on the sill. Behind the glass a woman in a blue apron was pulling the pins out of her hair.",
+    "The boy put a hand over his pocket.",
+    "“Mama,” he said.",
+    "She threw up the sash. The smell of onions frying in butter filled the room.",
+    "“Come in before it gets cold.”",
+    "He took a step towards her. The floorboards groaned. His shoe had shrunk inside his sock and he went down heavily on one knee.",
+    "I caught him by the belt and pulled. For a second I had his whole weight in my hands. Then the trousers went slack.",
+    "There were two voices in the shirt now. One of them was calling for me to run.",
+    "I gathered up the clothes and ran straight through the glass doors. The security guard says he opened them for me. I remember glass breaking and a woman laughing so hard she had to stop to catch her breath.",
+    "Outside I emptied the shirt onto the pavement.",
+    "A small brass key fell out.",
+    "I went back to the workshop with the guard. The window was gone. In the dust at the centre of the ear stood a neat little house with a bicycle leaning against the wall.",
+    "I’ve been back every Sunday since. I take a book and read until my throat hurts. Sometimes the boy corrects my pronunciation of a French word. Sometimes I hear cutlery on plates.",
+    "Today there was a second house beside the first. It had a steep roof and a crooked front step and a gap in the hedge where my brother and I used to squeeze through on our way home from school.",
+    "I put my finger against the door.",
+    "From inside my handbag came the unmistakable sound of a key turning in a lock."
+  ],
+  "summary": "A boy comes to a Leipzig museum to collect his father. He brings a bicycle and asks for help opening a brass plug.",
+  "image": {
+    "src": "/story-images/the-house-inside-the-spiral.webp",
+    "alt": "Plaster inner ear on wheels in a museum workshop",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustration for Creepy Chronicles."
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "DE",
+    "primaryKeyword": "museum horror story",
+    "secondaryKeywords": [
+      "Leipzig anatomy museum fiction"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Compared An Ear for Five Marks in the archive. Original fiction developed for Leipzig anatomy museum fiction."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "The teaching model contains a household. The bicycle identifies who returned to it."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Title, category, individual synopsis and descriptive slug checked for museum horror story."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original AI cover reviewed for subject clarity. Plaster inner ear on wheels in a museum workshop"
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Chromium at 390 and 1366 pixels displayed cover and EST time without overflow. Mock direct mode yielded one mobile and two desktop frames."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Local build passed for 71 stories and 86 sitemap URLs including feed and metadata checks."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 22,
+      "charactersEnding": 15,
+      "language": 9,
+      "seo": 9,
+      "visual": 9,
+      "technical": 10
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "publishedAt": "2026-12-19T01:52:44Z",
+  "id": 69,
+  "title": "Forty Dollars for the Bounce",
+  "category": "Urban Legends",
+  "dread": 5,
+  "midnight": false,
+  "paragraphs": [
+    "Our neighbours paid us forty dollars a week to keep a trampoline in our yard. Neither family had children. The arrangement came with the house, along with a freezer full of venison and a surprisingly good riding mower.",
+    "I put the money in a jar marked PARIS. My wife and I had been saving for the trip since our first date at a French place in Cincinnati, where we’d split a bowl of onion soup and spent two hours pretending to know something about wine.",
+    "By September we had enough for one ticket.",
+    "That was when the springs started going.",
+    "The first one came through the kitchen screen while I was washing lettuce. The second took a chip out of the siding. I went over to tell the neighbours I was going to take the thing apart before somebody lost an eye.",
+    "Mrs Bell offered me eighty.",
+    "“Have you seen what’s happening to it?” I asked.",
+    "She led me upstairs to the little bedroom at the back of her house. A telescope stood at the window on a tripod, aimed directly at our yard. Beside it on a card table sat a kitchen timer and a legal pad covered in figures.",
+    "“Take a look,” she said.",
+    "Through the lens I could see the black fabric sagging in the middle. A few yellow leaves had collected in the dip. As I watched they rose in a little fountain and settled again.",
+    "“Wait for it.”",
+    "The fabric sank nearly to the ground. The springs stretched out so far I could see daylight between the coils. Then the whole thing snapped flat with a crack I heard through two closed windows.",
+    "Mrs Bell started the timer.",
+    "“Where’s he going?” she murmured.",
+    "I tilted the telescope up. Above the roof of our garage a pair of brown loafers hung in the air. I followed them up past a pair of grey trousers and a striped shirt to the startled face of a man in his sixties.",
+    "He was holding a grocery bag against his chest.",
+    "For a moment he seemed to catch sight of me. His mouth opened. Then he dropped out of view.",
+    "The trampoline gave another terrific crack.",
+    "“Eleven seconds,” Mrs Bell said. “That’s a whole second longer than yesterday.”",
+    "She wrote it down.",
+    "I’d seen the man before. There was a photograph of him on the mantel downstairs, standing beside a younger Mrs Bell at the edge of the Grand Canyon.",
+    "“Can we get him down?”",
+    "She gave me a look of such weary affection I felt like a dog that had brought her the paper six hours late.",
+    "“We’ve had the fire department out here three times. He only shows up through that thing.”",
+    "She let me take the telescope home.",
+    "My wife, Patty, spent the evening at our bedroom window. By midnight she’d worked out that Mr Bell was trying to tell us something with the groceries. Each time he came up he held a different item against the front of his shirt.",
+    "A lemon. A tin of peas. A box of baking soda.",
+    "“Maybe he wants us to make something,” I said.",
+    "“He wants us to see the prices.”",
+    "She was right. Each item had a big orange sticker on it. The numbers were going down by a penny every time he bounced.",
+    "At a quarter past two he held up a single egg marked three cents.",
+    "Patty went downstairs and got the thick quilt off the guest bed. We took it outside and stretched it between us over the trampoline. I could hear Mrs Bell banging on her window.",
+    "The egg came down first. It broke on the quilt and the yolk rolled towards me, perfectly round and bright in the moonlight.",
+    "Then we caught Mr Bell.",
+    "He was light as a little boy. He lay in the quilt with his eyes closed and his groceries scattered around him. I could smell fresh bread.",
+    "“Who paid?” he asked.",
+    "Patty told him about the jar.",
+    "He looked over at his house. Mrs Bell had come out onto the porch in her slippers.",
+    "“You said you’d spend it,” he called to her.",
+    "She went inside and shut the door.",
+    "Mr Bell struggled to his feet. He made it as far as the kitchen before he saw the jar on the counter. He grabbed it by the neck and smashed it against the sink.",
+    "The bills inside had been folded into little paper men. I’d watched Patty put them in there myself, flat and smooth, one on top of the other.",
+    "He snatched up a handful and started tearing the heads off.",
+    "From upstairs came a sound like two hundred people jumping out of bed at once.",
+    "“Get your coats,” he said.",
+    "We got as far as the driveway. The roof of our house lifted a few inches and settled back down crooked. Through the upstairs windows I saw men in striped shirts jostling for a place at the glass.",
+    "Patty had the keys. She drove straight to the airport.",
+    "We bought two tickets to Paris on a credit card and spent a week walking until our feet hurt. We ate onion soup every day. On our last night we sat outside a café watching a man fold paper birds for the tourists.",
+    "He made one for Patty out of the receipt for our dinner.",
+    "She unfolded it on the plane. On the back in my own handwriting were the words PARIS and a little running total of everything we’d saved.",
+    "We’ve been staying at her sister’s since we got back. There’s a photograph in the paper this morning of a freak accident on our old street. A man in a striped shirt has gone through the roof of a garage.",
+    "Patty’s sister is downstairs counting out the rent we gave her yesterday.",
+    "I can hear her asking her husband why all the twenties have got their arms around each other."
+  ],
+  "summary": "A couple saves for Paris by keeping a trampoline in their yard. A neighbour’s telescope reveals who has been using it.",
+  "image": {
+    "src": "/story-images/forty-dollars-for-the-bounce.webp",
+    "alt": "A backyard trampoline dips under invisible weight at night",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustration for Creepy Chronicles."
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "US",
+    "primaryKeyword": "trampoline horror story",
+    "secondaryKeywords": [
+      "Ohio suburban horror"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Compared The Birthday Rental in the archive. Original fiction developed for Ohio suburban horror."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "The savings jar ties the early payments to the final folded rent."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Title, category, individual synopsis and descriptive slug checked for trampoline horror story."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original AI cover reviewed for subject clarity. A backyard trampoline dips under invisible weight at night"
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Chromium at 390 and 1366 pixels displayed cover and EST time without overflow. Mock direct mode yielded one mobile and two desktop frames."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Local build passed for 71 stories and 86 sitemap URLs including feed and metadata checks."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 22,
+      "charactersEnding": 15,
+      "language": 9,
+      "seo": 9,
+      "visual": 9,
+      "technical": 10
+    }
+  }
+}

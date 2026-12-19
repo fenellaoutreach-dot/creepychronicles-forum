@@ -1,0 +1,109 @@
+{
+  "publishedAt": "2026-12-19T01:52:44Z",
+  "id": 70,
+  "title": "Bite Facing the Road",
+  "category": "Folk Horror",
+  "dread": 5,
+  "midnight": false,
+  "paragraphs": [
+    "If you’re driving through the Riverland in January and you see a kid selling peaches with a bite out of each one, buy a bag. Pay whatever he asks. Eat them before you get to the bridge.",
+    "You can cut around the teeth marks if you like. I used to.",
+    "My first summer on the stall I was fourteen and saving for a secondhand drum kit. Dad built me a shade out of three fence posts and an old sail. He gave me a cash tin, a folding chair and a pair of dentures in a glass of water.",
+    "“Top and bottom together,” he said. “Give them a good squeeze.”",
+    "He demonstrated on a beautiful white peach I’d had my eye on since breakfast. Juice ran down his wrist. He put the fruit back in the tray with the bite facing the road.",
+    "“Who’s going to buy that?”",
+    "A woman in a dusty little hatchback pulled over before he could answer. She bought the whole tray. I watched her in the side mirror eating with both hands while her husband drove.",
+    "By lunch I had eighty dollars and a blister on the heel of my hand.",
+    "The teeth had belonged to my grandfather. He’d worn the enamel off the front ones opening beer bottles and there was a gold hook at the back where Dad had fixed a crack with a bit of Mum’s jewellery.",
+    "Every evening I took them up to the house and dropped them in a mug of cleaning solution. Sometimes there was a little pink thread caught on the hook. I took it for peach skin.",
+    "On the hottest day of that summer a bloke in a rented camper pulled up and asked if I had any fruit the wildlife hadn’t got to.",
+    "I had a full crate under the table. He offered me fifty for it and another ten if I helped him carry it.",
+    "There was a woman asleep in the back with a damp towel across her eyes. A little electric fan was blowing her hair about. I put the crate on the floor beside her and she reached down without looking and took a peach.",
+    "“Lovely,” she said.",
+    "The bloke gave me the money. I could see the chrome rims of my drum kit shining in the sun.",
+    "Ten minutes later the camper came back down the road in reverse.",
+    "It went straight through a wire fence and came to rest against a gum tree. The driver stumbled out with both hands clamped over his mouth. Between his fingers I could see something yellow and hard pushing out.",
+    "He spat a peach stone into the dust.",
+    "“Get her out,” he said.",
+    "Inside the camper the fan was still going. The towel lay on the floor. The woman was sitting up with her hair caught in the little wire cage around the blades. She was trying to untangle it with fingers that ended in smooth green leaves.",
+    "I fetched Dad.",
+    "He took one look at the untouched fruit and sent me running for the teeth. When I got back he’d got the woman clear of the fan and was holding her jaw open with the handle of a wooden spoon.",
+    "“Bite one,” he said.",
+    "I squeezed the plates together on a peach.",
+    "The woman’s head jerked sideways. A crescent of little red dents appeared on her cheek.",
+    "“Again.”",
+    "I worked my way through the crate. With each bite the leaves shrank a little farther back under her nails. By the last peach she was crying and asking Dad to please take the spoon out.",
+    "He gave the couple their money back out of my tin. We watched them cross the bridge from the top of the hill.",
+    "“Your grandad planted all this,” he said on the walk home. “Every tree came from a stone he brought up himself.”",
+    "I thought about the driver spitting into the dust.",
+    "“Go and find it,” Dad said.",
+    "We looked until dark. In the morning there was a small tree beside the broken fence with two ripe peaches hanging from it.",
+    "Dad dug it up. The roots had grown through a pair of leather sandals and into the shape of two bare feet. He burnt the lot in an oil drum and stood there with a hose until the metal was cold.",
+    "I never got the drums. I spent the money on a bus ticket to Adelaide and a week in a hostel before my aunt agreed to take me in.",
+    "Twenty years later Dad rang to say the gold hook had finally given way. He wanted me to come home and help him shut the place down.",
+    "I took my son with me. He was fourteen and keen to see the orchard I’d told him so little about.",
+    "We found Dad in the folding chair under the sail. His boots had split down the sides. A thick rope of roots ran from each heel into the red dirt.",
+    "On the table sat a glass of water with a little gold hook at the bottom.",
+    "“Where are the teeth?” I asked.",
+    "He opened his mouth. Grandad’s worn front teeth sat neatly over his own.",
+    "“Get the boy to bring me a peach,” he said.",
+    "My son was already halfway down the first row of trees. I could hear him laughing at something. Then he came running back with his shirt held out like a basket.",
+    "“Mum, look what they grow here.”",
+    "There were dozens of little pink horseshoes in the folds of his shirt. Some had gold fillings. One still had a bit of spinach caught between the molars.",
+    "At the sound of Dad’s voice they all began to chatter.",
+    "A car pulled over. Then another. A long line of brake lights stretched back towards the bridge.",
+    "My son picked up a set of teeth and tried them for size against his palm.",
+    "“How much do we charge?” he asked."
+  ],
+  "summary": "A teenager selling peaches in the Riverland learns why every fruit has to pass through a dead man’s dentures.",
+  "image": {
+    "src": "/story-images/bite-facing-the-road.webp",
+    "alt": "Bites in peaches at a roadside stall under storm clouds",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustration for Creepy Chronicles."
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "AU",
+    "primaryKeyword": "orchard horror story",
+    "secondaryKeywords": [
+      "Riverland summer folk horror"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Compared The Orchard of Empty Coats in the archive. Original fiction developed for Riverland summer folk horror."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "The gold hook and split shoes tie the orchard’s origin to the family business."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Title, category, individual synopsis and descriptive slug checked for orchard horror story."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original AI cover reviewed for subject clarity. Bites in peaches at a roadside stall under storm clouds"
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Chromium at 390 and 1366 pixels displayed cover and EST time without overflow. Mock direct mode yielded one mobile and two desktop frames."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Local build passed for 71 stories and 86 sitemap URLs including feed and metadata checks."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 23,
+      "charactersEnding": 15,
+      "language": 9,
+      "seo": 9,
+      "visual": 9,
+      "technical": 10
+    }
+  }
+}

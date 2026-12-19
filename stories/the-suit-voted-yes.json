@@ -1,0 +1,111 @@
+{
+  "publishedAt": "2026-12-19T01:52:44Z",
+  "id": 68,
+  "title": "The Suit Voted Yes",
+  "category": "Ghost Stories",
+  "dread": 5,
+  "midnight": false,
+  "paragraphs": [
+    "We took a vote on whether to bring the empty suit aboard. The suit put up its hand.",
+    "I was the only one who saw it. I had the light on it from the wheelhouse and the other three were leaning over the rail trying to decide how much of a dead man might be left in the boots.",
+    "By the time I got down on deck they had a hook through the lifting strap.",
+    "“Give us a hand here, Liv.”",
+    "I helped them haul it in. It weighed about as much as a sack of wet washing. We laid it out on the sorting table and my brother Lars pulled the zip down to the crotch.",
+    "A handful of little silver fish went skating across the steel.",
+    "“Good,” he said. “That’s supper.”",
+    "We were fishing out of a small harbour north of Tromsø that winter. There was a storm coming and we had a good six hours of work ahead of us before we could turn for home. Lars hung the suit by its hood in the engine room to dry.",
+    "I went back to the wheelhouse and wrote down the position where we’d found it. Out of habit I put a little cross on the paper chart as well.",
+    "There was a cross there already in my father’s green pencil.",
+    "He’d taught me to mark a spot worth coming back to with a pair of little fins. A cross was for something you’d lost. A pot, an anchor, once a whole net full of cod.",
+    "I turned the chart over. In the margin on the back he’d written a date and the words LEFT HAND.",
+    "I knew the date. We’d had to move my wedding forward six weeks so Dad could walk me down the aisle while he still had the use of both legs. That was the day he went out alone to see if he could still manage the boat.",
+    "He came home without his wedding ring.",
+    "Down below somebody dropped a spanner. Then the engine stopped.",
+    "I found Lars sitting on the bottom step with his left arm buried to the shoulder in the orange suit. The empty half of it was flapping against the warm metal casing like a fish in the bottom of a bucket.",
+    "“Pull the glove off,” he said through his teeth.",
+    "I took hold of the rubber fingers. There were two sets of bones in there. One set was working away at the base of my brother’s ring finger.",
+    "I got my knife under the cuff and cut towards the elbow. A big pale hand came out holding a narrow band of gold. It scuttled under the engine on its fingertips.",
+    "Lars looked at his own hand. All five fingers were there. So was his ring.",
+    "We spent ten minutes on our stomachs with torches before we found the thing tucked into a warm corner beside the oil filter. It had a scar across the thumb where Dad used to test the edge of a filleting knife.",
+    "I held out my hand.",
+    "It took it.",
+    "I wish I could explain the relief of feeling that particular grip again. Two firm squeezes and a little shake from side to side. It was how he’d taken me across busy roads until I was old enough to be embarrassed.",
+    "Then it turned my palm up and began to write on it with a fingernail.",
+    "H O M E.",
+    "I put it inside my jumper. Lars got the engine going again and we left the last string of pots for better weather.",
+    "All the way in I could feel the fingers tapping against my ribs. Twice I had to stop myself from answering out loud.",
+    "There was a light on in Mum’s kitchen when we tied up. I could see her through the window rolling out pastry in her dressing gown. I rang her from the quay.",
+    "“Mum, did Dad ever tell you what he lost the day he went out on his own?”",
+    "She put the rolling pin down.",
+    "“Which hand have you got?”",
+    "I told her.",
+    "“Keep it away from the rest of him.”",
+    "Across the kitchen a cupboard opened. A right hand came out and walked along the worktop towards her. She caught it under a mixing bowl with the quick easy movement of somebody who’d done it a hundred times.",
+    "“Your father came home that day with everything he went out with,” she said. “We sat up all night counting. The first extra bit turned up in a lobster pot the following spring.”",
+    "Under my jumper the fingers stopped tapping.",
+    "“How much have you got?”",
+    "She glanced at the cellar door.",
+    "“Enough to get up the stairs.”",
+    "The line went dead. A moment later the kitchen went dark.",
+    "I ran up the hill with the hand clutching at my bra strap. Through the door I could hear the thump and drag of Dad’s bad legs on the stairs. Mum was shouting at him to sit down.",
+    "I burst in and switched on the light.",
+    "My father sat at the table in his good wedding suit. The left sleeve hung empty. Mum stood behind him with a carving knife pressed to the back of his neck.",
+    "On the table lay a paper chart covered in green crosses.",
+    "“I’ve been trying to tell her,” he said. “It took me years to get enough together to come back and warn you.”",
+    "The hand dropped out of my jumper and scrambled up his trouser leg. He fitted it to his wrist with a small twist and slid the gold band into place.",
+    "Then he put a finger on a cross just outside the harbour.",
+    "“That’s where I buried your mother, Liv. She started coming back long before I did.”",
+    "Behind him the knife went in."
+  ],
+  "summary": "An empty survival suit raises its hand at sea. A fishing crew brings it aboard and finds a family secret on the chart.",
+  "image": {
+    "src": "/story-images/the-suit-voted-yes.webp",
+    "alt": "Empty orange survival suit floating near a fishing boat",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustration for Creepy Chronicles."
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "NO",
+    "primaryKeyword": "fishing boat ghost story",
+    "secondaryKeywords": [
+      "Norwegian winter sea horror"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Compared The Ferry That Never Docked in the archive. Original fiction developed for Norwegian winter sea horror."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "The father’s ring and chart crosses lead back to the mother’s kitchen."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Title, category, individual synopsis and descriptive slug checked for fishing boat ghost story."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original AI cover reviewed for subject clarity. Empty orange survival suit floating near a fishing boat"
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Chromium at 390 and 1366 pixels displayed cover and EST time without overflow. Mock direct mode yielded one mobile and two desktop frames."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Local build passed for 71 stories and 86 sitemap URLs including feed and metadata checks."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 24,
+      "charactersEnding": 15,
+      "language": 9,
+      "seo": 9,
+      "visual": 9,
+      "technical": 10
+    }
+  }
+}
