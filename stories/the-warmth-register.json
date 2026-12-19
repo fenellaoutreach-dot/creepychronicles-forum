@@ -1,0 +1,104 @@
+{
+  "publishedAt": "2026-12-19T15:15:39Z",
+  "id": 73,
+  "title": "The Warmth Register",
+  "category": "Paranormal",
+  "dread": 5,
+  "midnight": false,
+  "paragraphs": [
+    "The heat went out on the coldest morning of the year, and three residents were already waiting beside the boiler room when I came downstairs. Mr. Pai had a wool hat pulled over his ears. The woman from 3A was wrapped in a quilt. They were all angry at me, which was fair. I had been the caretaker of the building in Winnipeg for eleven years, long enough to know that when the radiators knocked with that particular dry noise, something was going wrong.",
+    "The strange part was Apartment 6.",
+    "According to the log, it was twenty-six degrees in there.",
+    "There had never been an Apartment 6. Our building was a squat three-story rectangle with five units on each floor, identified by floor and letter. Six had once been the number of a storage locker. A pipe leading to it had been capped decades ago. I showed the service technician the impossible reading on the old mechanical heat register, and he gave the brass dial a tap.",
+    "\"Sticking,\" he said.",
+    "He left to get a replacement valve. I stood beside the boiler and watched the needle move a little farther to the right.",
+    "Before lunch I found a heat complaint in the lobby mailbox. It was written in thick pencil on the building's old maintenance form. The form asked for an apartment number, a problem, and a tenant signature. The tenant had put down 6. Under PROBLEM, he had written: Somebody keeps letting the cold in.",
+    "At five o'clock, the technician restored the heating. I checked apartments one by one. People thanked me. Pipes rattled. The old building smelled of cooked onions and damp boots. By the time I reached the third floor, Apartment 6 was at thirty-one degrees.",
+    "I could feel the heat near the utility door on the landing. It was a blind doorway to a shallow cupboard. The cupboard contained spare ceiling tiles, a mop bucket and the electrical meter for the stairs. When I opened it, hot air washed against my face.",
+    "Behind the mop bucket stood a man's shoe.",
+    "It was an ordinary brown dress shoe, large and wet. A thin stream of water ran from the heel. I removed it and put it in the caretaker's office. The cupboard cooled immediately.",
+    "I made a note in the register. Unknown shoe. Removed from third floor cupboard.",
+    "That night the complaint box contained another form.",
+    "You put my foot in the cold.",
+    "The following week, when I was changing a light bulb in the basement, I found a second shoe beside the furnace. It was the same size, the same brown leather. There was a dent across the toe where a heavy object had rested. Both shoes were warm enough to fog my glasses when I picked them up.",
+    "The register suddenly rose to thirty-four degrees. I heard a man clear his throat in the boiler room.",
+    "I turned around so fast I struck the shoulder of my coat against a pipe. There was nobody there. But somebody had pressed two dirty marks into the condensation of the basement window. They looked like the imprints of lips.",
+    "I began to find things in the building that no tenant would claim. A comb slid out from under the lobby door. A white shirt, neatly folded, lay on the landing where the utility cupboard was. A pair of spectacles appeared in my toolbox. Each item was warm.",
+    "I discovered that if I left the objects where they lay, the heat in the other apartments fell a little. When I removed them, the temperature rose again. The more objects accumulated, the more aggressively the imaginary tenant drew warmth from the building.",
+    "On the eighteenth of January, the heat register for Apartment 6 reached forty degrees. The boiler was working. Every unit was getting colder.",
+    "Mr. Pai showed me a photograph he had taken in 1978, when he first moved in. The building originally belonged to a company that housed traveling sales representatives. He remembered a sixth lodging, a little room behind the boiler where a man could sleep without paying full rent. The owner took down its partitions following a terrible winter. The man who had occupied it, Mr. Pai thought, was supposed to have moved west.",
+    "\"Never saw him with a suitcase,\" he said. \"Maybe he left early.\"",
+    "I went back down to search the old paperwork. In an envelope behind a pipe I found an original set of floor plans. The lost room had been erased with a rectangle of correction fluid. I held the drawing against the lamp.",
+    "The hidden room was the exact size of the boiler.",
+    "I spent the next afternoon clearing every warm item from the building. Shoes, comb, shirt, spectacles, a wristwatch that had stopped at five past two. I put everything in a box and set it outside in the snow.",
+    "The register dropped to zero.",
+    "By midnight the tenants were comfortable again. I stood in my basement office drinking tea, pleased with myself for the first time in weeks. A sheet of paper slid underneath the office door.",
+    "Apartment number: 6.",
+    "Problem: I have no clothes.",
+    "Tenant signature: a blank line.",
+    "Then the pipe above the register shook.",
+    "It didn't sound like water. It sounded like teeth chattering. The little dial climbed from zero to five, then ten, then twenty. I watched in horror as the numbers for the populated apartments began dropping. A scream came from the stairwell.",
+    "The office was warm. I could feel warmth streaming from my hands toward the dial. The skin of my fingers went numb.",
+    "I understood then that I had misunderstood the problem. The apartment had never been heating itself. It had been finding somebody else to warm what was left behind.",
+    "The door of my office opened an inch. A voice from the other side said, \"Are you still using that?\"",
+    "I moved my lips to ask what.",
+    "The register needle shivered. Something in the space above my stomach felt cold, and I heard the voice laugh.",
+    "\"That.\"",
+    "I fled the building before dawn. The man they hired after me called last week to ask about the old register. It has acquired a second new reading. Apartment 6 is warm, he says, and there is an apartment marked CARETAKER which appears to get colder by one degree every evening.",
+    "I begged him not to look in the cupboard.",
+    "He said he already had. There was a coat in it, with my name sewn inside."
+  ],
+  "summary": "A caretaker in a freezing apartment block finds that warmth is being recorded against a tenant who has never appeared on his rent roll.",
+  "image": {
+    "src": "/story-images/the-warmth-register.webp",
+    "alt": "A warm radiator beside a frosted window in a dim apartment corridor",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustrative image created for Creepy Chronicles in this publishing batch."
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "CA",
+    "primaryKeyword": "winter apartment horror story",
+    "secondaryKeywords": [
+      "haunted apartment building",
+      "paranormal winter horror",
+      "Canada ghost story"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Environment and Climate Change Canada Winnipeg Richardson 1991–2020 normals (https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=5023222&dispBack=0&lstProvince=MB&searchType=stnProv) establish cold Canadian winter setting. Compare The Cabin That Counted Us, The Room Above Mine and The Ward That Closed in Winter; an imaginary heating circuit steals warmth, not future guests or a hospital book."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "Repeated temperature readings build a verifiable pattern, ordinary tenant complaints motivate the caretaker, and removing each warm item changes the building's heat. The final coat ties the narrator to the new reading."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Unique title, slug, category, 80–180 character summary, primary search intent and descriptive alt checked against the 71 existing story titles and summaries; canonical and related story output checked during preview."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original generated cover visually reviewed in a five-cover contact sheet: Amber radiator and frosted window communicate contrasting warmth and winter. 1440×810 WebP, distinct SHA-256, no blur or noticeable cropping."
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Isolated GitHub Actions run 50504214358 (Chromium; 390 and 1366 px) passed and screenshots reviewed. Both widths: full 1440x810 cover loaded, single title/canonical, visible fiction label/date/reading time, 3 related stories, no horizontal overflow or JS errors. Stubbed external advertising only: one mobile and two desktop frames, one native slot, inline slot, consent rejection kept story accessible at both sizes. No real ad clicks or impressions generated by this test."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Draft output audit passed on 76 stories/91 page sitemap URLs; all 71 existing story URLs and image sitemap entries retained; exactly five new story GUIDs in RSS, no existing GUID removed. All new stories linked from homepage and respective categories, unique metadata/canonical and valid structured data. Production build and deployment use existing unmodified renderer and gates."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 23,
+      "charactersEnding": 14,
+      "language": 9,
+      "seo": 9,
+      "visual": 10,
+      "technical": 10
+    }
+  }
+}
