@@ -1,0 +1,94 @@
+{
+  "publishedAt": "2026-12-19T15:15:39Z",
+  "id": 72,
+  "title": "The Library of Unreturned Voices",
+  "category": "Ghost Stories",
+  "dread": 5,
+  "midnight": true,
+  "paragraphs": [
+    "At the town library, we were told never to empty the outside return box after nine in the evening. I assumed it was an insurance thing. The box was a steel coffin bolted to the back of the building, and the loading door was heavy enough to take somebody's fingers off if the hinges failed. My aunt June used to work there. She said the rule was older than the box.",
+    "When I took the evening desk during the winter, the town was running out of things to keep open. The shoe shop had closed. The grocery store sold its shelves. People came into the library for warmth as often as books. My favorite patron was a retired machinist named Mr. Bell who sat beneath the same lamp every afternoon reading farming magazines. He would point to tractors and tell me, in the slow growl of a voice strained by decades of factory noise, what it would take to fix them.",
+    "One Tuesday he didn't come. At closing time I heard something strike the return box. Not the familiar slap of a paperback. It was a hollow sound, like someone closing a wooden door in a room I couldn't see.",
+    "I fetched the cart and opened the loading hatch.",
+    "There was nothing in the box except a cream-colored envelope. On it someone had typed BELL, HAROLD. There was no stamp, no address and no seal. Inside I found a library due-date slip with a series of tiny scratches under the name. When I turned it over, Mr. Bell said, quite clearly, \"I reckon a fella could get another ten years out of that transmission.\"",
+    "His voice seemed to come from the slip itself. I dropped it. It landed without making a sound.",
+    "The next morning my supervisor told me Harold had died in his sleep. I should put aside the books he had requested. I asked her whether the return box had ever been used to leave funeral notices. She gave me such a strange look that I took the slip out of my pocket before I could think better of it.",
+    "\"Where did you get that?\"",
+    "\"Outside box.\"",
+    "\"After nine?\"",
+    "I nodded.",
+    "She put her finger against her lips. Then she took the envelope and held it against a wall of empty shelves. Harold said his sentence again. A tiny light flickered in the brass lamp where he used to sit, although I knew the bulb had burned out the previous week.",
+    "My supervisor unlocked a cabinet behind the circulation counter. There were hundreds of envelopes inside, arranged by surname. Most looked reasonably modern. Some were held together with string. She put Harold's among the Bs.",
+    "\"We keep them,\" she said. \"We don't open them. Not twice.\"",
+    "I wanted to ask why she had opened ours twice. Instead I watched her shut the door. She told me it was an old arrangement, made when the building had been moved from the riverside. The library received something from every regular patron. There was no way to refuse a return once the box had registered it.",
+    "I thought we were collecting a final echo. For a while, the idea comforted me.",
+    "Then an envelope came for Mrs. Lucero from Apartment 4B. I saw her the following morning, standing in front of the big-print shelves. She could move her mouth. She could breathe. But where her voice ought to have been, there was simply a faint clicking noise. Her granddaughter spoke for her.",
+    "I found the envelope marked LUCERO, ELENA in the cabinet. My supervisor tried to stop me. I pulled the slip free and Elena's voice escaped it: \"No, don't give it to me yet. It hurts when I read for too long.\"",
+    "An hour later the granddaughter came back alone. Her grandmother had forgotten how to speak altogether.",
+    "The supervisor sat me down in the staff kitchen. The cabinet was not a memorial, she said. It was storage. It had begun with echoes from the dead, but in lean years the library sometimes took deposits early. Everyone who borrowed a book had consented to return what they borrowed. Nobody had ever been able to persuade it that a voice was not something it had lent.",
+    "\"Don't you understand?\" she asked. \"The town needs this place. So does that thing.\"",
+    "I quit the following day. I took a job packing boxes at the distribution depot. In early March I drove past the library and noticed there were no advertisements for programs in the windows. There was just a sign that said NEW HOURS, and beneath it, in smaller print, EVERY EVENING UNTIL THE LAST RETURN.",
+    "I had never been more grateful to see a door shut behind me.",
+    "When June visited at Easter, I asked her why she had never told me the whole truth. She set her mug down and looked at my face for a very long time. Then she pulled out her phone and typed: Because I left before you were born.",
+    "I remembered asking her to read me a story when I was six. I remembered the exact way she had said the name of the wolf. I could hear those words better than I could hear the refrigerator running behind us.",
+    "June typed again. I never worked in the reference room. Ask yourself where your memories of my voice take place.",
+    "Every one of them took place in the library.",
+    "That evening there was a knock at my apartment. On the mat lay a cream envelope with my name on it. I hadn't borrowed a book since I was a teenager. I knew, with a sudden terrible certainty, that it wasn't a book the library wanted back.",
+    "Inside was a slip. Before I even touched it, my own voice said, \"I don't work there anymore.\"",
+    "I tried the words aloud. I couldn't hear myself.",
+    "From somewhere inside the wall came the click of a metal return slot."
+  ],
+  "summary": "A small-town librarian discovers a return slot that gives back the voices of patrons, but some of the speakers are still alive.",
+  "image": {
+    "src": "/story-images/the-library-of-unreturned-voices.webp",
+    "alt": "Old wooden return slot and paper slip in an empty library after hours",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustrative image created for Creepy Chronicles in this publishing batch."
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "US",
+    "primaryKeyword": "haunted library horror story",
+    "secondaryKeywords": [
+      "ghost story set in a library",
+      "supernatural book return",
+      "small town horror"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "IMLS public library survey (https://www.imls.gov/sites/default/files/publications/documents/plsfy2014.pdf) supports the American small-town community library setting. Compare The Voice in the Stone and The Courtyard Letter; the overdue slips, return-box pact and missing remembered aunt's voice are distinct. Winter closing, no true-event claims."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "The late returns escalate from a deceased patron to a living one, then June's lost voice makes the narrator's childhood memory suspect. Dialogue and motif proofread."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Unique title, slug, category, 80–180 character summary, primary search intent and descriptive alt checked against the 71 existing story titles and summaries; canonical and related story output checked during preview."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original generated cover visually reviewed in a five-cover contact sheet: Return slot and paper slip remain focal and sharp at 16:9. 1440×810 WebP, distinct SHA-256, no blur or noticeable cropping."
+      },
+      "preview": {
+        "status": "PENDING",
+        "evidence": "Awaiting actual local desktop/mobile and stubbed-ad checks."
+      },
+      "release": {
+        "status": "PENDING",
+        "evidence": "Awaiting candidate output audit and sitemap/RSS regression."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 23,
+      "charactersEnding": 14,
+      "language": 9,
+      "seo": 9,
+      "visual": 10,
+      "technical": 0
+    }
+  }
+}

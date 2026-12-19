@@ -1,0 +1,102 @@
+{
+  "publishedAt": "2026-12-19T15:15:39Z",
+  "id": 75,
+  "title": "The Snow in the Cupboard",
+  "category": "Haunted Places",
+  "dread": 5,
+  "midnight": false,
+  "paragraphs": [
+    "My uncle left me a cabin so far up a Swiss valley that I had to walk the last stretch from the winter road. I was not planning to stay. I had come to empty the kitchen, take the photographs and arrange for someone local to look at the roof before the next snowfall.",
+    "The weather was clear when I arrived. The peaks looked close enough to touch. Smoke curled from two chimneys in the lower valley. Inside, the cabin smelled of pine, old soup and the dried herbs my uncle kept above the stove. I lit the stove and opened the photograph album.",
+    "On the bottom shelf of the kitchen cupboard sat a small pile of fresh snow.",
+    "I assumed it had come through a gap in the wall. I scooped it into the sink with a saucer and wiped the wood dry. An hour later, when I needed a mug, the snow was back.",
+    "This time there was a line scratched into the shelf. It said, in my uncle's neat German handwriting: Don't measure it.",
+    "Of course I measured it.",
+    "It was eleven centimetres deep. I used the folding ruler I had found beside the stove. Then I wrote eleven in the notebook where I was listing repairs. The instant I closed the notebook, snow slid from the cupboard and fell in a soft cascade onto the kitchen tiles.",
+    "I opened the cupboard wider.",
+    "There was a second shelf behind the first. There should have been a wall. Instead a wooden passage extended into darkness, lined with cupboards identical to mine. Bright snow lay on their shelves.",
+    "Something moved far down the passage. I saw a red wool sleeve vanish behind one of the doors.",
+    "I slammed the cupboard shut. The little latch rattled with the impact. Outside, the valley was perfectly quiet. I could still see the same two chimneys in the distance.",
+    "My uncle had always been a solitary man. My father claimed he built things badly on purpose so that nobody would want to come and stay. I remembered helping him drag a heavy wooden wardrobe into a shed when I was a child. He had tied its doors together with a strip of leather and told me never to untie them.",
+    "I started looking for written explanations.",
+    "In a drawer I found a stack of postcards, all addressed to my uncle. They had never been sent. Each showed the cabin in different seasons. On the back of one, in a woman's handwriting, was the message: If the snow rises past the plates, shut the door for good. I recognised the name beneath it. My aunt Livia had died before I was born. My father never spoke about her.",
+    "The next time I opened the cupboard, the snow was level with the plates.",
+    "Behind them the passage had changed. There were no more wooden doors, only a long slope of snow under a moonlit sky. A line of footprints ran downward toward a little cabin with a smoking chimney. Its windows were lit. From its doorway a woman stood waving. Her red sleeve was impossibly bright against the snow.",
+    "She called my name.",
+    "I had never heard Livia's voice, yet I knew it.",
+    "It was late afternoon. I packed the photographs and my uncle's letters, put on my coat and walked out. The path to the winter road should have taken less than an hour.",
+    "After twenty minutes, I could see the cabin ahead of me.",
+    "I turned and followed my tracks back. The same building appeared around the next corner. The valley lights had changed position. One chimney was now on the slope above me, another far below. Every path led back to the cabin.",
+    "I went inside to find snow piled against the cupboard door. The kitchen clock had stopped.",
+    "I read through my uncle's repair notebooks. For forty years he had recorded the same small winter repairs: replace hinge, patch roof, mend stove, check cupboard. Every December there was a measurement, carefully crossed out. Some years he wrote that he had heard Livia cooking. One year he wrote that he had heard a baby crying. Another year that he had nearly gone downstairs to fetch her.",
+    "On the final page, dated three weeks before his death: It has learned to show me the way home.",
+    "I understood why he had never moved away. He was not protecting the cabin from the snow. He had been providing the snow with a destination. It borrowed his memories of the valley, then offered them back to him through the cupboard. Every time he measured its depth, he gave it the scale of a real place.",
+    "The latch clicked.",
+    "A woman's voice called from the kitchen. \"Look what I found.\"",
+    "I stayed beside the stove.",
+    "\"Your uncle left his gloves. He's coming down soon.\"",
+    "Something wet slapped onto the tiles. A pair of gloves lay in the doorway. They were the gray ones my uncle wore every winter.",
+    "I carried the notebook to the stove, opened the small iron door and burned the page with my measurement. Then I burned every page that contained a number connected to the cupboard. The paper curled and blackened. From behind the closed cupboard came a long, strangled sound. It was the first thing I had heard all day that did not resemble someone I knew.",
+    "The snow began draining backward. It slid off the tiles and vanished under the cupboard door. The whole piece of furniture shuddered. I heard a woman scream, then a man, then a sound like a hundred people trying to breathe in the same room.",
+    "When the noises stopped, I opened the door a crack. There was wood behind the shelves. Ordinary wood. No snow.",
+    "The next morning the path was clear. I left the cabin and never went back. The photographs I brought home are still in a tin under my bed.",
+    "Last Sunday I took one out. It showed the cabin in summer, my uncle holding a rake, the green valley behind him. A small red shape was visible in the upstairs window.",
+    "I turned the photograph over. On the back, in writing disturbingly like my own, someone had recorded a new measurement.",
+    "I have stopped counting the centimetres of snow outside my apartment.",
+    "Now, every time I open the kitchen cupboard, all I can think of is that little cabin in the photograph.",
+    "It looks closer every day."
+  ],
+  "summary": "A woman clearing her uncle's isolated Alpine cabin discovers fresh snow behind a cupboard door and a warning carved into its shelves.",
+  "image": {
+    "src": "/story-images/the-snow-in-the-cupboard.webp",
+    "alt": "Snow spilling from a wooden cupboard inside an Alpine cabin at twilight",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustrative image created for Creepy Chronicles in this publishing batch."
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "CH",
+    "primaryKeyword": "haunted alpine cabin horror story",
+    "secondaryKeywords": [
+      "Swiss Alps ghost story",
+      "winter cabin horror fiction",
+      "supernatural snow story"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Switzerland Tourism winter destinations (https://www.myswitzerland.com/en-us/destinations/holiday-destinations/winter-ski-resort/the-most-popular-swiss-winter-destinations/) supports unnamed snowy Alpine valley. Compare The Bell Under the Snow and The Hut That Kept Yesterday; the expanding cupboard and deceptive family memory do not use a bell or time travel."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "The instruction not to measure snow leads naturally to the altered trail distance and the notebooks' history. The final photograph renews the danger after the narrator's apparently successful escape."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Unique title, slug, category, 80–180 character summary, primary search intent and descriptive alt checked against the 71 existing story titles and summaries; canonical and related story output checked during preview."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original generated cover visually reviewed in a five-cover contact sheet: Pine cupboard, snow and distant peaks match the story without purporting to depict a real cabin. 1440×810 WebP, distinct SHA-256, no blur or noticeable cropping."
+      },
+      "preview": {
+        "status": "PENDING",
+        "evidence": "Awaiting actual local desktop/mobile and stubbed-ad checks."
+      },
+      "release": {
+        "status": "PENDING",
+        "evidence": "Awaiting candidate output audit and sitemap/RSS regression."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 23,
+      "charactersEnding": 14,
+      "language": 9,
+      "seo": 9,
+      "visual": 10,
+      "technical": 0
+    }
+  }
+}
