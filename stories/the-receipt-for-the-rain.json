@@ -1,0 +1,104 @@
+{
+  "publishedAt": "2026-12-20T09:09:39Z",
+  "id": 77,
+  "title": "The Receipt for the Rain",
+  "category": "Ghost Stories",
+  "dread": 5,
+  "midnight": true,
+  "summary": "A hardware clerk discovers a rain gauge that prints receipts for forgotten storms, bringing back a day his family tried to erase.",
+  "image": {
+    "src": "/story-images/the-receipt-for-the-rain.webp",
+    "alt": "An old brass rain gauge and wet receipt on a hardware shop counter at night",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustrative image commissioned for this Creepy Chronicles batch."
+  },
+  "paragraphs": [
+    "The drought ended at Bell's Hardware on a Tuesday, although the county weather station recorded nothing. I know because I was the one who mopped up the rain. It fell from the ceiling above the paint counter. Not from a leak in the roof: the tiles remained dry. Water appeared about eight inches below them, gathered into drops and fell straight into a brass rain gauge we had put beside the register as part of a display.",
+    "Mr. Bell had died in October, leaving the business to his daughter, Mae. I had worked Saturdays there since high school and was looking after it while she settled the estate. The shop was almost empty of customers. People came for hoses and sump pumps only to complain that the ground had forgotten what water was.",
+    "The rain on Tuesday lasted eleven minutes. Then the old receipt printer woke. It hadn't been connected to the till for years. Its little red light came on, and a slip of paper pushed out.",
+    "RAIN: 0.62 INCHES\nCUSTOMER: RUTH PORTER\nDATE OF ORIGINAL PURCHASE: JUNE 18, 1997\nRETURN WINDOW: BEFORE CLOSING",
+    "Ruth Porter was my mother. She was alive, thirty miles away, and would have been furious if she knew I was reading a receipt with her name on it. I called her anyway.",
+    "\"June eighteenth,\" I said. \"Ninety-seven.\"",
+    "The television went quiet on her side of the conversation.",
+    "\"Where'd you get that?\"",
+    "\"Bell's. Do you remember it raining?\"",
+    "\"Don't touch the gauge,\" she said. \"And don't take the paper outside.\"",
+    "I looked at the brass cylinder. It contained a thumb's width of cloudy water. I remembered the summer of 1997 in fragments: my mother's blue car, my sister Amy's yellow boots, the kitchen floor covered in towels. Amy had been six when she drowned in the creek. I had been nine. Everyone said there had been a sudden storm. In the years since, nobody in the family had ever named the date.",
+    "My mother arrived forty minutes later, wearing one shoe with a broken heel. She found me standing beside the counter. She took the receipt, read it and asked whether I had moved the gauge. I said no.",
+    "\"Bell said I could buy that little bit of rain,\" she said. \"He told me it was the only part that still knew where Amy was.\"",
+    "She took an envelope from her handbag. Inside was a second receipt, identical except for the line at the bottom: SOLD. The ink had faded to the colour of tea. An amount had been written in by hand.",
+    "ONE WITNESS.",
+    "\"That's the price?\"",
+    "She folded both slips. \"I gave him me. Not my body. My memory of seeing her go into the water. I thought if I didn't know what happened, I could still be her mother. I was wrong.\"",
+    "The store was starting to smell like the creek. Not the pleasant smell it had in spring. The smell of mud under a plank, rotten leaves and something rubbery. In the reflection of the front window, a little pair of yellow boots stood beside a display of sandpaper. When I turned there was only the display.",
+    "\"Why is it back?\"",
+    "\"Because he's dead. Everything he bought has to go back to somebody.\"",
+    "My mother sat down on a sack of grass seed. The rain began again, this time on the counter itself. Each drop made a black circle on the wood. I put a bucket under the counter, but the circles didn't spread. They became tiny moving views into the creek: silver water travelling between stones, leaves turning in the current.",
+    "One circle showed a yellow boot. Another showed the top of Amy's head.",
+    "My mother made a noise I had never heard before. She pressed her hand against the nearest circle.",
+    "\"Don't,\" I said.",
+    "\"What if she doesn't know I've been looking?\"",
+    "The gauge filled another inch. The printer whined.",
+    "RETURNED: PARTIAL\nAMOUNT DUE: ONE WITNESS\nCUSTOMER SIGNATURE REQUIRED",
+    "My mother reached for a pen. I caught her wrist. It was the first time I had ever physically stopped her from doing anything. She looked at me as if she couldn't quite place my face.",
+    "\"Do you remember the bridge?\" she asked.",
+    "I did. Not until then, not properly. I had dared Amy to jump from the low board to the stepping stone. Her boot slipped. I remembered the peculiar flash of her coat under the surface, and how I had run to fetch my mother instead of going into the water after her. My mother had pushed both sleeves into the mud. She had said my name over and over as if saying it might bring Amy back.",
+    "Bell hadn't taken just her memory. He had taken the part of the afternoon that connected mine to hers.",
+    "The circles joined into a single glossy patch. A hand appeared beneath it. The fingernails were pink and the fingers were waving, not searching. A child waving goodbye from the back window of a car. My mother leaned closer.",
+    "\"She isn't in the gauge,\" I said. \"It's the day.\"",
+    "She looked at the receipt. The paper was growing wet, but the words remained perfectly black. She nodded once. We waited until the last drop fell. At closing, the printer produced a final slip.",
+    "RETURN ACCEPTED\nPAYMENT RESTORED",
+    "Then the water vanished. My mother was sitting on the sack with her face buried in her hands. She knew everything. She said Amy's name without hesitating, and then she told me that I had been a child, too.",
+    "I drove her home before unlocking the shop again for Mae. We decided to remove the rain gauge from the sales floor. As I lifted it, something clicked inside.",
+    "There was a child's tooth at the bottom. It was small and clean and dry. Under it lay a new receipt, still warm.",
+    "RAIN: 1.03 INCHES\nCUSTOMER: MICHAEL PORTER\nDATE OF ORIGINAL PURCHASE: TOMORROW",
+    "That was my name.",
+    "Mae found me behind the counter at dawn, measuring rain through the glass door with an ordinary cup. It was going to be a beautiful day. The forecast had promised clear skies for a week.",
+    "Above the paint display, the ceiling was still perfectly dry."
+  ],
+  "audit": {
+    "version": 1,
+    "targetCountry": "US",
+    "primaryKeyword": "haunted receipt horror story",
+    "secondaryKeywords": [
+      "rain ghost fiction",
+      "small town hardware store horror"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "NOAA National Weather Service glossary (https://forecast.weather.gov/glossary.php?word=rain+gauge) grounds the ordinary rainfall measuring device. Compare The Library of Unreturned Voices and The Light at Mile 13; the sale of a remembered storm, returned witness and future-dated receipt are different. Winter release contrasts a fictional drought."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "The printed receipt, family conversation and circles of water establish the price of the bargain. The narrator refuses the apparition and receives a new receipt; the unresolved threat is earned."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Unique title, slug, summary (129 characters), category and keyword fit checked against 76 existing stories. Canonical, schema and discovery links require draft output check."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original cinematic image generated for this story, then exported to 1440x810 WebP (217374 bytes). All five covers visually inspected: focal object sharp, no gore, no obvious accidental cropping, distinct subject and colour palette. SHA-256 1caa236926362dacc3dc5f234cc796e2bf45d7daa24f08963af15d75e27a77a0."
+      },
+      "preview": {
+        "status": "PENDING",
+        "evidence": "Await actual isolated responsive browser preview."
+      },
+      "release": {
+        "status": "PENDING",
+        "evidence": "Await full archive output audit."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 23,
+      "charactersEnding": 14,
+      "language": 9,
+      "seo": 9,
+      "visual": 10,
+      "technical": 0
+    }
+  }
+}

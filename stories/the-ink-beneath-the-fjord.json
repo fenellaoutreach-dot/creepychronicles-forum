@@ -1,0 +1,100 @@
+{
+  "publishedAt": "2026-12-20T09:09:39Z",
+  "id": 79,
+  "title": "The Ink Beneath the Fjord",
+  "category": "Folk Horror",
+  "dread": 5,
+  "midnight": true,
+  "summary": "A son clearing his grandfather’s print workshop finds a press that produces lines from a story his family deliberately kept from the village.",
+  "image": {
+    "src": "/story-images/the-ink-beneath-the-fjord.webp",
+    "alt": "An old cast-iron letterpress with black ink and a winter fjord visible through the workshop window",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustrative image commissioned for this Creepy Chronicles batch."
+  },
+  "paragraphs": [
+    "The biggest machine in my grandfather's printing room was a hand-operated press that had arrived in the village long before the road was paved. It was black iron, built low and heavy. Its rollers smelled of linseed oil. When the winter light came through the little window and touched the machine, you could see decades of fingerprints in the places where the paint had worn away.",
+    "I came home to the coast of Norway to clear the printing room after my grandfather's death. My father had already sold his fishing boat, and I had promised to preserve a few pieces of the family's business before a buyer collected the press. The room stood below our old house. Through its window, the fjord looked close enough to touch.",
+    "The first drawer I opened held metal type wrapped in newspaper. The second contained a printer's proof. At the top, between two faint crop marks, someone had set a name: Sigrid Lunde. Under it was the date of a ferry journey from twenty-three years earlier.",
+    "Sigrid was my father's older sister. I had seen her photograph on the mantelpiece but never met her. The family said she had gone south to live with strangers and had refused all contact. My grandfather had kept her name out of every family announcement.",
+    "I asked Dad about the proof. He folded the paper in half.",
+    "\"Burn the type,\" he said.",
+    "\"Why?\"",
+    "\"Your grandfather used it for something he shouldn't have.\"",
+    "He left for home without helping me lift the drawers. I was too irritated to listen. I had spent the past decade trying to get my father to talk to me, and here was another subject he was willing to turn into an instruction.",
+    "I cleaned the press, screwed a small tray into place and laid a fresh sheet of paper on the bed. I had helped my grandfather when I was a boy; the movements came back. There was no type locked into the chase. Yet when I lifted the sheet, a line of text appeared at its centre.",
+    "ASK HIM WHO HE HEARD UNDER THE BOAT.",
+    "The ink was already dry. I searched the machine and rubbed the page with a cloth. The letters did not smear. The next blank sheet yielded another line.",
+    "ASK HIM WHY HE SAID THE SOUND WAS THE ENGINE.",
+    "I called my father. He asked whether the window was open. I said it wasn't. He told me to leave the room and not to run another sheet.",
+    "I should have obeyed.",
+    "The third print showed an address and a time, then the words I HAD BEEN STANDING IN THE WHITE LIGHT. The date was the same as the one on the proof in the drawer. I pulled the paper out. There was a thin line of black liquid on the bed of the press. The liquid rolled uphill, against the tilt, and collected in the shape of a fingernail.",
+    "From somewhere below the window came knocking. Not the sound of someone at the door. A signal, three knocks closely together, then one. I remembered my grandfather making that pattern to tell me he was coming upstairs with the evening meal.",
+    "I tried to print a page without ink. A child's handwriting appeared on it, the letters pressed so deeply into the paper that their edges were almost transparent.",
+    "YOU TOLD ME TO WAIT HERE, BROTHER.",
+    "Dad came down the cellar steps while I was standing beside the press. He was wearing his outdoor clothes, and he had brought a bread bag full of dry birch wood. He pulled the proof out of my hands.",
+    "\"She was on the ferry,\" he said. \"People were preparing to board and there was a problem with a small boat alongside. I heard her call. My father told me that if I said she'd been there, the village would blame the family for leaving her. He told everyone she'd moved away.\"",
+    "\"Did you see her?\"",
+    "He sat on the lowest stair. \"No. I heard her. And I believed him when he told me hearing wasn't seeing.\"",
+    "At first my grandfather had printed the story as he wanted people to remember it. A notice for the local paper, a message about a daughter travelling south. Then the press began to produce additions. The name of a fisherman who had offered to help. The words of a child who had heard the cry. My grandfather stored each proof in a drawer and refused to publish them.",
+    "The iron tray rattled. A fresh sentence appeared on a sheet still lying on the table.",
+    "PRINT THE BROTHER.",
+    "My father stood. The knocking stopped.",
+    "We looked at the drawer containing the metal letters. It was shaking slowly in its runner. Dad said my grandfather had printed a name that had no place among the living; ever since, the press had demanded names it could put beneath the missing one.",
+    "I opened the newspaper bundle. The loose type was mostly corroded. We pushed it into the old stove, beside the birch. As the wood caught, a strange black stain spread across my father's shirt, exactly where his heart was. I pulled his coat away. The skin underneath was marked with letters, tiny raised characters backwards, as if waiting to be pressed on paper.",
+    "I lifted one blank sheet and wrote what Dad had just told me. Not a notice of death and not a claim to know what had happened in the water: a statement that Sigrid had been there, that he heard her, and that he had helped conceal the truth. He signed with his full name. I put the page outside the press, on the table.",
+    "The machine stopped trembling. The stain on Dad's skin began to fade.",
+    "We took the signed page to the village archive the next morning. Later he arranged with the surviving family to have Sigrid named in a memorial. It was a small thing compared to an entire missing life, but it was something that could be read by people rather than kept in a locked drawer.",
+    "The buyer collected the iron press in January. Before he took it away, he showed me a sheet he had found pressed against its underside. It was an inventory of every printer who had ever worked at the machine. My grandfather's name was there, and Dad's, and mine.",
+    "At the bottom, in beautiful, perfectly spaced type, was the name Sigrid Lunde.",
+    "Beneath it, in a smaller line, the press had printed:",
+    "APPRENTICE — FIRST SHIFT BEGINS TONIGHT.",
+    "The buyer hadn't seen the words. He had folded the page around a bolt to stop it scratching the machine.",
+    "That night there were three knocks close together, followed by one, at the old cellar window."
+  ],
+  "audit": {
+    "version": 1,
+    "targetCountry": "NO",
+    "primaryKeyword": "Norwegian letterpress horror story",
+    "secondaryKeywords": [
+      "haunted printing press fiction",
+      "fjord family secret horror"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Store norske leksikon entry on printing presses (https://snl.no/boktrykkpresse) grounds historical print equipment. Compare The Voice in the Stone and The Ferry That Never Docked; a concealed family testimony and a press demanding an apprentice make a new premise. Winter light and year-end cleanup relevant."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "Proof sheets gradually reveal withheld testimony rather than claiming certainty about the fictional event. Father’s signed admission repairs a family wrongdoing; the apprenticeship label leaves an unsettling consequence."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Unique title, slug, summary (141 characters), category and keyword fit checked against 76 existing stories. Canonical, schema and discovery links require draft output check."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original cinematic image generated for this story, then exported to 1440x810 WebP (163278 bytes). All five covers visually inspected: focal object sharp, no gore, no obvious accidental cropping, distinct subject and colour palette. SHA-256 424a1ed10e20ebd7543bc1a1576d23ffecee6527555d54faf1f0ba9fbd6def87."
+      },
+      "preview": {
+        "status": "PENDING",
+        "evidence": "Await actual isolated responsive browser preview."
+      },
+      "release": {
+        "status": "PENDING",
+        "evidence": "Await full archive output audit."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 23,
+      "charactersEnding": 14,
+      "language": 9,
+      "seo": 9,
+      "visual": 10,
+      "technical": 0
+    }
+  }
+}

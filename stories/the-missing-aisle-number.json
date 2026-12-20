@@ -1,0 +1,98 @@
+{
+  "publishedAt": "2026-12-20T09:09:39Z",
+  "id": 78,
+  "title": "The Missing Aisle Number",
+  "category": "Urban Legends",
+  "dread": 5,
+  "midnight": true,
+  "summary": "A warehouse worker finds an aisle missing from the floor plan, stocked with belongings that have not yet been lost.",
+  "image": {
+    "src": "/story-images/the-missing-aisle-number.webp",
+    "alt": "A dark industrial warehouse aisle with tall racks and an empty pallet",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustrative image commissioned for this Creepy Chronicles batch."
+  },
+  "paragraphs": [
+    "At the distribution warehouse outside Adelaide, the aisle numbers went from twelve to fourteen. That was not a mistake. Even the laminated evacuation plan in the break room showed thirteen blank rectangles along the eastern wall, with a wide white line between the last two. When I started on the early shift, Grant, the supervisor, tapped that white line with his pencil.",
+    "\"Don't put anything there,\" he said.",
+    "\"There isn't anything there.\"",
+    "\"Good.\"",
+    "We moved everything from cartons of kettles to bulk packets of dog food. The work was ordinary and loud, and I liked it because there was a barcode for every problem. I had taken the job after my redundancy, when my daughter Lucy was still sleeping on my sister's couch during the weeks she stayed with me. I wanted a place of our own. Grant said that if I kept my head down, he could get me permanent hours before Christmas.",
+    "For three weeks the white line meant nothing to me. Then someone sent a pick list to my scanner for a single item in A13, bay 04, level 01. I searched the inventory. The item description was a child's purple lunchbox. The order had no customer name.",
+    "I found a gap in the racks that had not been there at the start of the shift. It was narrow enough that I could touch the supports with both hands. A white sign hung above it, marked with a dark thirteen. Beyond the first bay the shelves stretched farther than the building allowed. There was no overhead lighting, only strips of daylight on the floor, as if a different roof lay somewhere above them.",
+    "A purple lunchbox waited on the bottom shelf. It was Lucy's. In the corner was a sticker she had made at holiday care, a crooked horse with six legs. I lifted the lid. Her small fork and the remains of a sliced apple were inside. Her name was on the handle in my sister's handwriting.",
+    "Grant hauled me out by the collar.",
+    "\"Put it back,\" he said.",
+    "I obeyed. He took my scanner and cleared the order. When I glanced behind him, there was no aisle. The racks faced each other across the ordinary white line. Someone was pushing a pallet jack where I had been standing.",
+    "Grant sent me home without explaining anything. Lucy was at my sister's, her purple lunchbox sitting on the kitchen bench. There was no fork inside and the apple hadn't been cut. I touched the six-legged horse until my sister asked if I was all right.",
+    "The next morning Grant handed me a coffee in the car park. He told me the warehouse had once held damaged freight from an insurance salvage operation. Some of the racks had been removed when the new building was fitted out. Aisle thirteen was the spot where items that had no destination had been put.",
+    "\"It started with returns,\" he said. \"A smashed toaster. A broken pram. After a while they were coming in before they had been broken.\"",
+    "He kept his pencil in his mouth and watched the trucks arrive.",
+    "\"Things keep their place in there. Once a label's been scanned, the thing it's printed for comes looking for the shelf.\"",
+    "\"What happens if I pick it?\"",
+    "\"Depends what the shelf means to the thing.\"",
+    "I went to work. Two days later a carton appeared at the returns bench with no courier label. Inside was the slipper my neighbour had worn to feed her cat the previous evening. In the afternoon she was taken away by ambulance. She recovered, but the slipper had split along the sole. The other one remained outside her front door. I thought about telling Grant. Someone had stamped the cardboard RECOVERED before I could find him.",
+    "That Friday, my scanner vibrated.",
+    "A13. BAY 04. LEVEL 01.\nITEM: PERSONAL EFFECTS.\nQUANTITY: 1.",
+    "The aisle was open when I got there. Lucy's lunchbox was on the shelf next to a photograph, two shoes and a car key on a blue cord. Under the shelf, a cardboard carton waited with her school jacket draped over it. I could see tiny fingers pressed against the open seam from inside.",
+    "I lowered the carton to the floor. Lucy's voice said, very quietly, \"Dad, I don't know where the light is.\"",
+    "I didn't answer. I knew her voice better than my own, but the little pauses were wrong. In the darkness behind the carton, something held its breath. A stack of labels stirred on the shelf, though the air was still.",
+    "Grant was shouting my name from the entrance. I lifted the jacket off the carton and threw it toward him. The hand beneath the lid moved after it. What emerged was not a child: it was a pile of coats standing on their sleeves, a body assembled from things people had left behind. A lunchbox clicked shut somewhere inside its chest.",
+    "\"Get out,\" Grant said. He pulled me through as the racks slid together. The purple lunchbox clattered onto the white line. Grant refused to let me touch it.",
+    "He rang the school with me standing beside him. Lucy was in class. She was fine. Her lunchbox was in her bag.",
+    "Grant got a broom and pushed the one on the floor back into a narrow slot between two shelves. The slot swallowed it.",
+    "That evening he told me he had put in my notice. I knew he was right. I had to leave before the warehouse learned enough about me to print another order.",
+    "Months later, Lucy and I moved into a rental unit. We had almost finished unpacking when the courier knocked. A small box had been delivered by mistake. It was addressed to me, although the return address was only A13, BAY 04. No town. No postcode.",
+    "I opened the outer envelope. It contained a new shelf label with six legs drawn in purple marker.",
+    "PICKER: GRANT FORSTER.\nDESTINATION: HOME.",
+    "Grant had stopped answering my calls three weeks before.",
+    "Lucy found a purple lunchbox inside the carton. I watched her open it. Folded neatly on top of a fork and a slice of brown apple was a tiny yellow high-visibility vest. On its back was my name.",
+    "She said she wanted to play warehouses.",
+    "I looked at our front hall. There was a gap between the walls where the cupboard should have been."
+  ],
+  "audit": {
+    "version": 1,
+    "targetCountry": "AU",
+    "primaryKeyword": "warehouse aisle horror story",
+    "secondaryKeywords": [
+      "Australian warehouse urban legend",
+      "supernatural inventory story"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Safe Work Australia warehouse traffic management guide (https://www.safeworkaustralia.gov.au/system/files/documents/1703/traffic-management-guide-warehousing.pdf) grounds rack and aisle setting. Compare The Night Shift at Window Six and The Weight of a Sock; predictive stock labels and a body of unclaimed items are distinct. Summer shift leading to Christmas."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "Opening white line and absent bay establish setting. Daughter’s lunchbox anchors stakes; supervisor’s warning develops organically, final shipping label returns the initially established mechanism."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Unique title, slug, summary (115 characters), category and keyword fit checked against 76 existing stories. Canonical, schema and discovery links require draft output check."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original cinematic image generated for this story, then exported to 1440x810 WebP (148320 bytes). All five covers visually inspected: focal object sharp, no gore, no obvious accidental cropping, distinct subject and colour palette. SHA-256 2281aa6d81085cde4e79a21c12177a0ca12df3a9c239ab44cedb58ff871b024a."
+      },
+      "preview": {
+        "status": "PENDING",
+        "evidence": "Await actual isolated responsive browser preview."
+      },
+      "release": {
+        "status": "PENDING",
+        "evidence": "Await full archive output audit."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 23,
+      "charactersEnding": 14,
+      "language": 9,
+      "seo": 9,
+      "visual": 10,
+      "technical": 0
+    }
+  }
+}

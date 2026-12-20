@@ -1,0 +1,96 @@
+{
+  "publishedAt": "2026-12-20T09:09:39Z",
+  "id": 80,
+  "title": "A Room for the Last Note",
+  "category": "Paranormal",
+  "dread": 5,
+  "midnight": true,
+  "summary": "A sound technician recording a closing rehearsal building discovers that one piano can borrow sounds from moments that ended years ago.",
+  "image": {
+    "src": "/story-images/a-room-for-the-last-note.webp",
+    "alt": "An upright piano and microphone in an isolated soundproof rehearsal room",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustrative image commissioned for this Creepy Chronicles batch."
+  },
+  "paragraphs": [
+    "The rehearsal building in Winnipeg was scheduled to close at the end of December. It had two basement practice rooms, a freight elevator and a piano that nobody could make stay in tune. I had been a sound technician there for six years. During the last week I was supposed to record the noises of the building before everything was removed: the elevator bell, a loose ventilation grille, the old door closer that squeaked in the corridor.",
+    "The small room at the far end had no booking sheet. A secondhand upright stood against the acoustic panels, with its bench pushed neatly underneath. I had always thought of it as storage. On my last Thursday, the building manager gave me a ring of keys and told me that if I wanted to make a recording in that room, I needed to stop before the last note.",
+    "\"The last note of what?\"",
+    "\"Anything,\" she said. \"You can start a tune. Don't end it.\"",
+    "She left me alone in the basement.",
+    "I set up two microphones, angled them toward the piano and recorded a dozen isolated sounds. Most notes were flat. One was sharp. In the middle register, a key produced a clear tone that I recognised as the opening of a melody my brother Josh used to play, a ridiculous seven-note tune he had made up when we were kids. He had played it whenever I was trying to do homework, stopping on the sixth note because he knew it drove me mad.",
+    "Josh had been dead for five years. I played the first six notes, smiled at the memory and pressed the seventh.",
+    "The room changed.",
+    "The ceiling lamp sank about an inch toward the piano. The microphone beside it was suddenly hanging at a different angle. Through the frosted window of the door, the corridor looked twice as long. Something struck the strings inside the piano even after I had removed my hands.",
+    "I checked the recording. It contained the first six notes. The place where the seventh should have been held footsteps.",
+    "They were Josh's. He had an old injury that made his right shoe scrape on the floor. The audio was unmistakable. The scrape went past the microphone from left to right, followed by the squeak of a door. I took my headphones off. There was somebody in the corridor.",
+    "I opened the door.",
+    "The basement was empty, but a little circle had appeared on the floor where the footsteps seemed to have stopped. White chalk, as if a theatre crew had marked where a performer should stand.",
+    "The manager was waiting for me upstairs with a cup of coffee she didn't drink. When I told her about the footsteps, she closed the office door.",
+    "\"The room doesn't bring people back,\" she said. \"It keeps endings. You can't finish a tune and get its last note back from the piano. The room borrows a sound that has already ended somewhere else.\"",
+    "A pianist had lost her mother's last piano lesson to it, she explained. An actor heard the final applause from a show that had closed eleven years before. The melody you bring into the room is only a key. Whatever it opens may not belong to you.",
+    "I thought about Josh's funeral. I'd been the person responsible for getting the music ready. I had chosen something meaningful to us, and at the final second the playback system had cut off. Every time I heard that tune, I imagined my brother waiting for the final note. I knew this was an irrational habit. I hadn't told anyone.",
+    "\"I can leave it,\" I said.",
+    "\"Then leave it. The room needs an ending. It makes one if you don't give it one.\"",
+    "At home I listened again to the recording. There was a tiny sound after the footsteps: glass breaking. I remembered the accident in which Josh died only through what the family and police had told me. I did not want to hear it. I erased the audio file and went to bed.",
+    "At two in the morning my kettle clicked on. From the kitchen came the seven-note melody, played on no instrument I recognised. It sounded like somebody tapping on the water pipes. It got as far as six. The final second of silence seemed to grow longer, until the refrigerator stopped humming and the clock stopped ticking.",
+    "I answered with the seventh note on the countertop.",
+    "In the other room, the framed photograph of Josh slid down the bookcase. The glass did not break. It made no sound at all.",
+    "By morning I was back at the rehearsal building. I brought a recorder and went straight to the last room. The chalk circle had moved from the corridor to the other side of the door. Its centre was empty.",
+    "I pressed six piano keys and waited. The silence gathered itself in front of the instrument. On the bench beside me, the cushion compressed as if somebody had sat down. I smelled the hand lotion Josh used after washing dishes. I could hear him clearing his throat.",
+    "\"Is that you?\"",
+    "He tapped the first six notes on the wood. This time I didn't play the seventh. I closed the keyboard lid and talked to the place where I knew his face would be. I told him I was sorry the music had cut off. I told him I missed the way he used to annoy me. I told him I had never needed the tune to finish.",
+    "The weight on the cushion lifted. The ceiling lamp returned to its original height. I recorded twenty seconds of uninterrupted silence, stopped the device, and walked out.",
+    "The building manager demolished the basement practice rooms that winter. While helping the movers load the upright, she noticed a series of small marks on its underside and photographed them for me. Dozens of chalk circles, one inside another, like rings in a tree trunk. At the centre was a seventh circle.",
+    "The piano went to a charity shop. The manager and I agreed that we would not follow it.",
+    "A year later, I took my niece to her first school concert. A boy played an elementary piano piece. He missed the final note and began again. The audience waited in the silence.",
+    "From beneath my chair came the scrape of a right shoe against the floor.",
+    "I looked down and saw a chalk circle, complete except for a very small gap at the edge. Inside the circle lay one black piano key.",
+    "It was warm."
+  ],
+  "audit": {
+    "version": 1,
+    "targetCountry": "CA",
+    "primaryKeyword": "haunted piano practice room horror",
+    "secondaryKeywords": [
+      "sound technician ghost fiction",
+      "Winnipeg rehearsal room horror"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Canadian Conservation Institute keyboard-instrument care reference (https://www.canada.ca/en/conservation-institute/services/care-objects/musical-instruments/basic-care-keyboard-instruments.html) grounds the old instrument. Compare Six Inches of Bow and The Warmth Register; this room stores endings in sound rather than transferring years or warmth. December building closure provides seasonal context."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "The interrupted funeral playback explains his need for the final note. The chalk circle and missing note recur across the recording, kitchen and final concert; grief motivates the choice not to finish."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Unique title, slug, summary (135 characters), category and keyword fit checked against 76 existing stories. Canonical, schema and discovery links require draft output check."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original cinematic image generated for this story, then exported to 1440x810 WebP (141068 bytes). All five covers visually inspected: focal object sharp, no gore, no obvious accidental cropping, distinct subject and colour palette. SHA-256 580cbacce0f03e2c3ee48afb6897130722660f40e34f989d8eaa93872806c2b3."
+      },
+      "preview": {
+        "status": "PENDING",
+        "evidence": "Await actual isolated responsive browser preview."
+      },
+      "release": {
+        "status": "PENDING",
+        "evidence": "Await full archive output audit."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 23,
+      "charactersEnding": 14,
+      "language": 9,
+      "seo": 9,
+      "visual": 10,
+      "technical": 0
+    }
+  }
+}
