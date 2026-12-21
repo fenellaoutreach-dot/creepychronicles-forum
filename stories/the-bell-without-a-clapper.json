@@ -1,0 +1,101 @@
+{
+  "publishedAt": "2026-12-21T03:16:33Z",
+  "id": 85,
+  "title": "The Bell Without a Clapper",
+  "category": "Ghost Stories",
+  "dread": 5,
+  "midnight": true,
+  "summary": "A heritage volunteer hears a disconnected bell at a coastal station, and watches a distant headland move impossibly close to the window.",
+  "image": {
+    "src": "/story-images/the-bell-without-a-clapper.webp",
+    "alt": "Old empty brass bell in a rain-darkened coastal fog signal room",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustrative image commissioned for Creepy Chronicles."
+  },
+  "paragraphs": [
+    "At the little fog station on the Canadian coast, the oldest warning bell had been disconnected before I was born. A modern signal had replaced it, and later the station itself closed. I was hired by a local heritage group to help prepare a small display of the equipment. The bell hung in the service room, its dark brass mouth suspended over a patch of clean floor. The clapper was gone.",
+    "The room had a window facing the sea. On a clear day you could see a distant headland. In fog, the horizon vanished. We planned to photograph the bell, write a short note about the station and leave it alone. I was working with my aunt Jo, who had grown up in the keeper's cottage. She had not come back for thirty years.",
+    "While I measured the width of the bell, a note sounded from somewhere beyond the window. It was low and steady. I felt it through my hand, although my fingers were not touching metal.",
+    "Jo looked at the sea. \"Don't answer that.\"",
+    "There was no radio running, and the electrical equipment had been removed. I examined the hollow inside of the bell. There was no moving piece and nothing nearby that could have struck it. On the floor beneath it I found a pool of water so round that it seemed to have been drawn with a compass.",
+    "Jo went outside and stood on the gravel. I watched her raise her palm toward the fog, then lower it.",
+    "\"How far?\" I called.",
+    "\"Closer.\"",
+    "It took me another ringing note to understand what she meant. The corner of the distant headland had come into sight, unnaturally large. I could distinguish individual dark rocks that had always been invisible from the station. A white cottage on the headland looked near enough for me to see its front door.",
+    "Jo slammed the service room window shut.",
+    "\"We should go,\" she said.",
+    "Before we could leave, the old station telephone rang. It was a black instrument on a wooden shelf, a donation from an earlier keeper's family. Its cable had been cut off at the wall. Jo had told me during our inventory that it would never ring again.",
+    "I lifted the handset anyway.",
+    "A woman said, \"I'm just coming across. Can you get me?\"",
+    "I recognised the voice as my mother, Jo's older sister. Mum had died the year I left school. I heard wind against the mouthpiece, then something like the steady thump of a boat against timbers. Jo snatched the telephone from my hand and tried to speak.",
+    "\"Marie,\" she said. \"Are you at the cottage?\"",
+    "\"Nearly home.\"",
+    "Jo put the phone down and began packing my equipment. She told me that when she was young, her father had kept a peculiar note in his log. It said that fog was not the only thing that could hide a distance. Sometimes a person could be closer in the weather than the sea allowed.",
+    "Her father had been a lonely man. One winter he lost a brother on the other side of the bay. The family said the man had gone to town and never returned. Jo had heard their father ring the disconnected bell the following week, just once, and then she had seen the far shore draw toward the window. On the shore stood her uncle in the coat he had worn the last day they saw him.",
+    "Her father had run outside to meet him. But the ground between the shore and the station folded, not like a moving picture but like the surface of a sheet. The path became shorter. A barn appeared against the side of the station. An entire field bent upward into fog. She remembered that her father came home wet, holding an empty coat.",
+    "The brother never returned. The barn stayed.",
+    "We heard another note. The floor tilted. Outside, the rocky headland was no longer far away. It stood against the window and rose above us into fog. The white cottage was so close that its front step touched the service room wall.",
+    "A door clicked open, although the only exit was behind us.",
+    "Mum came walking through the fog in her green raincoat. She smiled at me just as she had when she came home from work. Jo made a wounded sound and stood very still. My mother lifted the hand in which she carried her keys.",
+    "\"Give me a minute,\" she said. \"I forgot something on the other side.\"",
+    "I was about to move when Jo stepped between us. She pointed to my mother's reflection in the round puddle below the bell. The woman in the reflection walked very differently from the woman in front of us. One foot dragged. Her shoulders shook. She was making a furious effort to get closer, not to us but to the station itself.",
+    "\"The distance has to go somewhere,\" Jo said.",
+    "The station's log desk was disappearing. I saw the edge of it pass through the white cottage's wall as though it were entering a room behind it. My mother's voice came from the telephone again, though the woman at the window had not opened her mouth.",
+    "\"Don't leave me so far away.\"",
+    "I thought of all the years I had wished that I could telephone her. The way she knew how I had had a bad day from the first syllable of my greeting. The unbearable simplicity of ringing a bell and bringing her back.",
+    "But the puddle had spread under Jo's boots. Inside it I saw my aunt at the end of a long road. She was shouting at me from a distance that had not existed a moment earlier.",
+    "I reached for the wooden shelf and pulled the telephone free. The dead cable came loose. I set it inside the bell's empty mouth.",
+    "The next note was a muffled buzz. The cottage slid away from us. A cold wind rushed through the room, scattering our papers. The puddle contracted until it was no more than a damp spot under the bell.",
+    "There was no green raincoat outside. The headland had gone back across the water.",
+    "We abandoned the display. Jo insisted I tell the heritage group we had found unsafe flooring. I told her I would.",
+    "Last week I drove to her house, which should have taken forty minutes. It took me three. I missed two familiar turns and arrived before my navigation system had loaded the route. Jo looked at me through the front window and would not open the door.",
+    "She wrote something on a piece of paper and held it up to the glass.",
+    "I could see the words perfectly, although I was still at the end of her driveway.",
+    "PLEASE STOP CALLING."
+  ],
+  "audit": {
+    "version": 1,
+    "targetCountry": "CA",
+    "primaryKeyword": "haunted fog signal station horror",
+    "secondaryKeywords": [
+      "Canadian maritime ghost fiction",
+      "empty bell supernatural story"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Parks Canada’s Pointe-au-Père fog alarm history (https://parks.canada.ca/lhn-nhs/qc/pointeaupere/culture/histoire-history/corne-de-brume-fog-horn) grounds the existence of historical acoustic navigation equipment; the station and bell are invented. The Bell Under the Snow counts toward a listener; this bell folds geographical distance."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "Measured distance, a disconnected telephone and the puddle reflection establish a spatial exchange; the last drive and aunt’s note extend that effect."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Unique title, slug, summary (136 characters), category, focus keyword and original story (1128 words) checked against 81 existing sources and the other drafts; no verbatim duplication. Canonical/schema/discovery verified at output gate."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original purpose-generated cinematic cover exported to 1440×810 WebP (167104 bytes). Reviewed for correct subject, lighting, composition, no watermark or gore. SHA-256 1c51aae8cc3970065d159c8687754083e3ff661eefe6236a97b53133708a5d6c."
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Isolated GitHub Actions run 50720070371 (Chromium; 390 and 1366 px) passed; screenshots visually reviewed. Both widths: full 1440x810 cover loaded, one title/canonical, fiction label/date/reading time, three related links, no horizontal overflow or JS errors. Stubbed advertising: one mobile and two desktop frames, native and inline slot, consent rejection tested at both widths. No real ad clicks or impressions during testing."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Draft output audit passed 86 stories/101 sitemap page URLs; all 81 existing story URLs and image sitemap entries retained, five new RSS GUIDs and no previous GUIDs removed, homepage/categories link each, unique canonicals and schema. Production renderer and audit unchanged."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 23,
+      "charactersEnding": 14,
+      "language": 9,
+      "seo": 9,
+      "visual": 10,
+      "technical": 10
+    }
+  }
+}
