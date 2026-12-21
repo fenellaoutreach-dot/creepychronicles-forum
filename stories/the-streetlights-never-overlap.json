@@ -1,0 +1,90 @@
+{
+  "publishedAt": "2026-12-21T18:47:39Z",
+  "id": 93,
+  "title": "The Streetlights Never Overlap",
+  "category": "Urban Legends",
+  "dread": 5,
+  "midnight": true,
+  "summary": "A man in northern Norway discovers that the isolated pools of streetlight on his walk home teach his shadows how to impersonate him.",
+  "image": {
+    "src": "/story-images/the-streetlights-never-overlap.webp",
+    "alt": "Isolated amber streetlights on a snowy dark road",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustrative image commissioned for Creepy Chronicles."
+  },
+  "paragraphs": [
+    "In our village in northern Norway, the streetlights were installed far enough apart that the winter darkness remained between them. On my walk home from the grocery shop, I passed through five warm circles and five stretches of unlit road. The snow looked orange beneath each lamp. In the gaps, it seemed almost blue.",
+    "I had lived there since childhood. My father used to say that the darkness between the lights made the village feel larger than it was. I remembered the expression because, after he died, I began walking the old road every evening. He'd been a man who always worried about getting home before the shops closed. I had inherited that habit.",
+    "One February night I noticed that my shadow was not following me.",
+    "It was standing at the edge of the light behind me, and it looked like somebody waiting for a bus. When I took another step, a new shadow appeared beneath the next lamp. The first did not move. I turned around and lifted my hand. The figure behind me lowered its own.",
+    "I laughed at myself. Snow and lamplight can make strange shapes, particularly when you're tired. I walked another ten metres, stopped under the next light and glanced back. Two figures stood at two different pools of light. Each wore the exact shape of my coat.",
+    "The next evening I came home earlier. At the first lamp I found a pair of footprints in the snow, pointing toward the shop rather than away from it. They were the shape and size of my boots. I stood beside them and watched the dark gap. Something breathed. Then a man stepped into the lit area. He was wearing my scarf and carrying a grocery bag. I could see his face only in profile.",
+    "He stopped and looked toward my house.",
+    "I hurried home without speaking. Inside, my partner, Liv, asked why I had been to the shop twice. I said I'd been there once. She showed me a bag of bread and a carton of milk on the counter. The same purchases were in the bag I was holding.",
+    "She thought I'd forgotten a trip earlier in the day. I couldn't explain that I had exactly the amount of money missing from my account to account for one purchase. There was another receipt on the counter, crisp and dry. It had no prices and no shop name. It listed the word HOME five times.",
+    "I called my uncle, who had helped maintain village equipment years earlier. When I told him about the lamps, he asked how many dark stretches I had crossed. Five, I said. He told me not to cross the last one.",
+    "He said that when the road was repaired in the seventies, the lamp contractor had suggested placing the lamps closer together. His grandfather had objected. The circles of light had always been separated. He was adamant that the light from one should not meet the light from the next.",
+    "I asked why.",
+    "'Because a thing can learn where it lives,' my uncle answered. 'It doesn't need to learn how to get there as well.'",
+    "I looked out of the kitchen window. A figure had climbed the steps to our porch. It wore my coat. Liv was standing in front of me. Her face had gone pale.",
+    "I called my uncle again. He explained that the figures didn't belong to the dark stretches. They belonged to the light, the perfect circumference of each orange circle. Every time somebody stepped from one circle into another, the shadow left behind learned one small detail: the motion of a hand, the shape of a bag, the way a person stood. It couldn't follow into another circle unless the lights touched. But if it learned enough, it might begin to approach the next light before the person did.",
+    "We did not go outside. I turned off our porch lamp from inside and watched the figure dissolve into the dark. Its footsteps stopped. I asked Liv to leave the curtains closed.",
+    "The next morning the sun was up when I went to inspect the road. I found the footprints beneath each of the five lamps. They all ended at the edges of their circles, as though the people who had made them had been lifted straight into the air. In the fifth circle, the snow was completely smooth. I could see what looked like a rectangular indentation near the centre, like the impression of a door mat.",
+    "The following night we drove home by a different road. I watched the five lamps from the passenger seat as we passed them at a distance. All five were off. Under the sixth lamp near the bend, a shadow stood upright. It looked taller than my own.",
+    "I remembered my father's old coat. I remembered him walking slowly through the dark, putting his hands into the pockets whenever he saw somebody coming. I couldn't see the figure's face, but when it lifted its hand, it made the distinctive awkward movement my father had made since hurting his shoulder in his twenties.",
+    "I asked Liv to drive on. I did not want to know whether the shadows could learn the dead as well as the living.",
+    "The streetlight outside our bedroom came on half an hour after we went to sleep. I knew the lamp had been installed recently, replacing the old one, but I hadn't thought much about it. The new lamp was brighter. It cast a circle that reached across the snow to the lamp at the next driveway.",
+    "The circles touched.",
+    "I woke to the sound of boots on the porch and saw our bedroom door open by itself. A shadow fell across the carpet. It was not one man's shadow but several, each perfectly distinct beneath the light from the hallway.",
+    "Liv was sitting up beside me. We both watched as a figure stopped just inside the doorway. He wore my coat, my scarf and my boots. He looked at Liv as if she were somebody he knew very well.",
+    "He said, 'I bought the bread.'",
+    "Behind him, a second shadow appeared and waited. It was holding a grocery bag in one hand.",
+    "A third wore my father's coat.",
+    "None of them crossed the threshold until the streetlight went out. Then, in the sudden darkness, I heard them all take exactly the same step."
+  ],
+  "audit": {
+    "version": 1,
+    "targetCountry": "NO",
+    "primaryKeyword": "haunted streetlights horror story",
+    "secondaryKeywords": [
+      "Norwegian winter horror fiction",
+      "shadow doubles scary story"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Visit Norway (https://www.visitnorway.com/places-to-go/northern-norway/polar-night/) provides context for winter darkness. The village and lighting rule are invented. Unlike The Light at Mile 13, this fiction hinges on separated circles and accumulating shadow behaviors."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "Extra shadows, duplicate groceries and footprints establish the circles as learning spaces. The changed brighter lamp bridges the separation and enables the final intrusion."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Unique title, slug, summary (132 characters), category, focus keyword and original story (1067 words) checked against 91 existing sources and the other drafts; no repeated full paragraphs. Canonical/schema/discovery verified at output gate."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original purpose-generated cinematic cover exported to 1440×810 WebP (126512 bytes). Reviewed for correct subject, lighting, composition, no watermark or gore. SHA-256 9ea8b688af0b380a20d88fad9366a762e0e937b89c81196b1ea35fa0d8f57520."
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Isolated GitHub Actions run 50873194026, both viewport screenshots and results.json: 390px and 1366px, title, fiction, canonical, 1440×810 covers, three related links, no overflow or JS errors, regional consent rejection and stubbed ad layouts passed."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Preview output audit 96 stories and 111 sitemap URLs; all prior generated public files, RSS entries and sitemap URLs retained. Production build must reproduce the preview bytes."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 23,
+      "charactersEnding": 14,
+      "language": 9,
+      "seo": 9,
+      "visual": 10,
+      "technical": 10
+    }
+  }
+}
