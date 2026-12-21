@@ -1,0 +1,85 @@
+{
+  "publishedAt": "2026-12-21T17:28:47Z",
+  "id": 90,
+  "title": "The Glass Between the Antlers",
+  "category": "Haunted Places",
+  "dread": 5,
+  "midnight": true,
+  "summary": "A museum worker documenting an old deer diorama discovers that the animal is rebuilding the gallery from whatever stands in its line of sight.",
+  "image": {
+    "src": "/story-images/glass-between-antlers.webp",
+    "alt": "Deer taxidermy in a woodland diorama behind dark museum glass",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustrative image commissioned for Creepy Chronicles."
+  },
+  "paragraphs": [
+    "The deer in the diorama was not looking at the public passage when I first saw it. It faced a thicket of artificial spruce. Its head was angled toward a small painted stream in the distance. We had photographs from the day the museum opened in 1978, and every photograph showed the same position. I was working on the condition survey of the collection, so I took another image through the glass.",
+    "The next morning the deer was looking directly at the camera.",
+    "I worked in the collections department of a small provincial museum in Ontario. Our natural history gallery was due to close for a renovation, and I had been asked to document the older exhibits. The glass was thick, the lights behind it were dim, and the woodland scene had the particular stillness of an illustration you cannot remember seeing as a child. On the wall beside the exhibit was a yellowed description of a winter feeding ground. Some of the painted snow had turned the color of tea.",
+    "My colleague, Nora, thought the apparent movement was a trick of perspective. She took me to the same point on the carpet where I'd stood the day before. We looked at the deer together. Its muzzle was pointing toward us. Behind its antlers, in the painted stream, I could see the pale outline of a fire exit sign.",
+    "There was no sign inside the exhibit. There was one directly behind me. Nora said it was a reflection. She held a dark clipboard behind my head to block it. The sign remained in the painted stream.",
+    "We turned off the gallery lights and illuminated the exhibit only from its own lights. The little red EXIT sign grew sharper. It hovered above the stream, the way a distant window does in the evening. As our eyes adjusted, I saw the corner of the carpet sticking out from under an artificial fern. I thought somebody must have left a piece of renovation material inside. Nora unlocked the service door and looked in. From the inside there was no exit sign, no carpet.",
+    "She came out and locked it again.",
+    "We reviewed the condition photographs. A few days earlier, the deer had faced the painted landscape. Then a faint rectangular shape had appeared in the trees. A later photograph showed the shape of the gallery wall, almost invisible beneath the painted spruce trunks. The new photographs showed us, not reflected in the glass, but standing on the far bank of the stream. The pair of us were tiny. Nora's coat was green. I was carrying a black camera.",
+    "I could have accepted the image as a peculiar double reflection, except that the figures moved independently of us. In the last picture, the small figure wearing Nora's coat was lying face down beside the stream. My figure was kneeling over her.",
+    "I asked Nora to go home. She refused until we had shut the gallery and informed security. We put a barrier in the passage and brought the photographs upstairs. The old exhibit drawings showed that the scene had once included a pane of glass on the back wall, installed to allow staff to inspect the forest backdrop. It had been removed during repairs many years earlier. The deer's position in the diagram was different from all the photographs. It was facing that rear pane.",
+    "Underneath the diagram was a handwritten note: THE ANIMAL MUST HAVE SOMETHING TO WATCH.",
+    "We found the old glass in a storage rack. It was a small sheet backed with opaque cardboard. When we lifted it, the space between the cardboard and the glass released a smell of wet pine needles. Nora set the pane down. There was a little grey silhouette on the cardboard, the shape of a man sitting in a chair. Around it someone had drawn four lines, marking the edge of a room.",
+    "The proportions matched the staff office upstairs. I recognized the radiator under the imagined window. The silhouette had the same stooped posture as the former museum director, whose portrait hung in the stairwell. I asked Nora whether she remembered him. She said the director had retired before she started. Then she said, hesitantly, that she thought he had gone missing.",
+    "We brought the little pane to the gallery. In the glass of the diorama, the deer was watching the two of us walk down the passage. In the painted background the fire exit had become a complete doorway. A strip of real carpet ran all the way down to the stream. I saw the small figure in Nora's coat get up and walk toward the exit. My own figure followed. The deer turned its head, and its antlers scraped noiselessly across the sky behind it.",
+    "It was not copying the gallery. It was building it from the things it was given to look at.",
+    "I took the pane and held it to the old bracket beside the service entrance. Nora stood behind me and guided it into position without touching the deer. The artificial forest flickered. For a moment there was no painted background. There was only a dim little office with a radiator, a desk and a man sitting in a chair. His face was the same one from the portrait. He looked toward the pane, lifted one hand and drew a curtain.",
+    "The fire exit sign disappeared. The carpet loosened from the painted ferns. The deer returned its head toward the spruce.",
+    "We sealed the access door and kept the gallery closed. Our department reported an unexplained change to the exhibit and requested a professional review of its structure and lighting. Neither of us wanted the public to walk into that passage until the pane was securely assessed.",
+    "A week later, Nora sent me one of the old photographs, scanned at a high resolution. In the observation pane at the back of the original diorama, an indistinct figure appeared seated at a desk. The wallpaper was the same as the one in my apartment. I could see the corner of the bookcase my father had made for me. On the desk was the camera I used at the museum.",
+    "The photograph was dated 1978.",
+    "I went home to find the chair empty. The room looked ordinary. Then I saw the shadow of a pair of antlers on the wall, cast by something outside my window.",
+    "I live on the sixth floor.",
+    "I took a step toward the curtains, and beyond the glass, between the antlers, I saw a painted stream. A little sign at its edge said EXIT. A person wearing my coat was standing on the opposite bank, looking into the room as if trying to remember which of us belonged inside."
+  ],
+  "audit": {
+    "version": 1,
+    "targetCountry": "CA",
+    "primaryKeyword": "haunted museum diorama horror story",
+    "secondaryKeywords": [
+      "Canadian museum horror fiction",
+      "taxidermy supernatural story"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "A completely invented provincial museum; exhibit glass, painted backdrops, service doors and condition images are ordinary staging details. Unlike The Mirror Under the Ice, the diorama constructs spaces rather than reflecting a cottage and its people."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "The deer’s movement, exit sign, and impossible photographs establish a line-of-sight construction rule. The backed glass closes the gallery copy but the old photograph reveals an apartment already captured."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Unique title, slug, summary (142 characters), category, focus keyword and original story (1123 words) checked against 86 existing sources and the other drafts; no repeated full paragraphs. Canonical/schema/discovery verified at output gate."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original purpose-generated cinematic cover exported to 1440×810 WebP (187484 bytes). Reviewed for correct subject, lighting, composition, no watermark or gore. SHA-256 367916244b635bfda5909a77a380732233de734b99547f91735e1181d1b72831."
+      },
+      "preview": {
+        "status": "PENDING",
+        "evidence": "Awaiting isolated browser review."
+      },
+      "release": {
+        "status": "PENDING",
+        "evidence": "Awaiting complete output validation."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 23,
+      "charactersEnding": 14,
+      "language": 9,
+      "seo": 9,
+      "visual": 10,
+      "technical": 0
+    }
+  }
+}

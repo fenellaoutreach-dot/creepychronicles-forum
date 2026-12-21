@@ -1,0 +1,84 @@
+{
+  "publishedAt": "2026-12-21T17:28:47Z",
+  "id": 88,
+  "title": "The Rootball in Bay Four",
+  "category": "Folk Horror",
+  "dread": 5,
+  "midnight": false,
+  "summary": "A returned bottlebrush tree grows roots in the shape of a child’s bedroom, threatening to replace her mother’s memories with a living copy.",
+  "image": {
+    "src": "/story-images/rootball-bay-four.webp",
+    "alt": "Burlap-wrapped tree rootball on a pallet in a dim greenhouse",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustrative image commissioned for Creepy Chronicles."
+  },
+  "paragraphs": [
+    "On the Thursday before Christmas I unloaded a bottlebrush tree with a rootball shaped like a bedroom. The burlap was tied tightly, and the soil formed an almost perfect rectangle. At one corner, a thick white root bent twice at right angles. It looked like a skirting board.",
+    "I worked at a nursery outside Bendigo, where deliveries arrived early to avoid the worst of the summer heat. My employer, Tessa, was a practical woman who could identify a tree from a twig and had little patience for anything she couldn't put on an invoice. When I showed her the tree, she felt the burlap and said the grower must have used an unusual crate. We put it in bay four, where the floor was still cool, and hung the tag from its trunk. There was no species name on the tag. It read: SOUTH ROOM. LEAVE INTEGRATED.",
+    "I assumed that was some grower's shorthand. I was new enough to the job that I hadn't yet stopped asking foolish questions. At the end of the afternoon I came back with a hose. One of the finer roots had pushed through the burlap and was lying on the concrete, describing a little curve like the gap beneath a door. A second root extended from the first one. At its tip, I found a green plastic star.",
+    "I had stuck stars like that onto my daughter's bedroom ceiling. My daughter had grown out of them two years earlier, the year her father left, and she'd moved into the other room. I took the star home in my pocket. That evening she asked whether I had been in her old bedroom. I said no. She said the room was cold.",
+    "We opened the door together. There was a faint smell of potting mix. Everything was as I'd left it, except that the carpet had puckered at one corner. Under the raised edge there was a thin white thread which looked exactly like a root. I tugged it gently. A sound came from the ceiling: a little tap, the sound a plastic star might make if something had pulled it off its adhesive pad.",
+    "The next morning I told Tessa about it. She didn't laugh. She took me to the office and showed me the delivery sheet. The bottlebrush was listed as returned stock from a housing development farther north. The lot number was wrong, and the address was the address of our house. Tessa knew because she had dropped off a bag of fertilizer for me the month before.",
+    "We went to bay four and pulled the tree's tag aside. More roots had emerged. They ran across the floor in straight lines, forming a plan perhaps three metres by four. Near the corner stood a little framework of intertwined fibres, the height and width of a single bed. Another stood where my daughter's wardrobe had been. Tessa crouched and brushed dirt off the roots. In the middle of the plan was a smaller mass of pale wood. It rose and fell very slowly.",
+    "I phoned my daughter. She said I should come home. She didn't want to go into her old room. There was a bed in it that was not hers, and somebody was sitting underneath it.",
+    "I asked her to go outside to the neighbor's house. I kept her on the phone until I heard the neighbor answer the door. Then I told Tessa we needed to get rid of the tree.",
+    "Tessa said no. She had seen enough damaged plant stock to recognize that cutting the root would not necessarily stop whatever was happening beneath the surface. She took us through the nursery's old delivery records instead. In a stack of paper invoices, she found one dated twenty-seven years earlier. The grower's name was different, but the product description was identical. SOUTH ROOM. LEAVE INTEGRATED. On the reverse, written in a hand we didn't recognize, was a warning: DO NOT SEPARATE THE ROOM FROM ITS SHADOW.",
+    "We went back to bay four. The morning sun had moved far enough to cast the bottlebrush's shadow across the roots. The branches didn't resemble a tree at all. They outlined a window, curtains, a bed and a woman standing beside it. I looked at Tessa. The woman in the shadow raised her arm. Tessa didn't move.",
+    "I realized I was seeing my own bedroom as it would have looked when my daughter was a toddler. The woman was standing beside a child's bed. She leaned down and reached under the bed, and a second figure rose into her arms. Its head was a knot of roots. I remembered the afternoon my daughter had fallen asleep while playing beneath that bed. I'd crawled in to retrieve her. She'd reached for me without opening her eyes.",
+    "This was not that afternoon.",
+    "It was trying to become that afternoon.",
+    "We spent the rest of the morning clearing the area around the tree, keeping the shadow and roots together. We moved the pallet into a covered loading bay, where the direct sun could not sweep across the concrete. The moment its shadow disappeared, the little root bed folded in on itself. From the soil came a wet sigh of relief. My phone rang. My daughter said the room was warm again. The unfamiliar bed had gone.",
+    "Tessa and I waited until evening. We arranged for the supplier to identify the stock, but when the driver returned he insisted he had never delivered the tree. His list showed one less item than ours. There was no spare pallet on his truck. We left the plant in its shaded bay and locked the gate. I took my daughter home and told her that under no circumstances should she go into the old room alone.",
+    "For a month, the room remained empty. We packed the old toys into boxes and gave away the furniture. When the nursery was open, I checked the loading bay every morning. The tree never put out a single new leaf, and its roots remained tucked around the soil. We watered it only as advised by Tessa, keeping it separate from other plants.",
+    "There was one problem. Each morning the tree cast a shadow in the loading bay, though it stood in the same deep shade. Each morning there was one more object within the shadow. A tall bookcase, a lamp, a small chair. Last Tuesday, while I was sweeping the concrete, I noticed the shadow of a woman holding a phone. I looked through the slats toward the sun. The woman turned toward me without moving.",
+    "I checked my phone. There was a missed call from my daughter.",
+    "I called back immediately. She told me she was in the garden. She'd found a little plastic star buried beside the fence and wondered if I'd dropped it.",
+    "I asked her to leave it where it was. Behind her I heard the rattle of a sliding bedroom window. We don't have sliding windows.",
+    "Then she told me there was a bottlebrush tree in the garden. It had always been there, she said. She wanted to know why I had never noticed the bedroom growing around it."
+  ],
+  "audit": {
+    "version": 1,
+    "targetCountry": "AU",
+    "primaryKeyword": "haunted plant nursery horror story",
+    "secondaryKeywords": [
+      "Australian supernatural tree fiction",
+      "creepy greenhouse story"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "A fictional Bendigo nursery; ordinary delivery labels, burlap rootball, pallet and shade bay anchor the invented supernatural mechanism. The Orchard of Empty Coats is a different setting and rule; here the roots copy the geometry of a room and use its shadow."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "The plastic star and room plan establish the relationship of roots and bedroom. Moving the intact rootball into shade interrupts the copying without destroying it; the second tree delivers the threat."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Unique title, slug, summary (139 characters), category, focus keyword and original story (1198 words) checked against 86 existing sources and the other drafts; no repeated full paragraphs. Canonical/schema/discovery verified at output gate."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original purpose-generated cinematic cover exported to 1440×810 WebP (300184 bytes). Reviewed for correct subject, lighting, composition, no watermark or gore. SHA-256 b6180422354162870807b326589aba903690304b2f0ba9464257bdc88e632db0."
+      },
+      "preview": {
+        "status": "PENDING",
+        "evidence": "Awaiting isolated browser review."
+      },
+      "release": {
+        "status": "PENDING",
+        "evidence": "Awaiting complete output validation."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 23,
+      "charactersEnding": 14,
+      "language": 9,
+      "seo": 9,
+      "visual": 10,
+      "technical": 0
+    }
+  }
+}
