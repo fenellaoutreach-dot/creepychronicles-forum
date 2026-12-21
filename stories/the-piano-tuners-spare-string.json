@@ -1,0 +1,85 @@
+{
+  "publishedAt": "2026-12-21T18:47:39Z",
+  "id": 92,
+  "title": "The Piano Tuner’s Spare String",
+  "category": "Paranormal",
+  "dread": 5,
+  "midnight": true,
+  "summary": "A piano tuner discovers a loose copper string that steals his ability to recognize sounds, including a voice he has longed to hear again.",
+  "image": {
+    "src": "/story-images/the-piano-tuners-spare-string.webp",
+    "alt": "Old upright piano and loose copper string in a dark repair workshop",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustrative image commissioned for Creepy Chronicles."
+  },
+  "paragraphs": [
+    "The piano in the workshop had not been played for eleven years. It was a plain upright with a burn mark on the top and a little gap between the keys where somebody had once spilled a drink. When Mrs. Cooper brought it in, she told me it belonged to her church and asked whether I could make it sound like a piano again.",
+    "I tune pianos in a small town in British Columbia. In winter I do most of the work in my own shop, where I can leave a stubborn instrument overnight rather than visiting somebody's sitting room three times. The church piano looked unremarkable. I spent a morning examining it and discussing repairs with Mrs. Cooper. She agreed to leave it with me until the following week.",
+    "There was one spare string tucked into a paper envelope beneath the lid. It was dark copper, wound in a loose coil, and the envelope had been marked with a pencil: THIS ONE IS NOT FOR THE PIANO. I assumed it was a leftover part taken from another instrument. I put it on a shelf above the workbench.",
+    "At closing time my wife phoned. We were taking dinner to my sister, and she wanted to know if I'd be finished by seven. She was halfway through explaining what to bring when she suddenly stopped speaking. I heard her breathe, then heard the click of her phone against a table. Her voice returned a moment later. She asked whether I'd heard her tell me about the soup.",
+    "I hadn't. I said the connection was bad.",
+    "While we were speaking, the spare string had begun to vibrate. It rested on a folded cloth a long way from any instrument. The vibration was so slight that I wouldn't have noticed it if I hadn't seen a loose paper corner moving against the copper. It stopped when my wife stopped speaking.",
+    "The following morning I heard a bird singing outside the workshop. Three short calls, a pause, then another. After the second call there was a strange silence. I could see the bird through the window, beak open, chest moving. A thread on the shelf tightened against the copper and trembled. Then the bird flew away. When the truck outside backed up, its warning beeper made no sound.",
+    "By noon I had put the spare string in an empty cardboard box. When my apprentice, Ian, arrived, I asked him to listen to the bird recording on his phone. He could hear it perfectly. I could not. He thought my hearing might have changed. I called my wife and asked her to repeat the word soup. She said it over and over. Ian heard every repetition. I heard only the beginning and the end of her sentence, as though someone had neatly cut the word out.",
+    "I knew then that whatever the string was collecting, it was collecting from me.",
+    "Ian unpacked the piano's papers. There was an old receipt for a repair done in 1982. The handwritten name was that of my own father. He had trained me in the trade, and he had been dead for five years. At the bottom of the receipt, beside a sketch of the piano, someone had written: IF IT HEARS YOUR NAME, DO NOT LET IT FINISH.",
+    "I remembered the months after my father's death, when I kept finding little recordings of his voice. Messages, videos, the way he would say my name in the background while I was speaking to somebody else. It had become harder to remember his voice in the years since. I wondered whether the string had already been taking sounds from me then, waiting in the piano across town.",
+    "Ian said I should get rid of it. He offered to carry the box out to his truck, but when he reached for it I heard the first syllable of my name in my father's voice. The sound came from the cardboard. Ian didn't hear anything. He was looking at me expectantly, waiting for an answer.",
+    "I told him to leave the shop.",
+    "I stood beside the box and waited for the second syllable. Nothing came. I thought of everything I'd lost that day: a bird's call, a warning beep, my wife's word. None of those sounds had been important until I couldn't hear them. If the string finished my name, perhaps I wouldn't be able to hear anyone call me again. Perhaps I would no longer recognize the sound as mine.",
+    "I did not touch it. I took a pencil and began writing on a blank piece of paper. I wrote the name of every sound I could remember my father making. His cough. The scrape of his shoes on the workshop floor. The whistle he made when we finished a difficult repair. I listed his favorite songs without trying to play them. I wrote my own name last.",
+    "When I looked up, the box was open. The copper string lay perfectly still. I could hear the traffic outside again. I could hear a bird in the tree. My wife called, and when I asked her what she'd brought to dinner the previous evening, I heard the whole word soup.",
+    "I thought it had stopped.",
+    "I returned the piano to the church on Friday. Mrs. Cooper was pleased with the work. When I handed her the old envelope, she told me the spare string had been in the piano since before I was born. She said a little boy used to sit beside his father while the instrument was being repaired. She remembered him laughing every time the tuner accidentally struck the wrong note.",
+    "I knew the little boy was me. I asked whether she'd remembered my father's name.",
+    "She said she didn't know. She could picture his face, she could remember his clothes, but she couldn't recall hearing him speak.",
+    "At home I found my old recordings. The videos were silent whenever my father opened his mouth. All the other sounds remained. I watched myself laugh at a joke no one would ever hear. Then my wife walked into the room and said my name. I turned toward her instinctively.",
+    "She smiled. 'That's strange,' she said. 'For a second I thought someone else was standing here.'",
+    "From the kitchen, in a voice I had been waiting years to hear, my father finished the second syllable."
+  ],
+  "audit": {
+    "version": 1,
+    "targetCountry": "CA",
+    "primaryKeyword": "haunted piano tuner horror story",
+    "secondaryKeywords": [
+      "cursed piano string fiction",
+      "Canadian supernatural horror"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Yamaha musical instrument guide (https://www.yamaha.com/en/musical_instrument_guide/piano/mechanism/mechanism004.html) describes piano strings; the instrument and supernatural rule are fictional. A Room for the Last Note borrows sounds from moments; here the string selectively removes the listener’s ability to recognize sounds."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "Missing speech, environmental sounds and the old receipt set up the threat to the narrator’s name. The father’s missing recordings and final syllable turn the desire to hear him into a danger."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Unique title, slug, summary (137 characters), category, focus keyword and original story (1064 words) checked against 91 existing sources and the other drafts; no repeated full paragraphs. Canonical/schema/discovery verified at output gate."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original purpose-generated cinematic cover exported to 1440×810 WebP (206542 bytes). Reviewed for correct subject, lighting, composition, no watermark or gore. SHA-256 7189c8ba725b164f6a701b8a3ddb31807391c39e8d7ec0254eac4532b2bc59d5."
+      },
+      "preview": {
+        "status": "PENDING",
+        "evidence": "Awaiting isolated browser review."
+      },
+      "release": {
+        "status": "PENDING",
+        "evidence": "Awaiting complete output validation."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 23,
+      "charactersEnding": 14,
+      "language": 9,
+      "seo": 9,
+      "visual": 10,
+      "technical": 0
+    }
+  }
+}

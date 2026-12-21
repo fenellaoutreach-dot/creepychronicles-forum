@@ -1,0 +1,87 @@
+{
+  "publishedAt": "2026-12-21T18:47:39Z",
+  "id": 95,
+  "title": "The Fifth Drawer of the Seed Cabinet",
+  "category": "Folk Horror",
+  "dread": 5,
+  "midnight": false,
+  "summary": "A volunteer clearing an old field station finds seeds labeled decades in the future, and their impossible germination begins to replace the surrounding landscape.",
+  "image": {
+    "src": "/story-images/the-fifth-drawer-of-the-seed-cabinet.webp",
+    "alt": "Shallow wooden seed cabinet drawer with old envelopes and a tiny green sprout",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustrative image commissioned for Creepy Chronicles."
+  },
+  "paragraphs": [
+    "The seed cabinet was made of rimu wood and had five drawers, each shallower than the one beneath it. I found it in a disused field station on the South Island of New Zealand. We were clearing old research equipment for storage after the landowner decided to restore the shed. It looked like the sort of furniture somebody might have used for storing paper envelopes of plant material.",
+    "Four drawers contained old labels, a few empty packets and a fine dust that smelled like timber. The fifth was stuck. When I opened it, I found an envelope with a single dark seed inside. It was labeled with a date sixty years in the future and the words COASTAL FOREST, PRIMARY.",
+    "I assumed it was the beginning of a joke played by a previous researcher. The label was too neat, and the ink had not faded like the others. I took the envelope to my colleague, Tom, who had worked with seed collections before. He examined it with a hand lens, told me it was unfamiliar and asked me not to handle it unnecessarily. We put it aside to be identified.",
+    "That afternoon, as we were photographing the cabinet, a small crack appeared along the envelope. A shoot emerged. No soil, no pot, no water. It unfolded two little leaves in the time it took me to step back from the table.",
+    "The shed filled with the smell of an unfamiliar forest.",
+    "I have spent enough time in New Zealand's bush to recognize the ordinary scents of damp bark and denser undergrowth. This was different. It smelled of hot stone, salt and something sweet that reminded me of bruised plums. Tom opened a window. Behind the shed stood a tree which had not been there an hour earlier. It leaned at an angle toward us. Its leaves were the same shape as the two leaves on the shoot.",
+    "We photographed the tree from inside. The camera showed the empty clearing.",
+    "On the following morning the envelope was gone. The shoot stood upright in the fifth drawer. Outside there were three trees, and the sky behind them had become a pale unfamiliar color. The pasture was still visible through the roots, as though two landscapes were trying to occupy the same space. I could hear waves, although we were a long way from the coast.",
+    "Tom found another envelope at the bottom of the drawer. The label read DRY RIVER, SECONDARY. The date was the same as the first.",
+    "'These aren't seeds from the past,' he said. 'They're vouchers for a habitat nobody has seen yet.'",
+    "We had nowhere to go with that explanation. We weren't going to plant or distribute the material. We called the landowner and asked him to keep people away from the station while we arranged professional identification. We carried the cabinet into a secure, dry room and left all the envelopes in place.",
+    "At night I woke to the sound of a wave breaking on stones. From my bedroom window, I could see the reflection of trees taller than our house. When I opened the curtains, the shape of my street remained, but its lamps were dim and the houses looked abandoned. Thick leaves moved in the warm air. A figure in a green coat was walking through the forest carrying a clipboard.",
+    "She was me.",
+    "She looked perhaps seventy years old. She stopped and bent down to examine a damaged tree. I watched her for three minutes and then the streetlight flickered, bringing my empty driveway back into view.",
+    "I went to the field station the following morning. The cabinet had been returned to its original position. Tom insisted he had not moved it. The drawer was still open, and the second envelope lay beside the shoot. It read DRY RIVER. When I looked through the window, there was no water. The ground beyond the shed had become a vast dry shingle bed with strange low-growing shrubs. A dead television antenna poked out of a mound of pebbles.",
+    "The fifth drawer wasn't storing a plant. It was allowing a habitat to arrive before the world had made room for it. The future appeared in little folds, each one with a piece of our town still trapped inside it.",
+    "I found a third envelope. The label read HOUSEHOLD GARDEN, EXTANT. The date was twenty years later than the first. I could see a seed moving inside the paper. My surname was written in the corner.",
+    "I thought of my mother's garden, the few plants she had inherited from her grandmother, the tiny flowerbeds and the plum tree I had climbed when I was a child. Our present garden was as insignificant as a pencil mark in a landscape plan. Perhaps in eighty years the word garden would describe the only remaining patch of something that had once been common.",
+    "We closed the drawer instead of opening the envelope. We did not destroy the material. The light through the station window dimmed and returned to its usual gray. Tom looked outside. The clearing was empty again. The smell of hot stone faded until I was aware only of damp timber and the cup of tea on the table.",
+    "The cabinet remains in secure storage. I have written a record of the incident in my private notebook, though I still don't know what to do with the photographs. The images show an empty clearing with a faint, pale blur near the back fence. The future isn't in any of them.",
+    "Last week a blank envelope arrived at my house. Inside was an ordinary seed, small and brown. A familiar fragrance rose from it: damp earth, the faint smell of plum blossom and the dust of the shed where my mother kept her gardening supplies.",
+    "The label was in my handwriting.",
+    "It read HOUSEHOLD GARDEN, EXTANT. Beneath it was an additional word which had not appeared before.",
+    "LAST.",
+    "I have not opened the envelope again. But each morning I wake to find one more of my mother's familiar things in the garden, and one fewer item that belongs to the life I am living now."
+  ],
+  "audit": {
+    "version": 1,
+    "targetCountry": "NZ",
+    "primaryKeyword": "haunted seed cabinet horror story",
+    "secondaryKeywords": [
+      "New Zealand ecological horror fiction",
+      "future habitat supernatural fiction"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "The field station and specimens are fictional; seed packets, catalogued plant samples and a secured collection provide ordinary texture. Unlike The Rootball in Bay Four, each envelope releases an entire future habitat rather than copying a room."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "The salt smell, tree invisible to the camera and dry river show overlapping future habitats. Closing the drawer returns the clearing; the last household garden seed threatens the narrator’s current life."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Unique title, slug, summary (162 characters), category, focus keyword and original story (1025 words) checked against 91 existing sources and the other drafts; no repeated full paragraphs. Canonical/schema/discovery verified at output gate."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original purpose-generated cinematic cover exported to 1440×810 WebP (222574 bytes). Reviewed for correct subject, lighting, composition, no watermark or gore. SHA-256 ee0899c6ece028ae336d2822473f6b52dd05afe56a6fcdac3a1e5cd419982d72."
+      },
+      "preview": {
+        "status": "PENDING",
+        "evidence": "Awaiting isolated browser review."
+      },
+      "release": {
+        "status": "PENDING",
+        "evidence": "Awaiting complete output validation."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 23,
+      "charactersEnding": 14,
+      "language": 9,
+      "seo": 9,
+      "visual": 10,
+      "technical": 0
+    }
+  }
+}

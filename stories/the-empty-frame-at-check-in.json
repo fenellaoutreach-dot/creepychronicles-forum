@@ -1,0 +1,90 @@
+{
+  "publishedAt": "2026-12-21T18:47:39Z",
+  "id": 96,
+  "title": "The Empty Frame at Check-In",
+  "category": "Ghost Stories",
+  "dread": 5,
+  "midnight": true,
+  "summary": "A traveler checks into an apparently abandoned German guesthouse and learns that a blank reception frame can permanently admit guests into an older version of the building.",
+  "image": {
+    "src": "/story-images/the-empty-frame-at-check-in.webp",
+    "alt": "Empty antique picture frame and keys on a shadowy guesthouse reception desk",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustrative image commissioned for Creepy Chronicles."
+  },
+  "paragraphs": [
+    "The guesthouse in the old part of town had a photograph frame on the reception desk. It stood beside a little brass bell and a row of keys. There was nothing in the frame except clear glass. I asked the owner whether she was waiting for a photograph.",
+    "'No,' she said. 'We leave it empty because it likes to see the door.'",
+    "I had driven across Germany to visit my sister, whom I hadn't seen since she moved away. The guesthouse was walking distance from her apartment, and I wanted somewhere quiet to sleep. The owner gave me a key and pointed out the staircase. I carried my overnight bag up to the second floor and found the room at the end of the corridor.",
+    "Inside was a bed, a chair and a little framed photograph of the building as it had appeared decades earlier. The photograph had a faded border. I stood in front of it trying to locate my window. At the ground floor, through a rectangle of white glass, I could see a small figure standing at the reception desk. She was holding my bag.",
+    "It wasn't a photograph of the old building. Or at least the person inside it wasn't old.",
+    "I took out my phone and photographed it. In the phone image, the lobby was empty. I tapped the glass and stepped back. The little figure had moved to the staircase. She climbed the stairs, paused in the corridor and turned toward my door. At the exact moment she reached it, I heard the room key turn in the lock.",
+    "The door remained closed. I could see the key on my bedside table.",
+    "I took the photograph off the wall and laid it face down. The noise stopped. I went downstairs and told the guesthouse owner about the picture. She looked at the empty frame on the desk and asked whether I had touched it.",
+    "I shook my head at her.",
+    "She told me the frame had been there when her mother ran the guesthouse. It had once been a photograph of her parents standing in the doorway, but the picture had faded until only the glass remained. Over the years guests complained that their rooms looked slightly different after they'd been through reception. Some found a missing suitcase, despite having carried it upstairs. Others recalled being shown to a room on a floor that didn't exist.",
+    "When the owner turned the frame toward the door, things went back to normal. There was always a little scratch in the glass, she said, and if the scratch was lined up with the door handle, the frame could see outside. It was important not to move it once she had positioned it.",
+    "I went to see my sister for dinner. She seemed relieved I'd arrived, but when I mentioned the guesthouse she asked why I was staying there. She had walked past the building on her way from work and seen that it was boarded up.",
+    "I showed her my key. She asked me to show her the address on my booking confirmation. The address was hers.",
+    "It did not look wrong to her. She remembered asking me to stay with her. I remembered her saying the apartment was too small. I remembered deliberately choosing the guesthouse because of it.",
+    "My sister walked back with me. We stood outside the building, which was lit and looked exactly as it had when I'd arrived. She refused to go in. She said she could see a storefront and boarded windows; I told her I could see a lamp and the owner sitting behind the desk. We stood side by side looking at completely different buildings.",
+    "I stepped through the door alone.",
+    "The owner was waiting. She said the frame had been moved, and pointed to the scratch. It was lined up with the staircase rather than with the door. I recognized it at once: the little blank rectangle was angled upward, facing the same path I had taken to the second floor.",
+    "The owner said the glass showed what could pass through it. It didn't show images; it gave the space inside its borders a place to be. If it faced a carpet, there was a carpet inside it. If it faced a guest's back, there was a guest inside it. The picture of the building in my room had started to fill because I had travelled past the empty frame.",
+    "I asked whether I was the person in the picture.",
+    "'You are the one still outside it,' she said. 'For now.'",
+    "She put the frame in my hands. Through it I could see the boarded windows my sister described, and inside the glass I could see the owner as a younger woman standing in a busy reception lobby. She was greeting a family. A little child ran up to the desk holding a doll. In the corner of the frame, behind a luggage trolley, was my overnight bag.",
+    "I turned the glass toward the real entrance.",
+    "The lamp went out. The owner faded slowly, like a reflection passing out of a window. I heard the sound of her bell, and an upstairs door closing. The carpet vanished and the desk became a discolored mark on the floor. I found myself standing in a boarded-up building with my sister's hand in mine.",
+    "We went to her apartment. She made me tea and told me there had been a guesthouse there once, but it had closed years before she moved to the neighborhood. I told her about the owner. She did not know the woman, but she recognized the little brass bell from a photograph in a local history article.",
+    "My bag was standing in my sister's spare room. I had no memory of bringing it there. Inside it, between folded clothes, was the room key.",
+    "I left it on the dining table. When I went to collect it the next morning, I found a brass key hanging from an empty picture frame. It was exactly like the one on the reception desk.",
+    "I looked through the glass. My sister was sitting at breakfast in the guesthouse lobby. She raised her head and asked if I'd slept well.",
+    "The key was on the wrong side of the glass."
+  ],
+  "audit": {
+    "version": 1,
+    "targetCountry": "DE",
+    "primaryKeyword": "haunted guesthouse reception horror story",
+    "secondaryKeywords": [
+      "German hotel ghost fiction",
+      "empty picture frame horror"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "The guesthouse, proprietor, booking and town are fictional. Familiar check-in desk and room key ground the story. Unlike The Glass Between the Antlers, the frame acts as a boundary admitting guests into an abandoned building’s former existence, with the owner unable to keep it intact."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "The old photograph, duplicate room entry and sister’s conflicting address establish the threshold; aligning the frame with the exit restores the present, while the room key brings its doorway into the sister’s home."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Unique title, slug, summary (172 characters), category, focus keyword and original story (1048 words) checked against 91 existing sources and the other drafts; no repeated full paragraphs. Canonical/schema/discovery verified at output gate."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original purpose-generated cinematic cover exported to 1440×810 WebP (159548 bytes). Reviewed for correct subject, lighting, composition, no watermark or gore. SHA-256 966db45f30de068f501345ce973843a48b81e2fc5fc25cf45d327754b6afb43d."
+      },
+      "preview": {
+        "status": "PENDING",
+        "evidence": "Awaiting isolated browser review."
+      },
+      "release": {
+        "status": "PENDING",
+        "evidence": "Awaiting complete output validation."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 23,
+      "charactersEnding": 14,
+      "language": 9,
+      "seo": 9,
+      "visual": 10,
+      "technical": 0
+    }
+  }
+}

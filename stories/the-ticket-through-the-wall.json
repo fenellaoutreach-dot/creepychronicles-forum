@@ -1,0 +1,91 @@
+{
+  "publishedAt": "2026-12-21T18:47:39Z",
+  "id": 94,
+  "title": "The Ticket Through the Wall",
+  "category": "Haunted Places",
+  "dread": 5,
+  "midnight": false,
+  "summary": "A volunteer in a disused railway office learns that a ticket punch records the place someone has left, then seals its entrances forever.",
+  "image": {
+    "src": "/story-images/the-ticket-through-the-wall.webp",
+    "alt": "Old ticket punch on a wooden counter beside a narrow crack in a plaster wall",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustrative image commissioned for Creepy Chronicles."
+  },
+  "paragraphs": [
+    "The little railway office had been closed for as long as anybody in our town could remember. The platform was gone, the rails were gone, and a gravel road ran through the place where passengers had once waited. The office remained because a local heritage group had restored it, and on weekends volunteers opened the front door to show visitors the old ticket cabinets.",
+    "My name is Elaine. I volunteered to catalogue the objects in the office before the summer display. It was a narrow wooden room with a plaster partition behind the ticket counter. Someone had left a small nickel-colored ticket punch in the drawer, with a box of blank cardboard tickets. I knew nothing about the machine, so I attached a paper tag identifying it as a ticket punch and placed it on the counter.",
+    "I found the first ticket under the counter the following morning. It was punched with a small round hole and printed with two words: FRONT DOOR.",
+    "There was a fresh piece of plaster where the front door had been.",
+    "I went outside through the side door. The wall looked like the rest of the building: painted clapboard, a little patch of peeling trim and an old rusty nail. I could touch the place where the door handle should have been. It was a wall. I called another volunteer, Mike, and asked whether he knew who had removed the front door. He replied that the office had never had a front door.",
+    "I showed him the photograph from our display announcement. The photograph showed a wooden wall. The caption said VISITORS ENTER FROM THE SIDE.",
+    "I knew where I had walked the previous evening, and I knew the familiar scrape of the front door against the floor. I returned to the ticket counter and turned over the cardboard ticket. On the back someone had written my own name in pencil.",
+    "Mike laughed when I told him. He picked up the punch and squeezed the handles together. A dull click came from the plaster partition. A small ticket slipped out through a crack beside the counter, landed on the floor and lay with the words SIDE DOOR facing up.",
+    "Outside there was no longer a way in.",
+    "We stood in the middle of the room for a long time. Mike phoned his wife and told her we were locked inside the railway office. She suggested we open a window. He walked toward one, but stopped. It was a square of painted wall. I found another ticket underneath the counter: WINDOW.",
+    "I told Mike to stop using the punch. He said he hadn't touched it the second time. Then he held up the ticket with my name on it.",
+    "'It thinks you were the last person who went through the door,' he said.",
+    "The museum records included a small story about a ticket clerk whose husband had boarded the final passenger train. The train was not supposed to stop at that platform again. The clerk had refused to hand over the office keys when the service ceased. She had spent hours at the counter issuing tickets to a place that no longer received passengers.",
+    "In her photograph, the clerk was standing in front of the plaster wall. Behind her was a sign reading NO RETURN.",
+    "I looked at the little crack in the partition. It was wide enough for a ticket to slide through. I knelt and peered into it. Beyond it I could see the front door, open to sunlight. A little distance farther away was the side door, open onto the gravel. The window floated behind them, reflecting a moving sky. Behind each opening stood a person in railway uniform, facing away from me. They were holding their keys.",
+    "The ticket punch had never been used to mark a journey. It marked the point of departure. It didn't tell you where a person was going; it took away the place from which a person had gone. After enough departures, there would be no way back.",
+    "Mike realized this before I did. He put his phone down, walked to the crack and said his wife's name. A little rectangular ticket emerged. It read KITCHEN. He snatched it from the floor. His face drained of color.",
+    "He had left his wife in the kitchen that morning.",
+    "I asked him to call her again. She answered. She said the kitchen had moved into the next room. She was standing in the hall trying to remember why her house had a blank wall beside the dining table. I told Mike to tear the ticket across the printed words. He tried, but the cardboard was as tough as thin timber.",
+    "I could see the clerk through the crack now. She was standing beside the open front door. On the ground next to her lay a pile of tickets. Every time she looked toward a door, the pile grew higher.",
+    "I thought about her husband and about the final train. I wondered whether her entire life had been spent finding places he had left behind and removing them so she would never have to stand in an empty room.",
+    "I laid the tickets on the counter. I wrote RETURN on the blank side of the FRONT DOOR ticket, and slid it into the crack.",
+    "The office door opened with its familiar scrape. A little warm breeze moved through the room. I wrote RETURN on the SIDE DOOR ticket. Mike did the same with the kitchen ticket. We heard the windows rattle. He called his wife and heard a cupboard open in the background.",
+    "We left without closing the front door. We put the punch in a locked display cabinet and notified the other volunteers that the office needed to stay closed while we reviewed the building. I never told them what I had seen through the crack. I did not think I could convince anyone who had not stood inside a room without exits.",
+    "Yesterday my husband came home from a holiday visit to his brother. I was waiting for him at the front gate when he stopped on the path. He was holding a cardboard ticket.",
+    "'Do you know what this is?' he asked.",
+    "Two words had been printed on it: ELAINE'S HOUSE.",
+    "I looked behind me. The front door was beginning to flatten into the wall. I took the ticket from him as quickly as I could, but the printed words had changed.",
+    "NO RETURN."
+  ],
+  "audit": {
+    "version": 1,
+    "targetCountry": "AU",
+    "primaryKeyword": "haunted railway office horror story",
+    "secondaryKeywords": [
+      "Australian heritage railway ghost fiction",
+      "cursed ticket punch story"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "The station is invented; obsolete paper tickets, punch, counter and heritage volunteers anchor the fiction. Unlike The Last Train Home and The Empty Platform, the setting contains no train journey; tickets erase boundaries of departure."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "The first two closed doors and vanished window establish the rule; the kitchen links it to personal places. Marking RETURN temporarily restores exits before the last ticket threatens home."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Unique title, slug, summary (136 characters), category, focus keyword and original story (1077 words) checked against 91 existing sources and the other drafts; no repeated full paragraphs. Canonical/schema/discovery verified at output gate."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original purpose-generated cinematic cover exported to 1440×810 WebP (120814 bytes). Reviewed for correct subject, lighting, composition, no watermark or gore. SHA-256 a22d9eb5b90097c476c43274072ce888199261da98035edcca6f7920a882c245."
+      },
+      "preview": {
+        "status": "PENDING",
+        "evidence": "Awaiting isolated browser review."
+      },
+      "release": {
+        "status": "PENDING",
+        "evidence": "Awaiting complete output validation."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 23,
+      "charactersEnding": 14,
+      "language": 9,
+      "seo": 9,
+      "visual": 10,
+      "technical": 0
+    }
+  }
+}
