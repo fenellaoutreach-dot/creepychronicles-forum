@@ -1,0 +1,85 @@
+{
+  "publishedAt": "2026-12-21T17:28:47Z",
+  "id": 89,
+  "title": "The Borrowed Hem",
+  "category": "Psychological Horror",
+  "dread": 5,
+  "midnight": true,
+  "summary": "A Leipzig alterations tailor discovers that an antique dress form lends measurements stolen from the shop and the people who work inside it.",
+  "image": {
+    "src": "/story-images/borrowed-hem.webp",
+    "alt": "Dress form in charcoal coat and measuring tape beside a task lamp",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustrative image commissioned for Creepy Chronicles."
+  },
+  "paragraphs": [
+    "When I took over the alterations shop in Leipzig, my aunt left instructions about the old wooden dress form. It had belonged to her mother, and she did not want me to sell it. The fabric was stained, one shoulder was low, and the waist could not be adjusted. I had new forms, metal stands with clean covers, and I saw no reason to keep such a cumbersome relic. Still, I put it beside the worktable. My aunt had been good to me.",
+    "On a gray afternoon in November, an elderly man brought in a charcoal coat. It was immaculately made, probably decades old, and hung as though the person wearing it was still inside it. He asked me to let down the hem by two centimeters. He did not want a fitting. I quoted the work and wrote a collection date on the receipt. Before he left, he touched the wooden dress form and said, \"Don't borrow from this one. It won't give you the same length back.\"",
+    "I assumed he meant the odd proportions of the form. The coat was too large for it anyway. I worked with the garment laid flat, released the stitches, pressed the folds, and pinned the new hem. I put it on the old form only so I could take a photograph of the uneven drape.",
+    "A pin fell out. It hit the tiled floor, and the coat lengthened until its bottom touched the floor. I took it off immediately. The hem was exactly where I had pinned it. On the dress form, however, the fabric covering the narrow gap at its base had stretched down by two centimeters.",
+    "I put everything away, phoned my aunt and described what had happened. She was very quiet. Then she asked if I had finished the coat. I said no. She said to leave all the original stitches in the little envelope where I collected thread for disposal.",
+    "\"You have to give every measurement somewhere to go,\" she said.",
+    "I thought she was joking, but she asked me to measure the front door. I used my tape. The door opened normally. It measured 198 centimeters, a little lower than I would have guessed. My aunt told me to measure it again after the coat had been collected. I did not sleep much that night.",
+    "The customer returned the next morning. I finished the hem and brought him the coat. He looked pleased, paid me, and pulled it around his shoulders. The bottom of the coat just reached his knees, although he was far too short for that to make sense. I watched him disappear down the street.",
+    "When I locked the door at lunch, I noticed that I could touch the handle of the overhead lock without standing on my toes. The door was now 196 centimeters high. The transom above it was exactly as I remembered. It had not sunk. The lower doorway had become shorter, as if the two missing centimeters were complete and irrecoverable. I measured the coat's receipt. It was two centimeters longer than the other receipts in the pad.",
+    "My aunt came in person after lunch. She was wearing the old red scarf I remembered from my childhood. She showed me a photograph of her standing beside the dress form when she was a young apprentice. The mannequin reached a little above her shoulder. Now it was taller than she was.",
+    "I had always thought my aunt had lost height through age. She tapped the wall above the worktable, where faint marks indicated the position of shelves that had once been fixed there. They were close to the ceiling. She told me that her mother's sister had sewn alterations for people who couldn't pay. Some of those people had never been able to attend fittings. She had made the clothes fit anyway, borrowing an exact length from the room. At first it was a harmless convenience, a centimeter of depth from a shelf or a finger's width from the window. The dress form retained what was borrowed.",
+    "Over the years, the measurements had become harder to repay. A child who had outgrown trousers could be given an extra year of height before he was ready for it. A person who was grieving could receive a coat the length of their absent partner. These were not things a wooden shape should have been able to contain. Eventually the mannequin began to take what was offered, even when the seamstress had not intended to offer anything.",
+    "My aunt told me to gather the measuring tapes. We measured all the doors, the shelves and the distance between the worktable and the front window. The shop's original records included a floor plan. The discrepancy was not two centimeters. The back room was almost a meter shorter than it should have been.",
+    "I could not understand where the space had gone until I opened the coal cupboard.",
+    "Behind its door stood a woman with her arms at her sides. She was the height of the wooden form, and she wore a plain undyed coat. Her face was hidden beneath a hood that had no stitches. Where her feet ought to have been, her coat ended in a sharply defined hem, suspended above the cupboard floor. I tried to close the door. It stopped against a solid surface that I could not see.",
+    "My aunt did not seem surprised. She brought me the paper envelope containing the original stitches of the charcoal coat. We set it on the form's shoulder and watched the old threads disappear, one after another. In the cupboard, the woman began to recede. From somewhere in the ceiling came a quiet sound like a wooden ruler slipping out of a drawer. The overhead lock rose two centimeters.",
+    "I asked my aunt how many other pieces needed returning. She looked at the bulging drawers of old receipts beneath the worktable. She said she didn't know how to tell which measurements belonged to which people anymore.",
+    "We closed the shop for a week. We recorded each known original length and stopped using the mannequin. The woman in the cupboard retreated until I could close the door again. We did not throw the dress form away. We wrapped it in a sheet and placed it in the widest part of the back room.",
+    "Last night I was preparing to reopen when I noticed that my aunt's scarf had been hung from the form. Beneath it, a pale wooden arm protruded from the sheet. I called her. She answered, but she sounded very far away. She asked whether I remembered the day she had first taught me to sew.",
+    "Of course I did. She had been only a little shorter than me.",
+    "The phone went silent. I stepped back, and my reflection in the shop window was suddenly looking up at the dress form. I put the tape against the window. It was the correct height. The doorway was correct, the worktable correct, the shelves correct.",
+    "At last, every borrowed measurement had been returned to the shop.",
+    "I just wanted to know why the tape beside my own head now read one hundred and forty centimeters."
+  ],
+  "audit": {
+    "version": 1,
+    "targetCountry": "DE",
+    "primaryKeyword": "haunted tailor shop horror story",
+    "secondaryKeywords": [
+      "cursed dress form fiction",
+      "German supernatural horror"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Fictional German tailoring shop; mundane garment fitting, hems, thread and measurements anchor the story. The Suit Voted Yes concerns a different mechanism; this dress form transfers physical dimensions into garments."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "Altered hem and reduced doorway establish the exact transfer; inherited records and the cupboard figure explain the accumulated debt. The narrator’s changed height pays off the warning."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Unique title, slug, summary (140 characters), category, focus keyword and original story (1199 words) checked against 86 existing sources and the other drafts; no repeated full paragraphs. Canonical/schema/discovery verified at output gate."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original purpose-generated cinematic cover exported to 1440×810 WebP (148564 bytes). Reviewed for correct subject, lighting, composition, no watermark or gore. SHA-256 e0236bddde859ad6b2cd2d12f96aeb1fc4de7f85b7c7e83759081422d2c86df1."
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Isolated GitHub Actions run 50858307988, both viewport screenshots and results.json: 390px and 1366px, correct cover 1440×810, visible title, fiction, canonical, three related links, no overflow or JS errors, regional consent reject and stubbed ad layouts passed."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Preview output audit 91 stories and 106 sitemap URLs; all prior generated public files and sitemap URLs retained, homepage discovery and both viewport checks pass. Production build must reproduce preview bytes."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 23,
+      "charactersEnding": 14,
+      "language": 9,
+      "seo": 9,
+      "visual": 10,
+      "technical": 10
+    }
+  }
+}

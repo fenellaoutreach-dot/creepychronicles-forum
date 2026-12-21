@@ -1,0 +1,87 @@
+{
+  "publishedAt": "2026-12-21T17:28:47Z",
+  "id": 91,
+  "title": "The Unused Lane in the Car Wash",
+  "category": "Urban Legends",
+  "dread": 5,
+  "midnight": false,
+  "summary": "A driver in Canterbury discovers that a disused car wash removes the obstacles to old memories, leaving him with a life he never actually lived.",
+  "image": {
+    "src": "/story-images/unused-car-wash-lane.webp",
+    "alt": "An empty green-lit car wash bay seen through a rain-speckled windshield",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustrative image commissioned for Creepy Chronicles."
+  },
+  "paragraphs": [
+    "There were two lanes at the automatic car wash outside Ashburton. One had brushes, an illuminated sign and a payment machine that accepted cards. The other was empty, its tracks rusty and a yellow hose draped across the entrance. The attendant told me the empty lane had never worked properly. He asked me not to drive into it, even if the first lane was busy.",
+    "I was making a long trip to see my brother. Our father had died in the spring, and my brother had asked me to bring a box of tools from the shed. We had scarcely spoken since the funeral. The borrowed station wagon was dusty, and I stopped at the wash hoping to remove enough dirt to see through the rear window. The working lane was occupied by a white van. I waited beside the exit, where a low concrete wall separated the two bays.",
+    "A brush slid down the empty lane.",
+    "It did not move on a mechanism. It simply appeared halfway along the rail and rotated slowly, trailing thin black threads of water. I leaned forward to look. The brush was dry. There was a small cloud inside its bristles, a regular pale shape that looked like a fingerprint on glass.",
+    "The van emerged, clean and shining. The attendant gestured for me to enter the working lane. I paid, followed the arrows, and sat waiting while the machine folded its brushes around the car. Soap spread across the windshield. For a brief moment the water ran in straight lines from left to right, rather than downward.",
+    "On the glass, under the moving water, I saw a photograph.",
+    "It was the picture my father had taken on a beach when I was eight. My brother stood ankle deep in the water. I was holding a bucket. Our father was reflected in the wet sand, with the camera in front of his face. The photograph had been lost years earlier, before the advent of our family group chat and online photo albums. I had forgotten the color of the bucket. It was orange.",
+    "The next brush passed. The photograph vanished. A second image showed the back of our father's workshop. My brother was carrying the box of tools, and I was sitting in the car refusing to get out. The date was three days after the funeral. It was the last serious argument we'd had.",
+    "I thought I was watching memories. Then I realized neither scene had taken place exactly as the glass showed them. In the beach picture, I knew we had been standing well above the water. In the workshop, my brother had never carried the box; he'd left it behind after I had shouted at him. The car wash was removing the things that had prevented those scenes.",
+    "When the machine stopped, the glass was perfectly clear. I drove out into the parking area and sat with my hands on the wheel. My brother sent a message asking whether I'd already brought the tools last Thursday. I replied that it was Tuesday and I hadn't seen him for months. He sent me a photograph of the tools on his workbench.",
+    "I looked in the boot. The box was empty.",
+    "I went back to the attendant. He listened, then took me behind the payment kiosk. There was a handwritten sheet taped to the inside of a cupboard door. On it were dozens of short descriptions: RED UMBRELLA, FIRST LETTER, LAST DENT, SECOND DOG. Some were crossed out, some circled. Next to a relatively new entry, BLUE BOX, someone had written WRONG LANE.",
+    "The attendant told me that when he'd started working there, the second lane occasionally started when nobody had paid. Cars parked nearby came away cleaner than they had been. Not just clean on the outside, he said. They had missing child seats or an unfamiliar crack in the dashboard. People would phone him days later asking about scratches they had never had, or journeys they no longer remembered. He had put the hose across the entrance and stopped selling washes for that lane. He didn't know how to stop the brushes from moving.",
+    "We went outside. Through the open entrance of the unused bay, I could see my father's old car standing between the tracks. Its paint was faded and its rear window had the little crescent-shaped mark left by a decal. My father had sold that car long ago. Inside it, somebody was sitting on the passenger side.",
+    "The attendant told me not to approach. I knew that the figure was my father by the angle of his shoulders. He used to sit like that while waiting for someone he'd offered to drive. I remembered all the afternoons I'd arrived late. I remembered him pretending he hadn't been waiting.",
+    "Water flowed down the rails although the bay had no running equipment. In the side window of the old car, pictures flickered. I watched my father and brother at a table, laughing over something. I saw the kitchen where we'd argued about clearing the shed. I saw a birthday with no empty chair. In each image I was slightly different: younger, happier, more attentive. The wash was showing me what would have happened if it could erase whatever had gone wrong.",
+    "I thought of my brother's message. If I let it remove the argument, what else would disappear? The weeks when I had finally admitted I was angry? The moment my brother had confessed that he'd been afraid of losing our father for years? The little apology I had rehearsed all morning?",
+    "I phoned my brother and asked him to tell me what he remembered of the funeral. He was confused. I told him exactly what I remembered, including the uncomfortable silence in the shed. He began to remember too. He told me we had left the tools on the concrete because neither of us was able to lift the box without crying. A click came from the boot of the station wagon. The box was full again.",
+    "The old car rolled forward without anyone touching it. The passenger slowly turned his head, and I saw my father's face. He was not smiling. His mouth opened as if he were trying to ask a question, but the glass ran white with soap.",
+    "I left without waiting for the answer.",
+    "My brother and I spent the evening sorting the tools. We spoke about our father until the wind dropped and the kettle went cold. We were not reconciled in a single perfect conversation. We were simply there together. I decided that would have to be enough.",
+    "Three weeks later I found the old beach photograph in a drawer, folded inside an envelope. The orange bucket lay on the sand. My brother had his shoes on. My father was taking the picture.",
+    "There was only one difference.",
+    "Behind us, parked far out on the beach where the waves were beginning to reach its wheels, was my borrowed station wagon. The rear window was dirty. Someone had written two words in the dust with a finger.",
+    "STILL WASHING."
+  ],
+  "audit": {
+    "version": 1,
+    "targetCountry": "NZ",
+    "primaryKeyword": "haunted car wash horror story",
+    "secondaryKeywords": [
+      "New Zealand roadside ghost story",
+      "supernatural car wash fiction"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Te Ara Canterbury places (https://teara.govt.nz/en/canterbury-places/print) confirms Ashburton as a regional town on the Canterbury Plains; wash and characters invented. Unlike the time-slip stories, the wash removes causal obstacles and rewrites present memories."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "The missing toolbox and contradictory photos establish the wash’s rule. Recalling the argument restores the box while the returned beach photograph shows the wash is still working."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Unique title, slug, summary (144 characters), category, focus keyword and original story (1184 words) checked against 86 existing sources and the other drafts; no repeated full paragraphs. Canonical/schema/discovery verified at output gate."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original purpose-generated cinematic cover exported to 1440×810 WebP (147784 bytes). Reviewed for correct subject, lighting, composition, no watermark or gore. SHA-256 16ee57fc0c9496efda7625a2b690328b60f179cb7713fdb513c3bd9ce515a39b."
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Isolated GitHub Actions run 50858307988, both viewport screenshots and results.json: 390px and 1366px, correct cover 1440×810, visible title, fiction, canonical, three related links, no overflow or JS errors, regional consent reject and stubbed ad layouts passed."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Preview output audit 91 stories and 106 sitemap URLs; all prior generated public files and sitemap URLs retained, homepage discovery and both viewport checks pass. Production build must reproduce preview bytes."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 23,
+      "charactersEnding": 14,
+      "language": 9,
+      "seo": 9,
+      "visual": 10,
+      "technical": 10
+    }
+  }
+}
