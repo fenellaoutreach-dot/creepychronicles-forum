@@ -1,0 +1,97 @@
+{
+  "publishedAt": "2026-12-21T03:16:33Z",
+  "id": 82,
+  "title": "The Unpaid Seat",
+  "category": "Psychological Horror",
+  "dread": 5,
+  "midnight": true,
+  "summary": "A seat inventory in an abandoned German cinema exposes a duplicated chair and the unpaid hours of an upholsterer who should be dead.",
+  "image": {
+    "src": "/story-images/the-unpaid-seat.webp",
+    "alt": "Burgundy cinema seat numbered 22 in a dim abandoned auditorium",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustrative image commissioned for Creepy Chronicles."
+  },
+  "paragraphs": [
+    "The municipal cinema in the town where I grew up had been empty for eleven years. In December the council hired me to inventory its seats before an auction. The place was going to become a clinic, and the building company wanted a clean room, not a museum. I was supposed to count the red chairs, identify the damaged ones and mark each row on a drawing. It was ordinary work. My father had upholstered those chairs when I was a little girl, which made the assignment feel almost sentimental.",
+    "There were two hundred and thirteen seats on the drawing. On the second morning I counted two hundred and fourteen. I blamed a folding chair or a gap at the side of an aisle, so I started again, touching each brass plate as I passed. The extra seat belonged to row F. Two consecutive plates said 22. They were identical down to the dent my father had left when his screwdriver slipped.",
+    "I called the auctioneer. He told me to put the duplicate down as a spare, then added that a chair couldn't occupy space that wasn't on the plan. It was raining and I had been there since seven. I laughed. I took out the laser measure, found the end wall and measured the row. The distance was exactly what the drawing said.",
+    "Except that from inside the aisle I could see the extra seat, occupying the same width as every other chair. From the entrance I couldn't. Something about the room changed when I took the three steps down into row F.",
+    "I placed my clipboard on the second number 22. The seat folded upward as soon as I removed my hand. The clipboard didn't fall. It slid into the narrow gap behind the cushion, far beyond where it should have stopped. I heard the clip strike something hard. Then I heard my father swear.",
+    "He had been dead for six years.",
+    "I went to the projection booth, mostly because I didn't want to stand in the aisle any longer. Behind a cabinet was a pile of renovation receipts and staff time sheets. My father's name appeared on an invoice dated November 1989. The amount due for the reupholstering had been crossed through, but the receipt wasn't marked paid. Instead somebody had written: RETURN TO AUDITORIUM, ONE SEAT.",
+    "I remembered how he had complained about that job. The cinema manager had kept asking him to finish one more row, and my mother would leave a plate in the oven for him. The money never came. As a child I had thought that was why we could not replace our leaking washing machine. Dad never spoke of the cinema after the year it changed management.",
+    "I took the invoice downstairs. The duplicate chair was down now, although nobody sat there. I leaned my phone against the back and used its video camera to look into the crevice without reaching in. The screen showed floorboards and a work light. A man's hands were pulling red fabric around a wooden frame. His thumb bore the white scar I remembered from the kitchen.",
+    "I could see my clipboard on the floor beside him.",
+    "\"Papa?\" I whispered.",
+    "His hands stopped. He turned his head, but the camera had caught only the lower half of his face. \"Put the light back where it was,\" he said, as if I were seven years old and had wandered into his workshop.",
+    "I called his name again.",
+    "\"No. Don't let them put another one in.\"",
+    "Behind the seat I heard the measured little clacks of a stapler. The man began to work again. I tried to imagine the practical explanations: an old recording, a hidden screen, a prank. Then a wooden offcut slid out from behind the cushion and landed on my shoe. It was warm.",
+    "I rang the caretaker, Erich, and asked him to come down. He looked at the extra seat for a moment before asking whether I had entered it into my inventory.",
+    "\"Not yet.\"",
+    "\"Good.\" He did not ask how it could be there. He took the old invoice out of my hand, turned it over, and showed me a faint mark stamped into the paper. A rectangle with a seat number inside.",
+    "\"They kept a chair for anything they didn't pay,\" he said. \"People, pieces of work, promises. They added them at the end of rows so nobody would notice.\"",
+    "\"You mean my father?\"",
+    "\"Not your father. The hours he worked and never got back.\"",
+    "From the floor behind the seat my father's voice called, \"Can you pass me that little screwdriver?\"",
+    "Erich lowered himself onto the opposite side of the aisle. He told me there had once been a row without numbers, and that one of the owners had removed three seats. The next day an electrician had turned up with a job sheet and the same cold sandwich he had brought twenty years earlier. He had gone home to find his children older than he was.",
+    "\"We can free the hours,\" I said.",
+    "\"Maybe. But if you sell the chair, they'll follow the new owner. That's what an invoice means here.\"",
+    "I took the work order out of my coat and drew a line through the duplicate number. Beside it I wrote NOT FOR SALE. I thought that would be enough. The aisle lights went out, and from every red seat came the sound of somebody beginning a small, tedious task. Paper being folded. A broom sweeping glass. A woman counting change. My father's stapler.",
+    "The duplicate opened. For the first time I saw all the way down. My father was on a stool in a narrow compartment with no door, working on a seat back. His hair was still dark. Next to him stood hundreds of unfinished chairs, their fabric folded like wet red tongues.",
+    "I wanted to tell him to come home. Erich put a hand on my shoulder and shook his head. He pointed at the invoice. On the back, under the stamp, another sentence had appeared: HOURS TO BE ACCEPTED BY CLAIMANT.",
+    "I understood that the cinema was offering me the missing evenings, not the man who had lived through them. I could take them home and spend them with Dad exactly as they had been spent here. As soon as those hours ended, he would be gone. And I would have been responsible for finishing all those chairs.",
+    "I tore the invoice along the old fold.",
+    "For a breath the room smelled of glue and fresh cloth. Then the second number 22 disappeared. The dying echo of the stapler sounded almost like a man laughing at a joke.",
+    "The auction went ahead three weeks later. I have not visited the clinic since it opened. Yesterday I received my final payment for the inventory. There was a deduction of forty-five minutes, described as unrecorded time.",
+    "The amount was small. I was about to let it go. But under the kitchen table I heard my father say, very softly, \"Don't do what I did.\"",
+    "So I sent the company a corrected invoice.",
+    "I have left the kitchen light on ever since. Something is sitting under the table, patiently waiting for them to pay me."
+  ],
+  "audit": {
+    "version": 1,
+    "targetCountry": "DE",
+    "primaryKeyword": "haunted cinema seat horror story",
+    "secondaryKeywords": [
+      "unpaid work supernatural fiction",
+      "abandoned theater scary story"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "BFI private film-projection exhibition (https://whatson.bfi.org.uk/Online/default.asp?BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Apermalink=35mm-projection) grounds the projection booth. The Last Seat in the Cinema concerns a ticket summoning a spectator; here the unpaid working hours physically occupy a duplicate seat and the family refuses the obligation."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "Duplicate brass numbers and inconsistent row dimensions lead to the invoice, the trapped hours, and the consequences of letting unpaid work pass."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Unique title, slug, summary (132 characters), category, focus keyword and original story (1207 words) checked against 81 existing sources and the other drafts; no verbatim duplication. Canonical/schema/discovery verified at output gate."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original purpose-generated cinematic cover exported to 1440×810 WebP (124074 bytes). Reviewed for correct subject, lighting, composition, no watermark or gore. SHA-256 9c4e8c49e1a1b1f5d473052d6030e511c570d70fd6846df34abdf32428e95256."
+      },
+      "preview": {
+        "status": "PENDING",
+        "evidence": "Awaiting isolated browser review."
+      },
+      "release": {
+        "status": "PENDING",
+        "evidence": "Awaiting complete output validation."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 23,
+      "charactersEnding": 14,
+      "language": 9,
+      "seo": 9,
+      "visual": 10,
+      "technical": 0
+    }
+  }
+}

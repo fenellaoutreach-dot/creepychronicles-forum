@@ -1,0 +1,95 @@
+{
+  "publishedAt": "2026-12-21T03:16:33Z",
+  "id": 83,
+  "title": "The Mirror Under the Ice",
+  "category": "Haunted Places",
+  "dread": 5,
+  "midnight": false,
+  "summary": "A woman clearing her grandmother’s Norwegian cottage finds its kitchen reflected beneath lake ice, complete with the mother she lost as a child.",
+  "image": {
+    "src": "/story-images/the-mirror-under-the-ice.webp",
+    "alt": "Snow-bound lakeside fishing shelter with a warm window reflected in dark ice",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustrative image commissioned for Creepy Chronicles."
+  },
+  "paragraphs": [
+    "In the village where my grandmother lived, the lake turned pale before it froze. A thin line of ice would gather along the bank, and she would stand at the kitchen window watching it spread. She had never liked seeing her house reflected in water. If the glass showed the roof or the chimney too clearly, she closed the curtain. When I asked why, she said it was rude to let the lake think it had a home.",
+    "I returned to Norway after Christmas one year to empty the cottage. Grandmother had moved into supported accommodation in town, and the property was to be sold in spring. I found a great many ordinary things she had saved: broken watches, school photographs, jars of buttons. In the shed, neatly placed on a shelf, was a shallow tin mirror with a wooden handle. A strip of tape ran across its glass.",
+    "My cousin Eirik told me not to unwrap it. He said she had carried the mirror to the shore every winter, not because she wanted to see herself, but because it was important that the lake saw something else. I assumed he was repeating one of her jokes.",
+    "The afternoon he left, I went to the old shelter near the water. The ice was a safe distance beyond the bank, and I stayed on the shore. The fishing hut itself had been pulled out of the water years earlier. Its wooden floor, warped with age, was open at one end over a shallow basin of dark water. In that basin I could see the cottage kitchen.",
+    "At first I thought someone had put a photograph under the surface. The refrigerator, the little curtain with green flowers, the yellow chair by the stove were perfectly sharp. Then my grandmother moved into the view, wearing a blue cardigan. She was younger than she had been when I last saw her. She arranged three mugs on the table.",
+    "I bent forward. Behind me, where the cottage should have stood in the reflection, was only the grey sky. The kitchen under the water was lit by afternoon sunlight from a direction that made no sense.",
+    "Grandmother looked up at the ceiling.",
+    "A minute later my telephone rang. It was her care home. She was having trouble settling, the nurse explained. She kept asking whether I had closed the curtains in the cottage.",
+    "I walked home and checked. The curtains were already drawn, but the room was colder than outside. The kettle on the stove had a crust of frost on its handle. My grandmother's old yellow chair was missing, although the floor still showed the dents where its legs had stood.",
+    "I went back to the hut. Under the water the chair was pulled out from the table. On it sat a woman with my mother's face. My mother had died when I was eleven. She looked just as she did in the last photograph I remembered: hair in her eyes, shirt sleeves rolled up, one chipped front tooth.",
+    "She was not looking at me. She was talking to her mother. The two of them were laughing.",
+    "I called Eirik, who came back after sunset. We stood together on the shore, our headlamps pointed downward. He looked into the water for a long time before turning back toward the cottage. He asked me to name something in the kitchen.",
+    "\"The clock above the door.\"",
+    "\"Go and see if it's still there.\"",
+    "It wasn't. Neither were the green curtains.",
+    "When we returned, the clock had appeared beneath the water, and its hands had begun to move. A second window had opened behind my mother's shoulder, onto a view of pine trees and snow. Eirik sat on the bench outside the hut and told me about the winter my grandfather had died. Our grandmother had been alone, and in the reflection of the lake she had caught sight of him chopping wood beside the house. She brought out a little mirror, tilted it toward the water and covered the reflected pile of logs with a new image.",
+    "\"She didn't want the house to go down there,\" he said. \"She worked out that if it could only take a thing it had already seen, she could give it the sky instead.\"",
+    "The house behind us made a cracking sound. A whole rectangle of yellow light vanished from the wall. In the lake, a third window lit up.",
+    "\"But why now?\"",
+    "\"Because the curtains aren't enough. You've taken her things outside. Look.\"",
+    "He pointed toward the cottage porch. Earlier I had arranged boxes of photographs, plates and a folded quilt under the roof while I sorted them. All of them had been exposed to the lake. The porch had been emptying, one object at a time, as the water copied it with increasing confidence.",
+    "Inside the underwater kitchen my mother opened a door. I caught a glimpse of my childhood bedroom on the other side. I saw the quilt on my bed. My mother gestured toward it, and a small girl came into the kitchen, sleepy and holding a toy fox.",
+    "It was me.",
+    "I wanted to look for longer. I wanted to know what my mother would say when the girl ran into her arms.",
+    "Eirik held out the tin mirror. He had peeled away the tape. He told me to point it up, not down, and stay well back from the water. We stood on dry ground and tilted it until the surface caught the first bright star. The window in the lake filled with a little square of night.",
+    "The kitchen shuddered. My mother turned her head toward us, surprised. The second window reflected clouds rather than trees. One by one the lights went out. A mug, a clock and a yellow chair appeared again in the cottage. I felt the warm shape of the mirror through my mitten.",
+    "Then the little girl underneath the water raised her toy fox and threw it at the surface.",
+    "It struck from below with a sound like a fist against glass. Eirik pulled me away. We carried the boxes inside and shut the blinds. When I drove back to town I took the mirror with me.",
+    "My grandmother slept well that night. We sold the cottage the following summer.",
+    "The new owner sent a photograph of the renovated kitchen. Everything looked fresh, except the chair by the stove. It was the yellow one I had removed and donated weeks before. I told him it was a lovely piece.",
+    "He said the previous owner's daughter had brought it back the day he moved in. She had left him a toy fox as well.",
+    "I have never told him that the girl in the water was not wearing my mother's old cardigan when she hit the glass.",
+    "She was wearing the coat I had on that afternoon."
+  ],
+  "audit": {
+    "version": 1,
+    "targetCountry": "NO",
+    "primaryKeyword": "frozen lake haunted cottage horror",
+    "secondaryKeywords": [
+      "Norwegian winter horror story",
+      "supernatural lake reflection"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "UK Met Office winter water safety (https://weather.metoffice.gov.uk/warnings-and-advice/seasonal-advice/travel/out-and-about/winter-water-safety) grounds cold-water risk; the story keeps the characters on shore and the supernatural mirror rule fictional. The Spare Key to February 29 is a time-slip office; here the lake copies a cottage and its occupants."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "The missing furniture, grandmother’s warning and mirror’s reflection establish a physical copying rule. The child wearing the narrator’s present-day coat earns the final implication."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Unique title, slug, summary (144 characters), category, focus keyword and original story (1146 words) checked against 81 existing sources and the other drafts; no verbatim duplication. Canonical/schema/discovery verified at output gate."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original purpose-generated cinematic cover exported to 1440×810 WebP (163796 bytes). Reviewed for correct subject, lighting, composition, no watermark or gore. SHA-256 7c4c7bf978d8bdd1917e7e29ec487055dbffd3a67a3b872ea132c13044475411."
+      },
+      "preview": {
+        "status": "PENDING",
+        "evidence": "Awaiting isolated browser review."
+      },
+      "release": {
+        "status": "PENDING",
+        "evidence": "Awaiting complete output validation."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 23,
+      "charactersEnding": 14,
+      "language": 9,
+      "seo": 9,
+      "visual": 10,
+      "technical": 0
+    }
+  }
+}

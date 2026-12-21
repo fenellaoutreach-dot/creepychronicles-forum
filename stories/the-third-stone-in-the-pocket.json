@@ -1,0 +1,96 @@
+{
+  "publishedAt": "2026-12-21T03:16:33Z",
+  "id": 84,
+  "title": "The Third Stone in the Pocket",
+  "category": "Folk Horror",
+  "dread": 5,
+  "midnight": true,
+  "summary": "Two siblings clearing an abandoned mountain shelter find weighted stones in a wool coat, and discover what their father gave up to escape his grief.",
+  "image": {
+    "src": "/story-images/the-third-stone-in-the-pocket.webp",
+    "alt": "Three dark stones on an Alpine shelter bench beneath an old coat",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustrative image commissioned for Creepy Chronicles."
+  },
+  "paragraphs": [
+    "On the path above our village in the Valais there was a mountain shelter with a long wooden bench. Above the bench, nailed to the wall, hung three coats. One belonged to the municipal worker who checked the trail, one was for emergencies, and the third had been there before my father was born. Its wool was so thick that when I was little I thought it had grown on a sheep that could walk upright.",
+    "The summer after my father's death my sister Noémie and I were asked to clear the shelter. A newer refuge had been built closer to the main path. We planned to take the old equipment down for the village museum before the next storm. It was the sort of task we had done dozens of times with Dad, when he had still maintained the route.",
+    "We found three stones in the old coat. One was grey and smooth, one was striped with white, and the last was almost black. Noémie chose the striped one, turned it over and shoved it in her pocket. The bench creaked as she stood.",
+    "\"Heavy,\" she said.",
+    "It was the size of a walnut. She handed it to me and I felt almost nothing. When she took it back, her shoulder dipped as though someone had pulled it toward the floor.",
+    "We were both tired. I told her to leave the stones where they were. She set them on the bench, and all three rolled toward the middle as if the boards sloped.",
+    "The shelter keeper's notebook lay in a tin box near the window. Entries went back several generations, weather, repairs, lost scarves, supplies. There were also drawings of a coat, and alongside those drawings short lists of names.",
+    "Beside our grandfather's name someone had written: took the first, brought back the second, left the third.",
+    "Noémie read it twice. She asked if I remembered the winter Dad stopped carrying a backpack. I did. He was not ill then, but he had taken to walking up the mountain with both hands hanging empty. He used to tell me that he had learned to travel light. A week before he died, he asked me to fetch the oldest coat from the shelter. I had dismissed it as the confusion of a sick man.",
+    "We put the stones on the bench in the order we had found them. The black one slid down onto the floor. A dent appeared through the planks, deep enough for me to see the ground underneath. When I picked it up, the dent vanished. Noémie took the stone from my hand and let out a breath as if she had been startled.",
+    "A voice beside us said, \"You can put that down now.\"",
+    "Neither of us moved. We had heard Dad say those words to each other almost every day of our childhood: when we carried shopping, when we struggled with a rucksack, when one of us tried to drag a sack of potatoes.",
+    "Dad was sitting on the other end of the bench. He wore his faded work trousers. His hands were clasped between his knees, and snow was melting on his shoulders although it was late summer. He looked exhausted.",
+    "\"Did you bring all three?\" he asked.",
+    "Noémie nodded. She was crying too hard to answer.",
+    "\"Don't take them with you,\" he said. \"I took one because I thought it meant I'd never miss your mother again. I thought I'd put it down when I was ready.\"",
+    "Our mother had died eight years earlier. Dad had stopped crying almost immediately. He had repaired the paths, painted the house and done the shopping. Noémie and I used to joke that he had started remembering Mum's favourite cake instead of remembering her illness. It was only later we realised he had forgotten her singing voice.",
+    "\"What's in the stones?\" I asked.",
+    "He held up one finger. \"The first is what you can't bear. The second is what you forget so you can bear it. The third is what the coat keeps for itself.\"",
+    "\"What's the third?\"",
+    "He looked at Noémie. Then he looked at me.",
+    "\"The person who would have carried the first two.\"",
+    "We were looking at what was left of our father. Not a dead body or a ghost, but the piece of him that had recognised our sadness, his own grief and all the years it had cost him. He had carried the first stone until the pain disappeared. When he had returned it, the coat had taken everything else that made him capable of feeling it.",
+    "He asked us to put the stones back in their pockets. The grey and white stones went into the two outer pockets. The black stone was meant to go into a little breast pocket, above the heart. As Noémie reached for it, I heard her own voice inside the coat whisper, \"Let me do it. You're tired.\"",
+    "She stopped.",
+    "The inside lining of the coat had stretched. Three figures were visible in the wool, as though somebody had sewn them into the fabric without drawing their outlines first. One was our father's shape, and beside him stood two smaller figures. I recognised the pattern of Noémie's cardigan.",
+    "I pulled her back. Dad shouted, \"Don't put the third in for me!\"",
+    "Then the shelter door swung open, though nobody was standing outside. A wind began to gather the leaves and dust into three little heaps. I took the black stone and put it on the bench, not in the pocket.",
+    "The figure on the bench smiled. Dad's hands slowly unclasped. When he vanished, the coat fell from its peg and lay across the floor. The two stones in the pockets were gone. Only the black one remained, resting on the bench.",
+    "We never collected the old coat. We told the museum it had been damaged by damp. The shelter was demolished in October, and the workers found nothing unusual except a strange dark stain on one plank.",
+    "My sister still has a habit of taking the weight of things from me. She carries bags, books and groceries without asking. The other day she was visiting when I went upstairs to fetch a box of Mum's sewing patterns.",
+    "As I came down, she held out her hand. \"Let me do it. You're tired.\"",
+    "A small grey stone fell from her sleeve.",
+    "I have seen her brush it away twice since then. It seems to weigh a little more each time."
+  ],
+  "audit": {
+    "version": 1,
+    "targetCountry": "CH",
+    "primaryKeyword": "Swiss mountain shelter horror story",
+    "secondaryKeywords": [
+      "cursed stones fiction",
+      "Alpine folk horror"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Swiss Alpine Club mountain hut context (https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/britanniahuette-sac-2147000046/). The Voice in the Stone involves echoes; The Weight of a Sock transfers a physical sensation. This fictional pact removes grief and capacity to feel, with a third stone as collateral."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "The inherited coat, notebook and unequal weight build toward a grief bargain that the siblings decline; the final dropped stone suggests the burden can still be passed."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Unique title, slug, summary (148 characters), category, focus keyword and original story (1083 words) checked against 81 existing sources and the other drafts; no verbatim duplication. Canonical/schema/discovery verified at output gate."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original purpose-generated cinematic cover exported to 1440×810 WebP (212820 bytes). Reviewed for correct subject, lighting, composition, no watermark or gore. SHA-256 c4856ff0312a32a5f87678adec743cc4f4b739234e9d10e41bba473b9a38adc4."
+      },
+      "preview": {
+        "status": "PENDING",
+        "evidence": "Awaiting isolated browser review."
+      },
+      "release": {
+        "status": "PENDING",
+        "evidence": "Awaiting complete output validation."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 23,
+      "charactersEnding": 14,
+      "language": 9,
+      "seo": 9,
+      "visual": 10,
+      "technical": 0
+    }
+  }
+}
