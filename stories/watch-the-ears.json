@@ -1,0 +1,116 @@
+{
+  "publishedAt": "2026-12-22T10:18:14Z",
+  "id": 101,
+  "title": "Watch the Ears",
+  "category": "Psychological Horror",
+  "dread": 5,
+  "midnight": false,
+  "paragraphs": [
+    "My dad could do a rabbit with one hand and a fox with the other. The trick was getting the rabbit to look frightened before the fox appeared.",
+    "“Watch the ears,” he’d say.",
+    "One ear would tip back towards the bedroom door. The rabbit would stop chewing. Then the second ear would go and I’d have just enough time to get under the covers before the long jaws came together on the wall.",
+    "I was thirty-six when I found out what he did with his hands after I went under.",
+    "By then Dad was living in a nursing home in Perth and I was clearing out the house to pay for it. My sister Cass had flown in from Melbourne to help. We’d given ourselves a weekend and hired a skip that turned out to be about the right size for Dad’s collection of broken pedestal fans.",
+    "On Saturday night we slept in our old room. The yellow wallpaper was still there, darker in the corners where the damp came through. So was the little lamp with the fringe that used to tick against the bulb whenever a truck went past.",
+    "Cass switched it on and made a rude gesture at the wall.",
+    "I made the rabbit.",
+    "She was out of bed and across the room before I could get the ears straight. She knocked the lamp over and drove her knee into my chest.",
+    "For a few seconds we lay there in the dark breathing into each other’s faces.",
+    "“You promised,” she said.",
+    "I asked her what I’d promised.",
+    "She got up and went into the kitchen. I heard the fridge open and the familiar rattle of bottles in the door. Then she came back with a bag of frozen corn for my ribs.",
+    "“Do you remember the night Mum left?”",
+    "I remembered her green suitcase in the hall. I remembered Dad taking us to the beach the next day, collecting Cass from Nan’s on the way, and letting us have hot chips for breakfast.",
+    "“Do you remember how long it took her to get out of this room?”",
+    "I sat up.",
+    "Cass turned on the overhead light and showed me a line of small holes in the wallpaper just above the skirting board. They ran all the way round the room to the door. I’d always assumed somebody had put up a border and taken it down again.",
+    "She put the tips of her fingers into five of them.",
+    "“She was pulling herself along,” she said.",
+    "We took the lamp to the nursing home on Sunday morning.",
+    "Dad was in the garden watching a man clean the fishpond. He knew Cass straight away. He called me by the name of a dog we’d had when I was little.",
+    "When he saw the lamp he asked us to close the curtains.",
+    "We wheeled him inside. Cass went to get a nurse. I plugged the lamp in beside his bed and held my hand up to the wall.",
+    "The rabbit came out beautifully.",
+    "Dad began to cry.",
+    "“Oh, look at you,” he said. “You’ve got so big.”",
+    "The ears tipped back. I felt the tendons in my wrist tighten. On the wall a long pointed nose came into view, followed by a row of sharp white teeth.",
+    "Dad’s hands lay flat on the blanket.",
+    "The rabbit turned towards the fox and opened its mouth.",
+    "In the little wedge of light between its jaws I could see a woman in a green coat crawling along the floor of our old bedroom. Her nails were torn. She had a suitcase strap wound twice round her wrist.",
+    "Behind her on the bed a little girl was sitting up under the covers with both hands raised.",
+    "I recognised the square plaster on her elbow. I’d come off my bike that afternoon showing Cass how to ride without holding on.",
+    "“Keep him busy,” Dad whispered.",
+    "He lifted one shaking hand and made a bird. It fluttered across the wall in front of the fox. The jaws snapped at it and Dad lost the tip of his middle finger.",
+    "There was very little blood. He tucked his hand under his arm with the practised ease of a man putting away his reading glasses.",
+    "I thought of all the things he’d told us about the accidents he’d had at the timber yard. The missing knuckles. The thumb that ended in a smooth pink button.",
+    "“How long did you have to do that every night?”",
+    "“Until you went to sleep.”",
+    "On the wall my mother had reached the door. She looked back at the bed. I could see her lips moving.",
+    "I leaned closer.",
+    "“Take the little one,” she was saying to someone in the hall.",
+    "Dad made another bird.",
+    "The fox followed it across the ceiling. For a moment the door was clear and I saw what Mum had been dragging behind her on the end of that strap.",
+    "Cass, in her pink pyjamas, fast asleep on top of the suitcase.",
+    "The nurse opened the curtains. Sunlight washed the wall clean.",
+    "We buried Dad in February. Cass took the lamp back to Melbourne and I stayed in the house. There was enough money left to get the damp sorted out and have the bedroom stripped and painted.",
+    "The painter rang me at work yesterday. He wanted to know what to do about the holes.",
+    "“Fill them,” I said.",
+    "“Even the big one?”",
+    "He sent me a photograph.",
+    "Under the yellow paper, at the height of a little girl sitting up in bed, somebody had cut a hole through the plaster into the next room. The edges were worn smooth where a man had rested his forearms for years.",
+    "On the other side was Dad’s bedroom.",
+    "I went home and sat on his bed in the dark. I put both arms through the hole and waited.",
+    "After a while two small warm hands took hold of mine and began to arrange my fingers."
+  ],
+  "summary": "Two sisters clearing their father’s house disagree about a bedtime game. The marks under the wallpaper settle it.",
+  "image": {
+    "src": "/story-images/watch-the-ears.webp",
+    "alt": "Hands cast a huge rabbit shadow on a bedroom wall",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustration for Creepy Chronicles."
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "AU",
+    "primaryKeyword": "shadow puppet horror story",
+    "secondaryKeywords": [
+      "Perth family horror"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Compared The Shadows on the Roll in the archive. Original fiction developed for Perth family horror."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "Revised the beach memory to account for Cass and linked the father’s injuries to the birds."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Title, category, individual synopsis and descriptive slug checked for shadow puppet horror story."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original AI cover reviewed for subject clarity. Hands cast a huge rabbit shadow on a bedroom wall"
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Chromium at 390 and 1366 pixels displayed cover and EST time without overflow. Mock direct mode yielded one mobile and two desktop frames."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Local build passed for 101 stories and 116 sitemap URLs including feed and metadata checks."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 24,
+      "charactersEnding": 15,
+      "language": 9,
+      "seo": 9,
+      "visual": 9,
+      "technical": 10
+    }
+  }
+}

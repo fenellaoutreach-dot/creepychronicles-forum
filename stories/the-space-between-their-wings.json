@@ -1,0 +1,112 @@
+{
+  "publishedAt": "2026-12-22T10:18:12Z",
+  "id": 97,
+  "title": "The Space Between Their Wings",
+  "category": "Ghost Stories",
+  "dread": 5,
+  "midnight": false,
+  "paragraphs": [
+    "At the ice carving competition in Ottawa, my father took third place with a pair of geese and first place with the body of a woman nobody had seen in twenty years.",
+    "The judges thought she was a swimmer. Dad had caught her halfway through a stroke, one cheek turned up for air, the long muscles of her back working under a skin so clear you could read the sponsors’ names through it.",
+    "I knew she was trying to get out from under the ice.",
+    "I’d been lying on my belly right above her when she did it.",
+    "There was a reception afterwards in a heated tent. Dad put both ribbons on the same lapel and ate six little pies. I waited until the last photographer went home before I asked him where he’d got the block.",
+    "“Same place as always, sweetheart. You signed for it.”",
+    "I ran the loading dock at a plant that supplied clear ice to hotels and restaurants. On Friday I’d sent Dad three blocks for the birds and a fourth in case he broke a neck.",
+    "He took a paper napkin and drew the cutting plan for me. Two birds out of three blocks. The woman, all five feet of her, out of the space between their wings.",
+    "“I just put the scraps together,” he said. “She knew where everything went.”",
+    "We drove home in silence. At the turn for the river he put his big warm hand over mine on the gearshift.",
+    "“You were seven. Whatever you think you did, you were seven.”",
+    "On Monday morning I got to work early and opened the first mould myself.",
+    "There was a red mitten in the middle of the block.",
+    "We’d worn matching pairs that winter, Mum and I, with white maple leaves on the backs. Mine had a length of elastic joining them through the sleeves of my coat. Hers had a little square of leather sewn into each palm for the oars.",
+    "I tipped the block onto the bench. The mitten turned over.",
+    "Leather.",
+    "I called Dad. While the phone rang the fingers inside the mitten curled and a knuckle struck the ice three times.",
+    "On the river she’d done that with the handle of her skate guard. Three sharp little knocks. I’d followed the sound on my stomach, brushing snow away with my sleeves until I could see her face.",
+    "I’d told the police I couldn’t remember what happened next.",
+    "Dad came in carrying a canvas roll of chisels. He put his ear to the block and listened for a long time.",
+    "“Go make us some tea.”",
+    "I stayed where I was.",
+    "He cut a shallow groove around the mitten. With every chip he took away I felt a little more of the weight of my old winter coat settle on my shoulders. My sleeves grew heavy with water. The room filled with that peculiar yellow light you get with your face pressed into dirty snow.",
+    "A small voice said, “I can’t reach.”",
+    "It was mine.",
+    "Dad set the chisel down.",
+    "From the other side of the bench came a woman’s voice, close enough to make me jump.",
+    "“Take off your mitten, then.”",
+    "I remembered the cold air on my fingers. The elastic cutting into the back of my neck as I fed one red mitten down through the hole by the reeds. Her hand closing over it.",
+    "And the terrible pull that brought my head down against the edge.",
+    "I’d pulled my other hand out of its mitten. The elastic had slipped through my coat and gone down into the water in a rush of little silver bubbles.",
+    "For twenty years I’d thought I let go too soon.",
+    "Dad split the block. Inside Mum’s mitten, folded into the palm, were both of mine.",
+    "There was something else in there too. A little brass whistle on a green cord. Dad wore it round his neck when he coached the neighbourhood hockey kids. I used to blow it to call him in for supper.",
+    "He reached for it. The mitten caught his wrist.",
+    "I heard his voice the way it used to be before the operation on his throat.",
+    "“Get back from there, Sal. I’ve got her.”",
+    "I remembered the warmth of his knees on either side of me. His arms going into the hole up to the elbows. The green cord swinging past my nose.",
+    "He’d been on the bank when the police arrived. He’d told them he’d just come running from the house.",
+    "“Why did you tell them I was alone?”",
+    "His wrist was turning white.",
+    "“She kept pulling,” he said. “I had you under me. If I went in you’d have gone in too.”",
+    "He looked down at the mitten.",
+    "“I only put my foot on her hand to get myself up.”",
+    "At the competition grounds that afternoon a little boy found a boot print on the swimmer’s back. His mother took a photograph before the sun got to it. You can count the nails in the heel.",
+    "Dad spent the night at the hospital. In the morning I drove him home and took the chisels away with me.",
+    "I’ve been learning to carve. I work after hours with the loading doors shut and a kettle on the bench for tea. I’m making the three of us on the river, just as I remember it.",
+    "The hardest part is getting his face right.",
+    "Every time I finish it I go round to the other side and look up through the ice from where she was.",
+    "From down there I can see his whole mouth, even the crooked tooth he had fixed the summer I turned eight.",
+    "He’s smiling."
+  ],
+  "summary": "An Ottawa ice carver wins a prize for a swimmer. His daughter remembers looking down at that face through a frozen river.",
+  "image": {
+    "src": "/story-images/the-space-between-their-wings.webp",
+    "alt": "Red wool mitten frozen in clear ice at a factory",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustration for Creepy Chronicles."
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "CA",
+    "primaryKeyword": "ice carving ghost story",
+    "secondaryKeywords": [
+      "Ottawa winter mystery"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Compared The Mirror Under the Ice in the archive. Original fiction developed for Ottawa winter mystery."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "The whistle places the father at the scene and the carving changes the daughter’s viewpoint."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Title, category, individual synopsis and descriptive slug checked for ice carving ghost story."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original AI cover reviewed for subject clarity. Red wool mitten frozen in clear ice at a factory"
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Chromium at 390 and 1366 pixels displayed cover and EST time without overflow. Mock direct mode yielded one mobile and two desktop frames."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Local build passed for 101 stories and 116 sitemap URLs including feed and metadata checks."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 23,
+      "charactersEnding": 15,
+      "language": 9,
+      "seo": 9,
+      "visual": 9,
+      "technical": 10
+    }
+  }
+}

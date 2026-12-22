@@ -1,0 +1,116 @@
+{
+  "publishedAt": "2026-12-22T10:18:14Z",
+  "id": 100,
+  "title": "Until His Heels Touch",
+  "category": "Paranormal",
+  "dread": 5,
+  "midnight": false,
+  "paragraphs": [
+    "The last car down from the mountain was full of open red umbrellas. Through a gap in the canopies I could see a pair of bare feet standing on tiptoe.",
+    "I stopped the cable with the cabin a metre short of the platform.",
+    "Beside me, the new boy put down his sandwich.",
+    "“Is this the thing we’re supposed to call you about?”",
+    "“Yes.”",
+    "“Who do you call?”",
+    "It was a fair question. For thirty years I’d called a woman called Ruth in a little flat above the post office. At four that afternoon I’d helped carry her coffin up the steps of the village church.",
+    "I picked up the phone and dialled her number anyway.",
+    "Six rings. A click. Then the bright, impatient voice I’d heard every working day of my adult life.",
+    "“Tell me what you see.”",
+    "I got as far as the feet before the rest of the message played.",
+    "“Tell me what you see out your window and I’ll know which of my lovely neighbours has been spying on me. Leave your name after the tone.”",
+    "The boy looked away while I wiped my eyes.",
+    "His name was Nils. He was spending the winter with us in the Valais before going back to Basel to finish his studies. He had a nice way of making himself busy when people needed a minute.",
+    "By the time I hung up he’d counted the umbrellas.",
+    "“Seventeen,” he said. “How did they get them all open in there?”",
+    "I showed him the passenger book. One ticket sold at the upper station since five o’clock. A return for a woman who’d gone up that morning to take photographs of the snow.",
+    "“Then who’s holding the others?”",
+    "From the cabin came a soft metallic click. One of the umbrellas folded itself up. The bare heels dropped a centimetre towards the floor.",
+    "I took the emergency key out of its glass box.",
+    "The first time I’d seen the umbrellas I was nineteen. Ruth had come running down the hill in her bedroom slippers with a big pair of dressmaking shears. She’d gone into the cabin alone. When she came out she had a red silk bundle under one arm and a terrified Italian skier under the other.",
+    "Afterwards she made me promise never to let the feet touch the floor.",
+    "“Why?” I’d asked.",
+    "“Because then they know how far down it is.”",
+    "Over the years she’d gone in nine times. Each time she came out a little shorter. At the funeral her sister told me they’d had to take twenty centimetres off the hem of the dress she’d picked out to be buried in.",
+    "Another click.",
+    "I brought the car in and turned the key. The doors parted just enough to let out a smell of wet stone and a thin stream of gravel.",
+    "Through the gap I saw a woman lying on her back under the umbrellas. A camera hung from her neck. She had both boots on.",
+    "The bare feet were directly above her face.",
+    "I got down on my stomach and took hold of her ankles. She kicked me hard in the chest.",
+    "“Don’t,” she said. “I’m holding him up.”",
+    "Her hands were cupped under the balls of those feet. Between her fingers I could see the pale little toes of a child.",
+    "Nils went for the shears in the first aid cupboard. I eased my shoulder through the gap and looked up.",
+    "Every umbrella, even the two folded ones, had a boy hanging underneath it by a loop of red silk. Sixteen pairs of small feet were tucked up neatly behind the canopies. The seventeenth boy had worked his legs loose and was stretching with all his might towards the floor.",
+    "He had a strawberry birthmark on his ankle.",
+    "So did the boy under the next umbrella. And the next.",
+    "I knew that mark. There was a photograph on Ruth’s mantel of a boy in swimming trunks sitting on a diving board, one leg drawn up to his chest. Whenever I asked about him she’d say he was away at school.",
+    "Nils handed me the shears.",
+    "I cut the loop beneath the nearest open umbrella. His weight came down on my shoulders so hard I bit my tongue. The boy vanished. The umbrella snapped shut.",
+    "I cut another. And another.",
+    "With every cut I got closer to the floor. My uniform trousers bunched round my ankles. The woman was crying now, her arms trembling with the effort of keeping those last two heels up.",
+    "By the time I reached the final loop I could stand upright beneath it.",
+    "The boy looked down at me.",
+    "“Is she here?”",
+    "I shook my head.",
+    "“Then who’s going to catch me?”",
+    "I put the shears in his hand and held out my arms.",
+    "He cut himself loose.",
+    "For a long time we fell together through cold air. A strip of blue water came rushing up towards us. At the edge of it a young woman in a red bathing suit was running along a diving board with both arms outstretched.",
+    "This time she got there.",
+    "I woke on the platform with my head in Nils’s lap. The photographer was sitting beside us going through the pictures on her camera. She turned the screen towards me.",
+    "In the last frame a woman and a boy were climbing a silver ladder out of a swimming pool. Behind them on the high board stood a small grey-haired man in an enormous uniform.",
+    "I’ve had the picture printed and put it beside my bed.",
+    "Each morning I measure the distance between my toes and the end of the board.",
+    "This morning there was just enough room left for a strip of blue tile."
+  ],
+  "summary": "Seventeen umbrellas descend the mountain on a single ticket. A cable car operator has to keep two bare heels off the floor.",
+  "image": {
+    "src": "/story-images/until-his-heels-touch.webp",
+    "alt": "Red umbrellas crowd a yellow lit cable car in a snowstorm",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustration for Creepy Chronicles."
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "CH",
+    "primaryKeyword": "cable car horror story",
+    "secondaryKeywords": [
+      "Swiss Alps winter horror"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Compared The Candles Under the Chairlift in the archive. Original fiction developed for Swiss Alps winter horror."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "Checked the two folded umbrellas against the seventeen loops and the operator’s shrinking height."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Title, category, individual synopsis and descriptive slug checked for cable car horror story."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original AI cover reviewed for subject clarity. Red umbrellas crowd a yellow lit cable car in a snowstorm"
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Chromium at 390 and 1366 pixels displayed cover and EST time without overflow. Mock direct mode yielded one mobile and two desktop frames."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Local build passed for 101 stories and 116 sitemap URLs including feed and metadata checks."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 24,
+      "charactersEnding": 15,
+      "language": 9,
+      "seo": 9,
+      "visual": 9,
+      "technical": 10
+    }
+  }
+}

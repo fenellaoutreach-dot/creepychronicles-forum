@@ -1,0 +1,116 @@
+{
+  "publishedAt": "2026-12-22T10:18:13Z",
+  "id": 99,
+  "title": "Both Votes Against the Piano",
+  "category": "Folk Horror",
+  "dread": 5,
+  "midnight": false,
+  "paragraphs": [
+    "When the county flooded the valley, the congregation voted to take the piano uphill and leave the dead where they were.",
+    "My grandfather voted twice. Once for himself and once for his brother Ellis, who was buried under the little dogwood by the gate. Both votes were against the piano.",
+    "I found the minutes in a sealed biscuit tin in the choir loft the summer the water went down.",
+    "By then I was forty and making a good living pulling old timber out of buildings in western Tennessee. A man in Nashville had offered me twelve dollars a foot for the heart pine in the church. My grandfather had been dead ten years. I figured I could live with his disapproval.",
+    "The church had come through thirty years underwater in remarkably good shape. The steeple leaned a little and the pews had floated up into a great tangled nest against the back wall. A line of tiny shells followed the curve of the arch over the pulpit.",
+    "On the platform stood an upright piano with a vase of dry flowers on top.",
+    "I called my mother.",
+    "“Didn’t you tell me they took the piano up to the new church?”",
+    "“I played it Sunday,” she said. “Why?”",
+    "I lifted the lid. A cloud of small brown moths came up around my face. One got caught behind my glasses and beat its wings against my eye until I got them off.",
+    "Under the lid somebody had pencilled a list of names in two columns. I knew most of them from the minutes. Beside each name was a little round hole bored into the wood.",
+    "A moth backed out of the hole next to Ellis.",
+    "“Don’t let it get in your mouth,” my mother said.",
+    "I hadn’t told her about the moths.",
+    "“They took the good one,” she said. “The other was for meetings.”",
+    "She got there in twenty minutes with a jar of honey and a roll of wax paper. She was still wearing the plastic cape from the beauty shop. Little grey curls stirred on her shoulders when she walked.",
+    "“Go sit in the truck, Danny.”",
+    "I told her about the money for the floor.",
+    "“Well, you can have it as soon as I get these people settled.”",
+    "She spread honey on a strip of paper and laid it across the keys. The moths came down from the rafters in a soft brown rain. As each one landed she put a finger on its back and spoke a name.",
+    "I watched her get through half the left column before she stopped.",
+    "“Where’s Ellis?”",
+    "A tickle started behind my right eye.",
+    "When I blinked I saw a boy standing in a field in his Sunday pants, holding a length of clothesline. At the other end of the line a smaller boy was trying to get his fingers between the rope and his throat.",
+    "I blinked again. My mother was looking straight at me.",
+    "“He always did like to show people,” she said.",
+    "She sat me on the piano bench and put a dab of honey in the corner of my eye. I could feel something making its way forward through the soft tissue.",
+    "“Granddad told me Ellis fell off a mule.”",
+    "“Your granddad told a lot of people that.”",
+    "The boy with the rope had a white streak in his hair, just above his left ear. I’ve got one in the same place. In every school picture I own it looks like a little lick of paint.",
+    "“What was he doing?”",
+    "“Playing sheriff. They’d been to the movies.”",
+    "The pressure behind my eye eased. A wet brown thing crawled down my cheek and dropped onto the keys.",
+    "My mother reached for it. I caught her wrist.",
+    "At the far end of the field a woman was coming out of a house with a basket of washing on her hip. She saw the boys. She put the basket down carefully in the grass.",
+    "Then she picked up the loose end of the line and gave it a good hard pull.",
+    "I knew her from the enormous oval portrait that hung above my grandfather’s bed. Every night before he went to sleep he turned it to face the wall.",
+    "The moth opened its wings.",
+    "“Did he ever tell anybody?” I asked.",
+    "“Everybody in this room.”",
+    "She looked up at the empty choir loft.",
+    "“They had a meeting. She owned the land the church stood on. They asked him what he thought would happen to Sunday school if they put his mother in jail.”",
+    "Outside, my crew had started unloading the saws. I could hear my youngest boy showing the new man how to get the tailgate down without losing a finger.",
+    "“What happens if I take this thing out of here?”",
+    "“Which thing?”",
+    "“The piano.”",
+    "My mother folded the wax paper over the moths and smoothed it flat with both palms. A sound came out of the instrument like a whole roomful of people clearing their throats.",
+    "“You’ll have to find somewhere for them to meet.”",
+    "I paid the crew for the day. My boy helped me winch the piano onto the trailer and we drove it up the hill to the new church. There was a wedding in progress. We left it outside with a note for the minister.",
+    "On Sunday I took a seat in the front pew for the first time in twenty years.",
+    "My mother was at the good piano. The other one stood beside it with the lid open. Sunlight came through the tall windows in bars of red and gold.",
+    "The minister asked if anybody had anything they wanted to bring before the congregation.",
+    "My grandfather stood up inside me.",
+    "For a moment I was so small my shoes swung free of the floor.",
+    "Then my mother struck a single low note and every mouth in that church, including mine, filled up with honey."
+  ],
+  "summary": "A salvage crew enters a church exposed by falling water. Inside the piano, a long adjourned meeting is about to resume.",
+  "image": {
+    "src": "/story-images/both-votes-against-the-piano.webp",
+    "alt": "Moths rise from an upright piano in a weathered church",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustration for Creepy Chronicles."
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "US",
+    "primaryKeyword": "flooded church horror story",
+    "secondaryKeywords": [
+      "Tennessee folk horror"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Compared The Piano Tuner’s Spare String in the archive. Original fiction developed for Tennessee folk horror."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "Distinguished the instrument reserved for meetings and linked the white streak to the child witness."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Title, category, individual synopsis and descriptive slug checked for flooded church horror story."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original AI cover reviewed for subject clarity. Moths rise from an upright piano in a weathered church"
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Chromium at 390 and 1366 pixels displayed cover and EST time without overflow. Mock direct mode yielded one mobile and two desktop frames."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Local build passed for 101 stories and 116 sitemap URLs including feed and metadata checks."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 23,
+      "charactersEnding": 15,
+      "language": 9,
+      "seo": 9,
+      "visual": 9,
+      "technical": 10
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "publishedAt": "2026-12-22T10:18:13Z",
+  "id": 98,
+  "title": "Leave the Hairpin",
+  "category": "Time Slips",
+  "dread": 5,
+  "midnight": false,
+  "paragraphs": [
+    "On the morning the tide left us forty sinks, June found the one from the ladies’ room at the old picture house and burst into tears.",
+    "She knew it by the cigarette burn on the rim. She’d put it there herself on the night she met her husband, back when you could smoke through the newsreel and get a seat in the stalls for the price of a pie.",
+    "She put her thumb in the little brown hollow and said, “Oh, I was pretty.”",
+    "I wish I’d taken her home then.",
+    "We were the early shift at a holiday park on the west coast of the North Island. By six we usually had the beach clear of bottles and disposable barbecues. That morning the sinks stretched all the way from the boat ramp to the foot of the cliffs, each set firmly in the sand with its taps pointing out to sea.",
+    "Some were stainless steel. A few were avocado green. One had a pink cake of soap with a single black hair laid across it in a perfect circle.",
+    "June turned the hot tap on hers.",
+    "Out came a long ribbon of blue satin.",
+    "She stood there winding it round her hand until the tap gave a cough and spat out a bent hairpin.",
+    "“My good dress,” she said. “I’d forgotten it had a sash.”",
+    "From the plughole came the sound of a girl being sick.",
+    "June went down on her knees.",
+    "“Easy, love. Get your hair out of the way.”",
+    "The girl coughed. Somebody knocked on a door. A band struck up in the distance and a man called out that the last bus was leaving.",
+    "It took me a minute to realise June was mouthing every word along with him.",
+    "“Is that you down there?”",
+    "She nodded.",
+    "“Can she hear us?”",
+    "June leaned close. “Leave the pin, love. You’ll miss the bus.”",
+    "The girl said, “Who’s there?”",
+    "June sat back so hard she landed in the wet sand.",
+    "We’d been friends for nine years. I knew the story of that night almost as well as she did. She’d stayed behind to look for a hairpin her sister had lent her. By the time she got outside it was raining and a handsome young man with a car had offered her a lift.",
+    "He’d died the previous August. She’d spent the insurance money getting all her front teeth done.",
+    "Now she touched them with the tip of her tongue.",
+    "“Get on the bus,” she said into the drain. “Whatever you do, get on that bus.”",
+    "We heard heels running across tiles. A door slammed. The blue ribbon slipped out of June’s fingers and vanished up the tap.",
+    "She smiled at me with a gap between her front teeth wide enough to take a sixpence.",
+    "At breakfast she asked me how long I’d worked at the park.",
+    "“Nine years,” I said.",
+    "“Funny. I thought I knew everybody here.”",
+    "She finished her toast and went out to meet a tall woman in a yellow raincoat. They kissed through the open window of a little green car. June got in and they drove off together.",
+    "I spent the rest of the morning walking the line of sinks.",
+    "I was looking for a square laundry tub with a patch of blue paint in one corner. When my son was six he’d washed his brushes in it after painting a sign for his bedroom door. He’d spelt PRIVATE with two I’s and I’d made him do it again.",
+    "That night I’d heard him at the tub washing out the second lot of paint. I’d been on the phone to my sister and I’d shut the kitchen door so I could hear her better.",
+    "By the time I went through he’d got the window open and was sitting on the sill watching the trains.",
+    "I found the tub halfway up the beach under a raft of kelp.",
+    "I turned both taps full on.",
+    "Blue water poured over my shoes. A little brush came through sideways and jammed in the spout. From the drain came the squeal of a window sliding up in its frame.",
+    "“Ben, get down.”",
+    "A pause.",
+    "“Mum?”",
+    "“Get down off there and go into the kitchen. Tell me to get off the phone.”",
+    "“Will you come with me?”",
+    "I put my hand into the water. Small fingers pushed up between mine through the holes in the drain cover.",
+    "“Of course I will.”",
+    "The fingers closed. I felt a tremendous wrench in my shoulder and the beach went white.",
+    "I woke on the laundry floor with my cheek against the cold leg of the tub. A little boy was shaking me by the collar. In the kitchen I could hear myself laughing on the phone.",
+    "Together we went to the door.",
+    "The woman at the table looked up. She dropped the receiver and grabbed Ben by the arm.",
+    "I tried to explain. All that came out of my mouth was a thin stream of sand.",
+    "She took a carving fork out of the drawer.",
+    "I backed into the laundry. Through the open window I could see forty white sinks in the morning sun and a woman in a yellow raincoat walking slowly between them, calling a name I knew.",
+    "Behind me the bolt slid home.",
+    "It’s nearly dark now. Ben has pushed a biscuit under the door and a piece of paper with a message in blue paint.",
+    "He wants to know if I’m the lady who lives in the sea.",
+    "I’ve written YES on the back with a wet finger.",
+    "He’s gone to get his swimming things."
+  ],
+  "summary": "Forty sinks wash up on a New Zealand beach. Through one drain a woman hears her younger self about to miss the last bus.",
+  "image": {
+    "src": "/story-images/leave-the-hairpin.webp",
+    "alt": "Rows of sinks in wet sand beneath a burning sunset",
+    "width": 1440,
+    "height": 810,
+    "rights": "Original AI-generated illustration for Creepy Chronicles."
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "NZ",
+    "primaryKeyword": "time slip horror story",
+    "secondaryKeywords": [
+      "New Zealand beach fiction"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "Compared The Hut That Kept Yesterday in the archive. Original fiction developed for New Zealand beach fiction."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "The lost hairpin motivates the changed journey. The second intervention puts two mothers in the kitchen doorway."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Title, category, individual synopsis and descriptive slug checked for time slip horror story."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Original AI cover reviewed for subject clarity. Rows of sinks in wet sand beneath a burning sunset"
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Chromium at 390 and 1366 pixels displayed cover and EST time without overflow. Mock direct mode yielded one mobile and two desktop frames."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Local build passed for 101 stories and 116 sitemap URLs including feed and metadata checks."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 22,
+      "charactersEnding": 15,
+      "language": 9,
+      "seo": 9,
+      "visual": 9,
+      "technical": 10
+    }
+  }
+}
