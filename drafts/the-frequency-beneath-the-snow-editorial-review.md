@@ -18,7 +18,7 @@ Status: REVIEWED DRAFT; NOT RELEASE-APPROVED.
 5. Run a final line edit for repeated sentence openings and overuse of “voice” / “sound”; do not remove the recurring motifs that carry the suspense.
 
 ## Proposed search metadata
-- Proposed meta description (151 characters): A remote mountain radio station receives voices from the dead during a blizzard. When Mara hears her own voice, something knocks beneath the floor.
+- Proposed meta description (147 characters): A remote mountain radio station receives voices from the dead during a blizzard. When Mara hears her own voice, something knocks beneath the floor.
 - Proposed primary keyword: remote mountain horror story
 - Proposed secondary keywords:
   - haunted radio station story
