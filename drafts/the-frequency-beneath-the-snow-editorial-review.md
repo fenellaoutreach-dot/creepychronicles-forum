@@ -1,6 +1,6 @@
 # The Frequency Beneath the Snow — editorial and metadata review
 
-Status: REVIEWED DRAFT; NOT RELEASE-APPROVED.
+Status: SECOND-PASS EDIT COMPLETED; NOT RELEASE-APPROVED.
 
 ## Narrative review
 - Draft length: 1,443 words.
@@ -11,11 +11,11 @@ Status: REVIEWED DRAFT; NOT RELEASE-APPROVED.
 - The ending returns to the opening threat without explaining the entity, which preserves the intended ambiguity.
 
 ## Editorial fixes to make before release
-1. Clarify the geography of the service trench and sealed exterior hatch once, so the reader can picture why the lower door is dangerous.
+1. DONE: Clarified that the trench runs beneath the control room to the exterior service hatch on the lee side of the station.
 2. Tighten the supervisor's explanation around “Tomorrow.” The reveal is effective, but its causal meaning should remain deliberately uncanny rather than accidentally confusing.
-3. Check continuity of the recorder: Elias brings it to the station, then the parcel arrives later. Make the transfer of the recorder explicit enough that the reader understands how it can reappear.
+3. DONE: Added the handoff: Elias says he will retain the recorder, places it in his equipment case, and the same scuffed recorder later arrives by parcel.
 4. Keep the final “She has started answering” line; it creates a stronger final escalation than adding another explanation.
-5. Run a final line edit for repeated sentence openings and overuse of “voice” / “sound”; do not remove the recurring motifs that carry the suspense.
+5. STILL REQUIRED: Run a final line edit for repeated sentence openings and overuse of “voice” / “sound”; do not remove the recurring motifs that carry the suspense.
 
 ## Proposed search metadata
 - Proposed meta description (147 characters): A remote mountain radio station receives voices from the dead during a blizzard. When Mara hears her own voice, something knocks beneath the floor.
@@ -25,7 +25,7 @@ Status: REVIEWED DRAFT; NOT RELEASE-APPROVED.
   - voices in the snow horror fiction
   - supernatural winter horror story
 
-These are editorial keyword candidates only; search volume and ranking difficulty have not been verified.
+These are editorial keyword candidates only; GitHub code search returned no indexed match for the proposed title or exact keyword phrases in the production repository. This is not a full semantic duplicate check; search volume and ranking difficulty have not been verified.
 
 ## Provisional editorial score (not a release pass)
 - Originality: 18/20
