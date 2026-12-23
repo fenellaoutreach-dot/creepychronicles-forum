@@ -15,7 +15,7 @@ On my fourth night, at 2:13 a.m., the receiver clicked.
 
 A man said, “Mara, don't open the lower door.”
 
-I looked at the clock. Then at the steel door beneath the stairs. It led to the cable trench, a narrow service passage that ran under the station and ended at a sealed hatch outside. The supervisor had shown it to me on my first day. He had said the hatch was welded shut and the trench was never to be entered during a storm.
+I looked at the clock. Then at the steel door beneath the stairs. It led to the cable trench, a narrow service passage that ran under the station and ended at a sealed hatch outside. The supervisor had shown it to me on my first day. The trench ran beneath the control room to an exterior service hatch on the lee side of the building. He had said the hatch was welded shut and the passage was never to be entered during a storm.
 
 I pressed the transmit key.
 
@@ -157,9 +157,9 @@ The reflection remained.
 
 Elias seized my sleeve and dragged me outside into the snow. We crossed the ridge to the emergency shelter and waited until dawn. He would not explain what happened to the previous operator. He only told me the station was being closed and that I should never return.
 
-I left the mountain that afternoon.
+I left the mountain that afternoon. Elias said he would keep the recorder as evidence for the closure report. I watched him put it in his equipment case before we separated at the road.
 
-Three weeks later, I received a parcel at my new address. There was no return label. Inside was the field recorder, wrapped in a page torn from one of the station logbooks.
+Three weeks later, I received a parcel at my new address. There was no return label. Inside was the same field recorder, wrapped in a page torn from one of the station logbooks. The case was still scuffed where I had seen it catch against the shelter door.
 
 The page carried a date from the following winter.
 
