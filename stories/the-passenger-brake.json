@@ -1,0 +1,88 @@
+{
+  "publishedAt": "2026-12-26T08:02:46Z",
+  "id": 105,
+  "title": "The Passenger Brake",
+  "category": "Urban Legends",
+  "dread": 5,
+  "midnight": false,
+  "paragraphs": [
+    "A driving instructor's car has two brake pedals. The learner gets one. The other is under my right foot, joined to the first by a steel rod behind the dashboard, so that when I press mine, theirs goes down too. In nineteen years I have never known it to work the other way round unless somebody was driving.",
+    "The first time, we were on Quarry Road at about twenty past four in October. My pupil was a woman of fifty-two called Bernadette who was learning because her husband had lost his license. The road was dry and empty. My pedal went down to the floor on its own, hard enough that the belts locked.",
+    "\"Did you do that?\" she said.",
+    "I said I had. You do not tell a nervous learner that the car has opinions.",
+    "I took it to Ray at the garage. He had it up for a morning, showed me the rod, the cables and the master cylinder, and said there was nothing that could pull that pedal. Two days later it went down again, on Quarry Road, at the same lamp post, with a boy named Curtis at the wheel.",
+    "By the end of October it had happened eleven times. I wrote them in the back of my lesson diary. Quarry Road by the lamp post. The mini-roundabout at the dairy. The bend below St. Brendan's. All between four and five, all on empty road, and every time the car stood still for about six seconds before the pedal came up.",
+    "On the twelfth I noticed the rest of it. While we sat there, the rear door on the near side clicked. It didn't swing open. It gave the small double knock of a door that has been opened and pulled shut by someone without much weight to put into it.",
+    "A week later the back seat was wet. It was a patch a dinner plate would have covered, on the near side, and it smelled of leaves.",
+    "I am not a fanciful person, but I had lost a brother to a road when I was nine and he was six, and I will admit where my mind went. I began to look forward to four o'clock. I left a boiled sweet on the back seat. It was gone by Friday, and the wrapper was folded into a tight little square, which is what Danny used to do.",
+    "So I didn't mind the stops. I explained them as hazard drills. My pass rate went up.",
+    "The thirteenth of November was a filthy day, and I had a test candidate at five o'clock on the other side of town. I was driving myself, alone. We all know which pedal I mean: I had the passenger one, sitting empty beside me, and I watched it begin to sink as I came up to the lamp post. Mine started to go with it.",
+    "I was late. I was tired of being polite to it. I reached across with my left foot, got my toe under the passenger pedal, and held it up.",
+    "It pushed. I could feel it push, a steady pressure about like a child standing on your shoe. I held it until we were past the lamp post and the pressure stopped all at once.",
+    "There was no bump. I want that understood. There was nothing in the road, nothing in the mirror but rain and the orange light going away behind me. The rear door did not click.",
+    "My candidate passed. I drove home the long way.",
+    "The next morning I had Curtis at eight. A woman with a pushchair stepped up to the crossing outside the chemist's, and Curtis, who was looking at his gear lever, kept coming. I put my foot down.",
+    "The pedal went an inch and stopped.",
+    "It did not feel like a fault. A fault is hard, or else it is mush. This had a give in it, and a warmth I could feel through my shoe, and it was the exact shape of the top of a small foot, wedged under my brake with the toes pointing up.",
+    "I pulled the handbrake so hard that I tore something in my shoulder. We stopped with the bumper over the first white line. The woman called me several things, all of which I accepted.",
+    "Ray checked the car again. He found nothing, and then he found a child's sock behind the pedal box, grey with wet, and asked me if I had grandchildren.",
+    "I sold the car. I leased a new one from a firm in the city, delivered on a truck with nine miles on it and plastic on the seats. On the first afternoon, at the lamp post, the rear door knocked twice, though we were doing thirty and had not stopped for anyone, and the learner's pedal went soft under her foot until we were round the next bend.",
+    "So we have an arrangement. I didn't propose it. I simply began doing it, and the brakes have worked ever since.",
+    "At the lamp post, at the dairy, below St. Brendan's, I stop the car myself. I don't wait to be told. I count six. I listen for the door to open and close, and at the far end of the ride, wherever that is, I listen for it again. I keep a sweet on the seat. My pupils think it is a superstition about passing.",
+    "Yesterday at the dairy I counted six, and then twelve, and the door did not knock. The wet patch was not on the back seat.",
+    "It's under my feet. I have been sitting with my knees up and my heels on the edge of the seat since half past four yesterday, and Bernadette, who has her test on Friday and has never been so smooth, asked me just now whether I was comfortable.",
+    "I told her to watch the road. She is coming up to the school, the lights are red, and the children are starting to cross, and something down by my seat has both its hands around the brake rod."
+  ],
+  "summary": "A driving instructor's dual-control brake starts pressing itself at the same lamp post. One evening she holds it up.",
+  "image": {
+    "src": "/story-images/the-passenger-brake.webp",
+    "alt": "Dark car interior on a rainy evening, with a small wet footprint on the floor mat below the pedals",
+    "width": 1600,
+    "height": 900,
+    "rights": "Supplied by the site owner for this story; illustrative artwork that appears AI-generated, generation tool not recorded."
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "US",
+    "primaryKeyword": "driving instructor horror story",
+    "secondaryKeywords": [
+      "urban legend short story",
+      "haunted car fiction"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "No shared six-word phrase with the 104 archived stories; checked driving-instructor and dual-brake mentions and found none. Search volume not measured; fiction."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "1,018 words, drafted and proofread by Claude; checked the sequence of stops and timeline for consistency."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Unique title and summary, descriptive slug, Urban Legends category; build audit checks H1, canonical, metadata and related stories. Keyword difficulty not verified."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Owner-supplied cover inspected: rainy car interior, pedals and small wet footprint; no people or readable text. 1600x900 WebP."
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Local Chromium at 390 and 1366 px: cover loaded, no horizontal overflow or script errors."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Local node build.mjs run before release. Live deployment is checked after release."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 23,
+      "charactersEnding": 14,
+      "language": 9,
+      "seo": 8,
+      "visual": 10,
+      "technical": 10
+    }
+  }
+}
