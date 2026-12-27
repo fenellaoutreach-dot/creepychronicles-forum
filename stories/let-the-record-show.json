@@ -1,0 +1,99 @@
+{
+  "publishedAt": "2026-12-27T05:22:18Z",
+  "id": 106,
+  "title": "Let the Record Show",
+  "category": "Ghost Stories",
+  "dread": 5,
+  "midnight": false,
+  "paragraphs": [
+    "A court reporter does not listen the way other people do. I stop hearing sentences in my first ten minutes. Sound comes in, my fingers press the keys in chords, and if you asked me at lunch what the witness said I would have to read it to you. I have taken down confessions while wondering whether I left the iron on. This is not coldness. It is the only way to manage two hundred words a minute for twenty-six years.",
+    "So I did not hear it happen. I found it that evening, proofing.",
+    "The case was the State against Warren Teague, charged in the death of his wife. She had gone down the cellar stairs. He said she fell. The second day was mostly the deputy who found her, and on page 141 the defense asked him about the light.",
+    "Q. Was the cellar light on or off when you arrived?",
+    "A. Off, sir.",
+    "That was the deputy. I remembered the blue of his collar. Directly under his answer, set flush and clean like everything else, was one more line.",
+    "A. It was on until he came back up.",
+    "Reporters produce garbage. A sleeve brushes the keys and the software makes a word of it. It does not make eight words, in order, with a period. I ran the backup audio. There was the deputy saying off, sir, and then four seconds of the air handler, and then the next question. I deleted the line, and I was a little ashamed, as if someone had watched me do it.",
+    "On the third day there were eleven of them.",
+    "They never interrupted anyone. Each one sat in a pause, after a real answer or while an exhibit was being passed up. They corrected. The pathologist said the bruising on the upper arms was consistent with a fall, and underneath it my own machine had written, It was his hands. The neighbor said she heard nothing after nine. It had written, She had the radio up.",
+    "I did not report it. You must understand what I would have been reporting. A reporter whose notes contain testimony nobody gave is a reporter who is finished, and every appeal from every trial she ever took gets a new paragraph. I stripped the lines out, certified the pages and slept badly.",
+    "That night I did something I had never done. I sat at my kitchen table, put my hands on the keys and read a question aloud to the empty room.",
+    "\"State your name for the record.\"",
+    "My fingers moved. I watched them as you would watch somebody else's.",
+    "A. Carol Ann Teague.",
+    "I asked for three hours. I am good at questions; I have heard the best and the worst. I kept them short and did not lead. She told me about the radio, which had been playing a ball game. She told me that he stood at the top of the stairs for a long time before he switched off the light, and that she could see his socks. She told me where she had put the letter to her sister, under the paper lining of the second drawer.",
+    "The letter was not in evidence. Nobody knew there was a letter.",
+    "I mailed the district attorney an unsigned note with the drawer in it. On Monday the State moved to reopen. The letter was read, and Warren Teague, who had sat through a week of this like a man waiting for a bus, put his forehead down on the table.",
+    "The jury was out two hours. I was so happy that I bought a cake.",
+    "My fingers did not stop. It happened next in a divorce hearing, then a boundary dispute, then an ordinary morning of traffic matters. Lines under lines. Some were Carol Ann. Most were not. There is a great deal of unfinished testimony in a courthouse built in 1908, and it had found a reporter who would take it down. I began to wear gloves at home, because bare hands near the machine would start without me.",
+    "In December I proofed a custody matter and found this between two pages about school pickup.",
+    "Q. Who is taking this down?",
+    "A. Joanne Pruitt.",
+    "That is me. I had not asked the question. No attorney had. I read on with the cursor, very slowly.",
+    "Q. Does the reporter remember the Lindqvist trial?",
+    "A. She says she doesn't hear them.",
+    "Lindqvist was nineteen years ago. A young man, a gas station, an identification. I remembered nothing about it, which I have explained. I drove to the storage unit and found the box, and I read my own transcript on the concrete floor with my coat on. The clerk from the gas station had been asked whether she was sure. The page says, A. Yes. I found the tape. I held it to my ear and played it four times.",
+    "She says, \"No. Not really.\"",
+    "Then a cough, the judge asking counsel to approach, and everyone moving on. I had written yes. I suppose yes was what usually came next. My hands knew what witnesses say and they had said it for her while I thought about something else. He was given forty years. No one ever listens to the tape when there is a certified page.",
+    "I have filed an affidavit. It may help him and it may not. His lawyer is polite and slow.",
+    "It has not been enough for whoever is asking. The gloves do nothing now. This morning I woke at the table with the keys warm and the paper tape curled across my lap onto the floor, yards of it, question and answer. I have only read the end.",
+    "Q. How many pages did she certify in twenty-six years?",
+    "A. Sixty-one thousand, four hundred.",
+    "Q. And is it the intention of those present to go through them?",
+    "A. Every one.",
+    "Q. Will the reporter be permitted to stop?",
+    "My hands are on the keys. I am waiting with the rest of them to hear the answer."
+  ],
+  "summary": "A court reporter finds testimony in her transcript that nobody spoke. Then the unsworn voices ask about her own work.",
+  "image": {
+    "src": "/story-images/let-the-record-show.webp",
+    "alt": "An old typing machine on a dark wooden table, with a long paper tape trailing to the floor and a pair of gloves beside it",
+    "width": 1600,
+    "height": 900,
+    "rights": "Supplied by the site owner for this story; illustrative artwork that appears AI-generated, generation tool not recorded."
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "US",
+    "primaryKeyword": "court reporter horror story",
+    "secondaryKeywords": [
+      "courtroom ghost story",
+      "transcript horror fiction"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "No shared six-word phrase with the 105 archived stories; one passing mention of a transcript and no court-reporter premise. Search volume not measured; fiction."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "1,008 words, drafted and proofread by Claude; checked the sequence of hearings and timeline for consistency."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Unique title and summary, descriptive slug, Ghost Stories category; build audit checks H1, canonical, metadata and related stories. Keyword difficulty not verified."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Owner-supplied cover inspected: typing machine resembling a typewriter rather than a stenotype, paper tape and gloves; no people or readable text. 1600x900 WebP."
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Local Chromium at 390 and 1366 px: cover loaded, no horizontal overflow or script errors."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Local node build.mjs run before release. Live deployment is checked after release."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 23,
+      "charactersEnding": 14,
+      "language": 9,
+      "seo": 8,
+      "visual": 10,
+      "technical": 10
+    }
+  }
+}
