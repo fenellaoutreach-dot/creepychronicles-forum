@@ -2,6 +2,8 @@ const RW=["They are lighter than you think, and always closer.","Every window is
 const TH=[["#090c12","#cfe6ff"],["#0d0808","#ffd9a8"],["#0b0a05","#ff9a6b"],["#05100f","#7dffe6"],["#07090f","#a9c1ff"],["#0c0612","#e0a8ff"],["#050505","#fffbd0"],["#0e0505","#ff6b5e"],["#030308","#fff2a8"]];
 import fs from 'node:fs'
 import {auditSources,auditOutput} from './publishing-audit.mjs'
+import {EMBEDDED_IMAGES} from './story-image-data.mjs'
+for(const [name,data] of Object.entries(EMBEDDED_IMAGES)){const path='assets/story-images/'+name;if(!fs.existsSync(path))fs.writeFileSync(path,Buffer.from(data,'base64'))}
 const read=p=>fs.readFileSync(p,'utf8'), json=p=>JSON.parse(read(p))
 const base='https://creepychronicles.forum', C=json('doors.json')
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
