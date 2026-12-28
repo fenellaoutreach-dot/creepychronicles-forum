@@ -1,0 +1,89 @@
+{
+  "publishedAt": "2026-12-28T08:14:20Z",
+  "id": 107,
+  "title": "Tell the Bees",
+  "category": "Folk Horror",
+  "dread": 5,
+  "midnight": false,
+  "paragraphs": [
+    "My grandmother kept bees for fifty years, and the only instruction she left with the hives was written inside the lid of her smoker box in carpenter's pencil. Tell them who's gone. Knock first. Don't tell them wrong.",
+    "It is an old custom and not only hers. When someone in the house dies you walk out to the hives, rap on each one with a knuckle or the door key, and say the name. Some people hang a strip of black cloth on the roof. If you skip it, the story goes, the bees dwindle or leave. I did it for her in March, feeling foolish, in my work clothes. Five hives, five knocks. The noise inside each box stopped for about a breath and then went on a little lower.",
+    "The third line I took to be a sort of joke.",
+    "In August I found the messages on my husband's phone. I am not going to set them out. He had a shower running and I had four minutes, and at the end of them I was walking down the garden in my socks with the back door key in my fist. I could not scream in the house and there is nothing at the bottom of our garden except the bees.",
+    "I hit the first hive hard enough to hurt my hand. \"Martin's dead,\" I said. I went down the row. Martin's dead. Martin's dead. By the fifth I was crying and could only get out the name.",
+    "The bees did not stop for a breath. They stopped.",
+    "I stood in the grass and heard the neighbor's sprinkler and a lorry on the bypass and nothing at all from five boxes holding, at that time of year, something like two hundred thousand insects. Then they began again, very low, all on one note.",
+    "When I came back up Martin was in the kitchen with a towel round his neck, asking whether I had moved his phone.",
+    "The first thing was the greengrocer. Martin stood at the counter holding two lemons, and Mr. Aziz served the woman behind him, and then the man behind her. Martin laughed about it in the car. A week later our daughter rang from Leeds and talked to me for half an hour, and when I held out the phone and said here's your dad, she was quiet, and then she asked me very gently whether I had been sleeping.",
+    "His bank wrote to offer me their condolences.",
+    "He could still be seen if he was right in front of you and you wanted something from him. I could see him perfectly well. He sat across from me at supper getting angry, then frightened, then merely puzzled, and each evening a few more bees sat with us. They came under the back door. They did not sting. They walked on his sleeves and his eyelids, the slow way they walk on a dead one before they carry it out.",
+    "I confessed the whole thing to him. He did not believe it until he watched me try to undo it.",
+    "I knocked on all five and said Martin's alive, Martin Hale is alive, I was wrong. I brought them sugar syrup. I brought him down and had him speak to them himself, and he stood there in his dressing gown saying hello, it's me, in a voice that I could already hear only if I leaned in. The note did not change.",
+    "My grandmother had a friend called Vi who kept bees over at Coldharbour and is now ninety-three. I drove out on a Sunday. She listened to all of it without any surprise, shelling peas.",
+    "\"You can't take one back,\" she said. \"They've started on him. You can't send bees home with nothing.\"",
+    "\"What can I give them?\"",
+    "\"What do you think? Another name.\"",
+    "She looked at me over the bowl for a long moment. \"Your gran had a sister,\" she said, and then she would not say anything else, and I drove home remembering that no one in my family had ever mentioned a sister, not once, not even to say that she had died.",
+    "I thought about it for three days. I thought about names. There is a man at my old office, and there was a teacher, and I am ashamed of how long I spent on each of them. On the third night Martin woke me. I felt it more than heard it, a pressure on the mattress and a smell of honey and wax.",
+    "\"Don't,\" he said. I had my ear against his mouth. \"Whatever you're working out. Don't put it on somebody else. I'll go.\"",
+    "He had not said anything that decent in some years, and I lay with my face in the pillow and understood that there was one name I could give them without becoming a murderer. It was not an easy thing to decide. I decided it. I thought I would wait until he was asleep, and write our daughter a letter, and go down at first light while the hives were quiet.",
+    "I wrote the letter. I put on proper shoes. I took the key.",
+    "It was not quite six, and there was dew, and across the wet grass ahead of me there were footprints going down the garden. There were none coming back.",
+    "A strip of black cloth had been laid on the roof of each hive. He had torn up his funeral tie. The third one still swung a little.",
+    "He was not there. His dressing gown was folded on the bench, and on it lay the phone, awake, with a message typed and not sent. It was to her, not to me. It said, It's done, give it a few weeks and no one will remember she existed.",
+    "Five boxes were humming on one low note. A bee came and settled on my sleeve, and began, unhurriedly, to walk.",
+    "I have knocked. I have told them nothing yet. My daughter rang this morning and asked her father who I was, and he is up at the house now, in good voice, explaining that I must be a neighbor. But I have the key in my hand and I know his name and hers, and Vi was mistaken about one thing. She said you can't send bees home with nothing. She never said how many names they will carry."
+  ],
+  "summary": "You tell the bees when someone dies. In a rage, she told them her husband was dead. Now the world is forgetting him.",
+  "image": {
+    "src": "/story-images/tell-the-bees.webp",
+    "alt": "Five white beehives draped in black cloth at a misty sunrise, with footprints across the dewy grass",
+    "width": 1600,
+    "height": 900,
+    "rights": "Supplied by the site owner for this story; illustrative artwork that appears AI-generated, generation tool not recorded."
+  },
+  "audit": {
+    "version": 1,
+    "targetCountry": "US",
+    "primaryKeyword": "beekeeping folk horror story",
+    "secondaryKeywords": [
+      "telling the bees story",
+      "folk horror short story"
+    ],
+    "stages": {
+      "research": {
+        "status": "PASS",
+        "evidence": "No shared six-word phrase with the 106 archived stories; one passing mention of bees and no telling-the-bees premise. Search volume not measured; fiction."
+      },
+      "editorial": {
+        "status": "PASS",
+        "evidence": "1,067 words, drafted and proofread by Claude; checked the sequence of events and timeline for consistency."
+      },
+      "seo": {
+        "status": "PASS",
+        "evidence": "Unique title and summary, descriptive slug, Folk Horror category; build audit checks H1, canonical, metadata and related stories. Keyword difficulty not verified."
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Owner-supplied cover inspected: five hives in black cloth, footprints in dew; story hive count matched to the image; no people or text. 1600x900 WebP."
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Local Chromium at 390 and 1366 px: cover loaded, no horizontal overflow or script errors."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Local node build.mjs run before release. Live deployment is checked after release."
+      }
+    },
+    "scores": {
+      "originality": 19,
+      "suspense": 23,
+      "charactersEnding": 14,
+      "language": 9,
+      "seo": 8,
+      "visual": 10,
+      "technical": 10
+    }
+  }
+}
