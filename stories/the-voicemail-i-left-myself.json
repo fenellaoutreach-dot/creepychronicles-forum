@@ -1,0 +1,88 @@
+{
+  "audit": {
+    "primaryKeyword": "psychological horror story",
+    "scores": {
+      "originality": 17,
+      "suspense": 24,
+      "charactersEnding": 14,
+      "language": 9,
+      "seo": 9,
+      "visual": 9,
+      "technical": 9
+    },
+    "secondaryKeywords": [
+      "voicemail horror story",
+      "time slip psychological horror",
+      "scary story about a phone call from yourself"
+    ],
+    "stages": {
+      "editorial": {
+        "evidence": "Original English fiction, 1000-1300 words, first-person psychological horror without gore; strong opening hook, consistent timestamp timeline, sensory detail, dialogue with the sister and the voice at the door, and an ambiguous-but-satisfying ending centred on obedience and isolation.",
+        "status": "PASS"
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Candidate built locally with node build.mjs after Fenella approved running the local build on 2026-12-31; generated story/category/home/sitemap output inspected for title, image, links and navigation; ad/theme files untouched in this batch."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Remote main rechecked at 949cd87 (Cases 109-113) before batch; candidate build audit passed before push; existing URLs and ad implementation preserved."
+      },
+      "research": {
+        "evidence": "Original concept checked against nearest archive neighbours please-hold, the-frequency-beneath-the-snow, the-second-notebook and a-letter-from-tomorrow; this draft is distinct in device (future-timestamped voicemails in the narrator's own voice), escalating small warnings, training/obedience theme and doorstep confrontation, with no reused plot, setting or ending.",
+        "status": "PASS"
+      },
+      "seo": {
+        "evidence": "Primary keyword 'psychological horror story' matches category and intent for CA readers; title states the premise plainly, summary is 120-150 characters and hook-led, secondary keywords cover voicemail and phone-call-from-yourself searches without stuffing.",
+        "status": "PASS"
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Unique AI photographic cover generated 2026-12-31, visually inspected (no text/gore/blur, correct subject and crop), 1600x900 WebP 42120 bytes, descriptive alt, embedded base64 in story-image-data.mjs."
+      }
+    },
+    "targetCountry": "CA",
+    "version": 1
+  },
+  "category": "Psychological Horror",
+  "dread": 5,
+  "id": 117,
+  "image": {
+    "alt": "A smartphone glowing on a dark hallway floor beside a front door with frosted glass, a lone silhouette visible beyond the glass in cold landing light",
+    "height": 900,
+    "rights": "AI-generated cover created for Creepy Chronicles on 2026-12-31; no third-party material",
+    "src": "/story-images/the-voicemail-i-left-myself.webp",
+    "width": 1600
+  },
+  "midnight": true,
+  "paragraphs": [
+    "The first voicemail arrived while I was in my kitchen, watching rain stipple the window above the sink. My phone buzzed on the counter. Unknown number. No ring first, just the chime that means a message has already been left, as if the caller had reached me in some quieter version of the evening.",
+    "I played it on speaker. My own voice said, 'Don't put the blue mug in the microwave. The handle's cracked. It'll split when you take it out.' The timestamp said 7:42 p.m. It was 7:38. I looked at the blue mug in my hand. I had been about to reheat tea.",
+    "There was a hairline crack along the handle, pale as a scratch in ice. I set the mug down carefully. A prank, I told myself, some voice-cloning trick. But no friend knew about the mug. I had noticed the crack myself the week before, then forgotten it.",
+    "I called the number back. It rang once and disconnected. My call log showed no incoming call at all, only the voicemail, eleven seconds long, timed four minutes in the future. At exactly 7:42 my phone buzzed again. This time the message was empty.",
+    "The second warning came two days later, on the bus home. 'Move your bag,' my voice said, tired and close to the microphone. 'The man in the grey coat is going to spill coffee on the seat beside you.' A man in a grey coat stood in the aisle, holding a lidless paper cup.",
+    "I pulled my bag onto my lap. Thirty seconds later the bus braked for a cyclist, the man lurched, and coffee sheeted across the seat where my bag had been. He apologised to no one in particular. I sat smelling burnt coffee and wet wool, heart hammering. The message had arrived at 6:11. It was timestamped 6:17.",
+    "After that I kept notes, not because I believed, but because disbelief was hard to maintain without evidence. March 3rd: the mug. March 5th: the coffee. March 8th: 'Take the stairs at work. The lift will stop between floors.' It did, with three colleagues inside, for forty minutes.",
+    "The warnings were always small. That was the worst part. No lottery numbers, no grand revelations. A loose paving stone. A wasp in the laundry basket. A text from my sister that would arrive while I was driving, telling me not to read it until I parked.",
+    "'You look like you've seen a ghost,' my sister said, the first time I tried to explain. I played her the latest message. She handed the phone back. 'That's just you,' she said. 'You must have recorded it and forgotten. You've been stressed, love. People do weird things when they're not sleeping.'",
+    "I wanted that to be true. I checked my voice memos and every app that could record. Nothing. I changed my passwords, then left my phone in a drawer overnight. In the morning a message waited. 'Good,' my voice said. 'You slept. Don't force the drawer lock. It sticks.'",
+    "It did stick. I stood in the grey morning light, tugging at a drawer that would not open, and laughed, because the alternative was worse. How could I record a message about a lock before it stuck, in a voice that knew I had slept? Unless some part of me got up in the night.",
+    "I pointed a cheap camera at my bed. For three nights it recorded me sleeping badly and nothing more. On the fourth, a voicemail arrived at 2:09 a.m., timestamped 2:14. 'Turn the camera off,' I whispered from the speaker, while on the recording I lay motionless. 'You're not going to like watching yourself watch.'",
+    "I turned it off. Not because I was sensible. The voice had never been wrong, and I had started obeying it the way you obey a hand on your shoulder in the dark, without turning to see whose it is.",
+    "That obedience frightens me now. The warnings trained me. Each small rescue made the next instruction easier. Move your bag. Take the stairs. Don't walk through the park tonight. I stopped asking how it knew. I only asked what it wanted next.",
+    "On the last night of March, a message came at 11:51 p.m., timestamped 11:58. I was brushing my teeth. My voice was not tired this time. It was urgent, and underneath there was something like fear of me. 'When the knocking starts,' it said, 'do not answer the door. Whatever you hear.'",
+    "I stared at my reflection, toothpaste at the corner of my mouth. 'Why?' I said to the empty bathroom. The message had ended. Seven minutes. I rinsed, spat, and walked through the flat turning off lights, telling myself I was only going to bed.",
+    "The knocking started at 11:58 exactly. Three slow knocks. I froze in the hallway. Through the frosted glass I could see a tall, still shape, backlit by the landing light. Then a voice came through the door, muffled and familiar. 'It's me,' it said. 'Let me in. Please. I need to tell you something before—'",
+    "It was my voice. Not a recording: a person on the landing, breathing, shifting its weight. 'I know about the messages,' it said. 'I'm the one who's been leaving them. But the next one isn't from me, and if you—' It stopped, listening to something I could not hear.",
+    "My phone buzzed in my pocket. A new voicemail, timestamped 12:04 a.m., six minutes from now. I did not play it. I stood in the dark with the shape beyond the door and the unplayed message burning in my pocket, understanding I had never known which of us the warnings were protecting.",
+    "'Don't play that,' the voice at the door said quickly. 'That's how it gets in. It doesn't need the door. It needs you to listen at the right moment.' Or that was exactly what something outside would say to stop me hearing the truth. Every warning had been accurate. Every warning had also made me more obedient, more isolated, alone in a dark flat at midnight, doing as I was told.",
+    "I thought about the mug, the coffee, the lift. Small rescues. Small hooks. I thought about my sister, and how I had stopped calling her after a message said, 'Don't tell her any more. She won't understand.' I had obeyed that too. I had not noticed until now.",
+    "The knocking came again, softer. 'Please,' said my voice, and now it sounded like it was crying. 'I ran out of minutes. I only ever had minutes.' My phone buzzed again, patient as a heartbeat. Whatever was on that message wanted me ready when its moment arrived.",
+    "I did the only thing neither voice had told me to do. I called my sister. She answered, thick with sleep. 'Don't hang up,' I said. 'Whatever happens, don't hang up.' Then, with her breathing in my ear and the shape still waiting beyond the glass, I opened the door.",
+    "There was no one on the landing. The light buzzed. Rain ticked against the stairwell window. On the mat lay my blue mug, the cracked one I had thrown away weeks before, filled to the brim with cold tea. My sister kept saying my name. I told her I didn't know what was wrong. It was the first true thing I had said in weeks.",
+    "The 12:04 voicemail is still on my phone. I have never played it. Some nights I take the phone from the drawer and look at it, eleven seconds long, waiting. My sister says delete it. She is probably right. But every warning was accurate, and I cannot stop wondering whether the last one was the only one that was ever really mine."
+  ],
+  "publishedAt": "2026-12-31T13:23:43Z",
+  "summary": "I kept getting voicemails in my own voice, minutes before things happened. Then one told me not to answer the door tonight.",
+  "title": "The Voicemail I Left Myself"
+}

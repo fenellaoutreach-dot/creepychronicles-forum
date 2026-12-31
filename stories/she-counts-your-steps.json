@@ -1,0 +1,101 @@
+{
+  "audit": {
+    "primaryKeyword": "urban legend horror story",
+    "scores": {
+      "originality": 18,
+      "suspense": 23,
+      "charactersEnding": 14,
+      "language": 9,
+      "seo": 9,
+      "visual": 9,
+      "technical": 9
+    },
+    "secondaryKeywords": [
+      "woman counting steps legend",
+      "underpass ghost story",
+      "walking home at night horror"
+    ],
+    "stages": {
+      "editorial": {
+        "evidence": "Draft written to 1000-1300 words with a counting hook in the opening lines, consistent rules (never let her reach the door count, never stop on an even count), dialogue, escalation and a payoff ending where the narrator walks past her own door. No gore.",
+        "status": "PASS"
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Candidate built locally with node build.mjs after Fenella approved running the local build on 2026-12-31; generated story/category/home/sitemap output inspected for title, image, links and navigation; ad/theme files untouched in this batch."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Remote main rechecked at 949cd87 (Cases 109-113) before batch; candidate build audit passed before push; existing URLs and ad implementation preserved."
+      },
+      "research": {
+        "evidence": "Original fiction framed in urban-legend style, not a claimed true event. Checked against nearest archive neighbours count-everything-before-bed (bedtime counting ritual), the-left-footprints (footprint trail), the-streetlights-never-overlap (streetlight gaps) and knock-it-back (knocking response); this story's mechanism is a voice counting steps on a habitual route to the narrator's door, with distinct rules, setting and ending.",
+        "status": "PASS"
+      },
+      "seo": {
+        "evidence": "Title and summary carry the primary keyword theme naturally; summary is within 120-150 characters; category Urban Legends; descriptive image alt text supplied.",
+        "status": "PASS"
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Unique AI photographic cover generated 2026-12-31, visually inspected (no text/gore/blur, correct subject and crop), 1600x900 WebP 98996 bytes, descriptive alt, embedded base64 in story-image-data.mjs."
+      }
+    },
+    "targetCountry": "US",
+    "version": 1
+  },
+  "category": "Urban Legends",
+  "dread": 4,
+  "id": 118,
+  "image": {
+    "alt": "Photograph of a lone woman walking away through a dim tiled city underpass at night, wet concrete reflecting orange streetlight, a faint shadow one step behind her left shoulder",
+    "height": 900,
+    "rights": "AI-generated cover created for Creepy Chronicles on 2026-12-31; no third-party material",
+    "src": "/story-images/she-counts-your-steps.webp",
+    "width": 1600
+  },
+  "midnight": true,
+  "paragraphs": [
+    "\"One.\"",
+    "Maya heard it as she stepped into the underpass, soft as breath against the back of her neck. She did not turn around. Everyone who took the late bus home from St. Brigid's knew the rule, even if nobody admitted believing it: if a woman starts counting your steps behind you, keep walking, and never let her reach the number that takes you to your door.",
+    "\"Two. Three.\"",
+    "The underpass beneath Mercer Avenue was forty-one steps long the way Maya walked it, past the shuttered newsstand and the mural of a river that had never run through the city. She had counted it on a hundred night shifts. Forty-one steps, then the stairs, then two hundred and twelve steps to the blue door of number 9, where her cat waited on the mat.",
+    "It was a story nurses told new porters and bus drivers told drunks. An old woman in a grey coat walked behind people who travelled the same route too often, counting under her breath. She could only follow a path worn smooth with habit. If she finished the count at your threshold, she would know the way forever, and one night she would arrive before you did.",
+    "\"Four. Five. Six.\"",
+    "Maya kept her pace even. The underpass lights hummed. Above her a truck crossed Mercer Avenue and the tiled throat of the place shivered, dust sifting from a crack shaped like lightning. Her shoes squeaked on damp concrete. Behind her there were no answering footsteps, only the counting, patient and unhurried, keeping time with her own.",
+    "She told herself it was acoustics, a voice funnelled down from the street, or a teenager filming something for the internet. She almost turned at seven, just to prove it, then remembered the second rule, the one old Tomas the porter had whispered while mopping the ward corridor: never stop on an even number. Stopping gave her a place to stand beside you. Stopping even let her take your arm.",
+    "\"Eight. Nine. Ten.\"",
+    "Her phone buzzed in her coat pocket. Her sister, probably, asking if she was home yet. Maya did not reach for it. Fumbling would change her stride, and some animal part of her understood that the count had to stay hers. If she stumbled or skipped, the numbers might belong to the voice instead.",
+    "At the far end, stairs rose into a rectangle of sodium-orange night. Maya climbed, counting silently along, because now she needed to know. Eleven on the first stair. Twelve. Thirteen. The voice climbed with her, neither nearer nor farther, spoken from exactly one step behind her left shoulder.",
+    "\"Fourteen. Fifteen. Sixteen.\"",
+    "On the street the air smelled of rain that had not fallen. A taxi passed with its roof light off. The corner shop was dark, its shutter painted with a smiling sun that looked, at this hour, faintly unhinged. Maya walked faster and the counting quickened with her, and that was when she understood the worst part: running would not help. Running only reached the door sooner.",
+    "She thought of cutting through the library car park, a way she had never taken, to break the worn path. But the legend was specific, the way all true-feeling lies are specific: she counts the route you know. Leave it, and she keeps counting where you would have been, and waits where the paths rejoin.",
+    "\"Twenty-one. Twenty-two.\"",
+    "Maya stayed on the pavement, her feet choosing before her mind could argue. Two hundred and twelve steps from the underpass stairs to the blue door. She had never told anyone that number. She had counted it one snowy February night to stay awake and laughed at herself in the morning. Two hundred and twelve. An even number. The count would end exactly where she lived, and it would end even.",
+    "Unless she changed the number.",
+    "She could add a step, a shuffle around a puddle that was not there, and the door would fall on two hundred and thirteen, odd and safe. But would a step the counter did not recognise count at all?",
+    "\"Forty. Forty-one. Forty-two.\"",
+    "She varied her pace deliberately. Long step, short step. Long, long, short. The counting simply adjusted, the way a metronome does not care what music you play over it. She was giving the woman exactly what she wanted, one honest step at a time.",
+    "At the corner of Ellery Street, where the pavement widened around a plane tree, Maya did the bravest thing she had ever done. She spoke.",
+    "\"What happens at the end?\" she asked the empty street.",
+    "The counting paused. Not stopped; she felt the difference the way you feel a held breath in a dark room. Then, from just behind her left shoulder, in a voice like paper being smoothed flat, the woman answered.",
+    "\"Then I will know the way, dear. Sixty-eight. Sixty-nine.\"",
+    "Maya nearly stopped. Sixty-nine was odd, so at least she would be safe from the arm-taking. But stopping at all, Tomas had said, gave her a place to stand, and Maya did not want to learn what standing beside her felt like. She walked on, thinking with the cold practicality night shifts teach.",
+    "She could not outrun the count and she could not leave the route. But a route was only a habit, and habits could be edited. What if she walked past her own door, around the block, and came back from the other side, so the steps to her threshold were a number she had never counted?",
+    "\"Ninety. Ninety-one.\"",
+    "The legend said nothing about walking past. Legends rarely covered the obvious. But when Maya turned onto her street and saw the blue door glowing under its porch light, she decided, and walked straight past number 9 without slowing, keys clenched in her fist, her cat rising in the window in outrage.",
+    "\"One hundred and ninety-eight. One hundred and ninety-nine.\"",
+    "She kept walking, past the Hendersons' hedge, past the broken streetlight that left a pool of true dark she crossed at a near-run. The count followed her into numbers that had never belonged to her journey home, and for the first time it sounded uncertain, syllables arriving a fraction late, as if the woman were reading from a page that had run out.",
+    "\"Two hundred and eleven. Two hundred and twelve.\"",
+    "Maya stopped. On an even number, in the middle of the pavement, three doors past her own. She turned around.",
+    "No one was there. Only the street, the hedge, the dark between streetlights, and her breath going white in the cold. Then, from somewhere behind her, faint as if from the far end of a long tiled throat, a voice said with enormous, disappointed care:",
+    "\"Two hundred and thirteen.\"",
+    "Then nothing. Maya stood until her legs stopped shaking, then walked back to the blue door by a route she invented as she went: across the grass, around the bins, backwards for the last three steps, feeling foolish and alive. She let herself in, fed the cat, and never took the underpass again.",
+    "She moved flats in the spring. But some nights, coming home late along familiar streets, she catches herself counting without meaning to, and starts again from a number that is not one.",
+    "It was never about the door. It was about being predictable enough to be followed all the way home. And on very quiet nights Maya still listens, between one footstep and the next, for a voice keeping time with hers, patient as arithmetic, waiting for her to fall back into the old count.",
+    "\"One,\" it would say. And she would have to begin again."
+  ],
+  "publishedAt": "2026-12-31T13:23:43Z",
+  "summary": "A late-night underpass legend says never let the woman behind you finish counting your steps home. Tonight, Maya tests the rule.",
+  "title": "She Counts Your Steps"
+}

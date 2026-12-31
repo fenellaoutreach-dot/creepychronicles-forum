@@ -1,0 +1,85 @@
+{
+  "audit": {
+    "primaryKeyword": "haunted apartment building story",
+    "scores": {
+      "originality": 18,
+      "suspense": 24,
+      "charactersEnding": 14,
+      "language": 9,
+      "seo": 9,
+      "visual": 9,
+      "technical": 9
+    },
+    "secondaryKeywords": [
+      "haunted stairwell story",
+      "extra landing horror story",
+      "apartment ghost story"
+    ],
+    "stages": {
+      "editorial": {
+        "evidence": "Original English fiction with a clear hook, consistent October-to-December timeline, natural dialogue, sensory stairwell detail, escalating encounters and a payoff ending; no gore.",
+        "status": "PASS"
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Candidate built locally with node build.mjs after Fenella approved running the local build on 2026-12-31; generated story/category/home/sitemap output inspected for title, image, links and navigation; ad/theme files untouched in this batch."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Remote main rechecked at 949cd87 (Cases 109-113) before batch; candidate build audit passed before push; existing URLs and ad implementation preserved."
+      },
+      "research": {
+        "evidence": "Concept checked against nearest archive neighbours the-room-above-mine, the-door-that-wasnt-there, the-house-inside-the-spiral and the-missing-aisle-number; this draft is distinct in using stair-counting that reveals an extra landing with a duplicate flat-number door in an old apartment block, neighbours who conceal prior knowledge, and a resolution through the narrator's unopened letter rather than a hidden room, absent door, spiral house or missing aisle.",
+        "status": "PASS"
+      },
+      "seo": {
+        "evidence": "Title, category, summary and keywords target haunted apartment building story searches for DE readers without keyword stuffing; summary is within the requested length range.",
+        "status": "PASS"
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Unique AI photographic cover generated 2026-12-31, visually inspected (no text/gore/blur, correct subject and crop), 1600x900 WebP 62060 bytes, descriptive alt, embedded base64 in story-image-data.mjs."
+      }
+    },
+    "targetCountry": "DE",
+    "version": 1
+  },
+  "category": "Haunted Places",
+  "dread": 5,
+  "id": 115,
+  "image": {
+    "alt": "Photorealistic dim stairwell in an old apartment building, worn stone steps and a brass handrail leading to an unexpected extra landing with a closed dark green wooden door, warm light beneath it and a flickering wall lamp, no people",
+    "height": 900,
+    "rights": "AI-generated cover created for Creepy Chronicles on 2026-12-31; no third-party material",
+    "src": "/story-images/the-landing-between-floors.webp",
+    "width": 1600
+  },
+  "midnight": true,
+  "paragraphs": [
+    "The first time I counted the stairs, I was only trying not to think about the unopened letter in my coat pocket. It had followed me through three night shifts, softening at the corners. Fourteen steps to the first floor. Fourteen to the second. Fourteen more, and I would be home.",
+    "I had moved into flat 9 in October, after my mother died and our house was sold to pay her debts. The building was six floors of soot-dark brick above a shuttered bakery. Its stairwell smelled of rain, boiled cabbage, and polish worked into stone by a century of shoes. My flat was small, cold, and mine.",
+    "Counting became a habit when I came home too tired to trust my feet. The brass banister was worn bright where hands had held it, and each landing window rattled as trams passed below. Mr. Heller in flat 7 left his shoes outside his door, toes to the wall. Mrs. Brandt in flat 8 kept dried lavender on her sill.",
+    "The extra landing appeared in late November, somewhere after step thirty-one. My knee had begun to ache, and I was thinking thirty-one was too early for that. Then the stairs turned where they should not have turned. The window was on the wrong side. A wall light burned above a narrow landing I had never seen.",
+    "There was one door there, painted the same deep green as mine, with the same brass handle and the same scratch near the lock where my keys caught. Above it, an enamel plaque bore a white number 9. Warm light lay beneath the door like something spilled. Inside, a kettle was beginning to boil.",
+    "I told myself I had miscounted. Exhaustion does that. Grief does worse. Then a chair scraped behind the door, and a woman began humming a tune my mother used to hum while folding laundry. I ran the last steps without counting, unlocked my real door with shaking hands, and locked it twice behind me.",
+    "In the morning there were forty-two steps, two landings, and my door on the third floor, exactly as there should have been. I asked Mr. Heller whether the building had ever had a flat between floors. He looked past me toward the stairs. 'Buildings settle,' he said, and closed his door.",
+    "Mrs. Brandt was kinder, which frightened me more. Over tea, she listened to my description of the green door and never once said I had imagined it. 'If it comes again, do not knock,' she said. 'And if the light is on, Mara, do not stand where it can reach your shoes.'",
+    "It came again on the twelfth of December. I photographed the wrong turn of the stairs, but the picture showed only a blurred wall and my thumb. The chalk mark I had made at step twenty-eight was behind me, and the steps continued past where the third floor ought to be. Fourteen. Fourteen. Fourteen more, and still the green door waited.",
+    "Wet footprints crossed the extra landing, beginning at the door and ending at the top step, as if someone had walked out and been taken back without turning. The kettle was silent. I heard slow breathing, and cooling pipes ticking. Then a voice behind the door said, 'Thirty-nine.' It was my voice, only older.",
+    "'Forty,' it said. 'Forty-one.' Whatever was inside was not counting stairs. It was counting me up them. I backed down one step at a time, refusing to turn, until the familiar second-floor window appeared beside me. When I climbed again without counting, there were forty-two steps and my own dark door.",
+    "Herr Lindner, the caretaker, let me search a tin box of building plans in his basement room. The 1911 drawings showed no landing between the second and third floors. A later, undated plan had a pencilled rectangle in the stairwell with one word underlined twice: 'removed.' He took the sheet from me. 'Fire,' he said. 'Before your time.'",
+    "Mrs. Brandt told me the rest. In 1973, smoke from a bakery fire filled the stairwell, and tenants counted their way down aloud so nobody would be left behind. Anna Heller, who lived in flat 9, reached the street; everyone agreed on that. Yet for years afterwards, neighbours heard her counting on the stairs at night, long after she had moved away and died.",
+    "'The building learned the sound,' Mrs. Brandt said. 'Like a song it cannot finish.' She took my hand. 'It does not want to hurt you, dear. That is not the same as saying you should answer it.'",
+    "I tried not counting. I wore headphones and recited drug dosages. But the body learns a staircase like a heartbeat, and on the twenty-ninth of December, coming home through sleet with my brother's letter still unopened, I reached step thirty-six and found the green door standing a finger's width open.",
+    "Warm air came through the gap, smelling of tea, dust, and my mother's lavender soap. I could see a strip of my own hallway, with its coat hook and the crack in the plaster shaped like a river. But the coat hanging there was my mother's blue winter coat, the one we had given away in October. Below it sat shoes, toes neatly to the wall.",
+    "Chains rattled behind doors above and below, as if the whole building were holding its breath. Then the voice said my name, not as a threat, but with the weariness of someone waiting while dinner cools. 'Mara. You cannot keep standing on the stairs.'",
+    "I tore open my brother's letter. He was sorry about the house, sorry he had not come sooner. He had kept Mother's blue coat because he could not bear to see it on a stranger, and if I wanted it, it was mine. Beneath his new address he had written: 'Please count me in, even if you are angry.'",
+    "Behind the door, the humming stopped. I read the letter aloud, every word, because it felt like something that should be heard in that place. 'I am going to call him,' I said. The light beneath the door widened, then narrowed, as though someone had stepped back. 'Forty-two,' the voice said gently, and the door closed without a sound.",
+    "The landing thinned like a reflection when water settles. The wall light became the ordinary window, grey with morning, and I stood outside my own flat with sleet melting in my hair. Inside, the kettle was cold. No one had been there. Nothing had been moved.",
+    "I called my brother before taking off my coat. We talked until the sky turned the colour of wet ash. Next day he came with Mother's coat over his arm and helped carry my boxes down. Mr. Heller held the street door. Mrs. Brandt pressed her lavender into my hands. 'Good,' she said. 'You counted your way out.'",
+    "I no longer live there, but on other stairs I still count without meaning to. Fourteen. Fourteen. I always stop before the last number and listen. Most nights there is only silence and ordinary dark. But some doors are not meant to be opened. Some are waiting for you to finish counting, and choose which side of them you belong on."
+  ],
+  "publishedAt": "2026-12-31T13:23:43Z",
+  "summary": "After midnight, counting the stairs to flat 9 reveals an extra landing and a second door with her number, and something inside counting back.",
+  "title": "The Landing Between Floors"
+}

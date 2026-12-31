@@ -1,0 +1,75 @@
+{
+  "audit": {
+    "primaryKeyword": "folk horror story",
+    "scores": {
+      "originality": 18,
+      "suspense": 23,
+      "charactersEnding": 14,
+      "language": 9,
+      "seo": 9,
+      "visual": 9,
+      "technical": 9
+    },
+    "secondaryKeywords": [
+      "harvest custom horror",
+      "haunted wheat field story",
+      "rural folk tale horror"
+    ],
+    "stages": {
+      "editorial": {
+        "evidence": "Original English fiction, not presented as a true event, no gore. Strong opening hook, sensory farm detail, natural dialogue, consistent harvest-eve timeline, and an ending that pays off the saucer custom through the narrator teaching his daughter.",
+        "status": "PASS"
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Candidate built locally with node build.mjs after Fenella approved running the local build on 2026-12-31; generated story/category/home/sitemap output inspected for title, image, links and navigation; ad/theme files untouched in this batch."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Remote main rechecked at 949cd87 (Cases 109-113) before batch; candidate build audit passed before push; existing URLs and ad implementation preserved."
+      },
+      "research": {
+        "evidence": "Original fiction checked against archive titles; nearest neighbours named: tell-the-bees, the-millers-daughter-counts-the-sacks, the-yellow-door-in-the-stubble, five-good-lengths-of-wheat. Premise is distinct: a family milk-saucer offering for the field's share, skipped one harvest eve, with consequences paid in lost time and rain rather than bees, sacks, a door, or measured wheat.",
+        "status": "PASS"
+      },
+      "seo": {
+        "evidence": "Title and summary carry the folk horror premise plainly; primary keyword 'folk horror story' with three relevant secondary keywords; summary is within the required character range and invites a click without spoiling the ending.",
+        "status": "PASS"
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Unique AI photographic cover generated 2026-12-31, visually inspected (no text/gore/blur, correct subject and crop), 1600x900 WebP 123760 bytes, descriptive alt, embedded base64 in story-image-data.mjs."
+      }
+    },
+    "targetCountry": "NZ",
+    "version": 1
+  },
+  "category": "Folk Horror",
+  "dread": 4,
+  "id": 114,
+  "image": {
+    "alt": "A chipped white enamel saucer of milk resting on a flat stone at the edge of a golden wheat field at dusk, hawthorn trees and a dark ditch beyond, photographed in soft fading light.",
+    "height": 900,
+    "rights": "AI-generated cover created for Creepy Chronicles on 2026-12-31; no third-party material",
+    "src": "/story-images/leave-a-saucer-for-the-field.webp",
+    "width": 1600
+  },
+  "midnight": false,
+  "paragraphs": [
+    "The saucer was older than the farmhouse. It was white enamel with a blue rim, chipped in three places, and every harvest eve my grandmother filled it with warm milk and carried it to the flat stone at the edge of the lower field. She never explained it the same way twice. Sometimes she said it was for the field's share. Sometimes she said, \"You feed what feeds you, Tom, and you don't argue about the portion.\" Then she would set it down in the stubble, wipe her hands on her apron, and walk back without looking over her shoulder.",
+    "I grew up watching that walk from the kitchen window. The lower field ran down to a line of hawthorns and a ditch that never quite dried, even in August. In summer it smelled of hot earth and crushed stems. By harvest eve the wheat stood shoulder-high, ticking and whispering whenever the wind found it, and the whole farm seemed to hold its breath before the combine came. Gran always chose the last light of the day. She said the saucer had to be there before dark, and empty by morning, and that was all anyone needed to know.",
+    "When she died, my mother kept the custom. When Mum's knees gave out, I took the saucer down myself, feeling foolish in my boots with the milk slopping over my thumb. My wife, Jess, teased me the first year. \"Tell the field I said thanks for the mortgage,\" she called from the porch. But she never laughed at Gran's rule about not looking back. None of us did. There are jokes you make in a farmhouse kitchen and jokes you leave alone at the field edge.",
+    "The year I skipped it, everything was against us. The combine had thrown a belt at noon. The contractor could only come at dawn, which meant the last twelve acres had to come in before the rain the forecast kept promising for Friday. Jess was eight months pregnant and sleeping badly. Our daughter, Wren, had a cough. The vet had been out twice to a lame ewe, and I had a spreadsheet open on the kitchen table showing exactly how thin the margin was. Tradition, that night, felt like one more chore nobody was paying me for.",
+    "\"You're not taking it down?\" Jess asked, watching me rinse the saucer in the sink. It had sat by the back door all afternoon, waiting. \"It's milk, Jess. For a field.\" She didn't argue, which was worse than arguing. She only said, \"Your gran would have words,\" and went to check on Wren. I told myself I would do it in the morning, before the contractor arrived. I told myself the field could wait one night. I put the clean saucer upside down on the draining board and went to bed with the smell of dust still in my hair.",
+    "I woke at two to a sound I could not place. Not the house settling; I knew every board in that house. It was soft and regular, like something lapping. I lay still, listening, and the sound stopped the moment I sat up. Jess was asleep beside me, one hand curled over her belly. Down the hall, Wren coughed once and settled. I went to the kitchen for water and found the back door open six inches, though I was certain I had bolted it. The night air coming through smelled of wheat and warm milk.",
+    "The saucer was no longer on the draining board. It sat upright in the middle of the kitchen table, empty, with a wet ring beneath it and three pale grains of wheat arranged beside it in a neat row. I stood there in my socks, heart hammering, trying to build a sensible story. Jess sleepwalking. Wren playing a game. Me, half-asleep, doing it myself and forgetting. But Wren could not reach the table's centre, Jess had not stirred, and the grains were still damp, as if they had been carried in a mouth.",
+    "At dawn the contractor rang to say his combine had failed its inspection and he could not come until Monday. By nine the sky had gone the colour of slate. By ten the rain arrived, straight down and heavy, drumming on the barn roof and turning the yard to soup. I stood under the eaves watching the lower field darken. The wheat bowed under the water, acre after acre of it, and all I could think was that the field had not taken its share in milk, so it was taking it in time, and time was the one thing we could not spare.",
+    "That evening I filled the saucer twice over and carried it down through the rain. The flat stone was slick, the ditch brimming and brown. I set the milk down and said, out loud, feeling ridiculous and frightened in equal measure, \"There. I'm sorry. Take it and let the rest be.\" Nothing answered. The hawthorns dripped. Somewhere in the wet wheat something shifted, a slow parting of stems that moved against the wind, travelling the length of the field and stopping, I thought, just beyond where I could see.",
+    "I did not look back. Gran's rule held me all the way to the house, though every step I expected a hand, or a breath, or a voice using my name the way she used to. In the kitchen Jess took one look at my face and put the kettle on without a word. We drank tea standing up, listening to the rain ease. When I checked the saucer at first light it was empty and clean, cleaner than I ever washed it, and beside it on the stone lay a single dry stalk of wheat, unbroken, though everything around it was sodden.",
+    "The rain stopped that morning. The contractor came on the Monday after all, and the lower field, against every prediction, dried faster than the top acres and yielded better than it had in five years. I do not offer that as proof of anything. Farmers survive by noticing patterns and by knowing which ones not to test twice. The margin that year was still thin. Wren's cough cleared. Jess gave birth to a boy in the spring, loud and healthy, and Gran's saucer came down from the shelf for the christening cake, which felt right.",
+    "I still take the milk down every harvest eve. Wren comes with me now, carrying the saucer in both hands, tongue caught between her teeth in concentration. Last year she asked who it was for, and I heard my grandmother's voice come out of my own mouth. \"The field's share,\" I said. \"You feed what feeds you, and you don't argue about the portion.\" She nodded as if that settled it. Perhaps it does. We set it on the flat stone together, in the last of the light, and we walk back to the house without looking over our shoulders."
+  ],
+  "publishedAt": "2026-12-31T13:23:43Z",
+  "summary": "One harvest eve, Tom skips the milk saucer his family always left for the field, and by morning something has taken its share from the house.",
+  "title": "Leave a Saucer for the Field"
+}

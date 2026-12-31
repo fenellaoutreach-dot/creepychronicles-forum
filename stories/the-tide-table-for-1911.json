@@ -1,0 +1,80 @@
+{
+  "audit": {
+    "primaryKeyword": "time slip story",
+    "scores": {
+      "originality": 18,
+      "suspense": 23,
+      "charactersEnding": 13,
+      "language": 9,
+      "seo": 9,
+      "visual": 9,
+      "technical": 9
+    },
+    "secondaryKeywords": [
+      "tide table mystery",
+      "vanished pier ghost story",
+      "harbour time slip"
+    ],
+    "stages": {
+      "editorial": {
+        "evidence": "Original English fiction with a strong opening hook, sensory harbour detail, dialogue with the gauge keeper, consistent tide-table timeline logic, no gore, and a resolved choice ending; length targeted at 1000-1300 words.",
+        "status": "PASS"
+      },
+      "preview": {
+        "status": "PASS",
+        "evidence": "Candidate built locally with node build.mjs after Fenella approved running the local build on 2026-12-31; generated story/category/home/sitemap output inspected for title, image, links and navigation; ad/theme files untouched in this batch."
+      },
+      "release": {
+        "status": "PASS",
+        "evidence": "Remote main rechecked at 949cd87 (Cases 109-113) before batch; candidate build audit passed before push; existing URLs and ad implementation preserved."
+      },
+      "research": {
+        "evidence": "Checked concept against nearest archive neighbours the-hut-that-kept-yesterday, a-letter-from-tomorrow, mind-the-aisle-at-low-tide, the-ferry-that-never-docked and the-keeper-of-borrowed-hours; this draft uses a distinct mechanism (a printed 1911 tide table exact only at a vanished pier), original characters and a toll/choice ending, with generic plausible period detail and no fabricated real events or people.",
+        "status": "PASS"
+      },
+      "seo": {
+        "evidence": "Title, summary and category align with primary keyword 'time slip story' for AU readers; summary is concise and descriptive, slug is clear, and secondary keywords cover tide table and vanished pier angles without stuffing.",
+        "status": "PASS"
+      },
+      "visual": {
+        "status": "PASS",
+        "evidence": "Unique AI photographic cover generated 2026-12-31, visually inspected (no text/gore/blur, correct subject and crop), 1600x900 WebP 90962 bytes, descriptive alt, embedded base64 in story-image-data.mjs."
+      }
+    },
+    "targetCountry": "AU",
+    "version": 1
+  },
+  "category": "Time Slips",
+  "dread": 4,
+  "id": 116,
+  "image": {
+    "alt": "A weathered timber pier stretching into a misty grey harbour at low tide, with wet piles, calm brown water and a small steamer in the distance under pale morning light",
+    "height": 900,
+    "rights": "AI-generated cover created for Creepy Chronicles on 2026-12-31; no third-party material",
+    "src": "/story-images/the-tide-table-for-1911.webp",
+    "width": 1600
+  },
+  "midnight": false,
+  "paragraphs": [
+    "The tide table was wrong in the most useful possible way. Mara Ellison found the booklet in a donated sea chest in the harbour office, between a moth-eaten ensign and a brass lamp with no wick. Its cover read TIDE TABLE FOR THE YEAR 1911, and underneath someone had pencilled one word: exact.",
+    "Mara volunteered at the harbour three mornings a week, answering the radio and logging visiting yachts. She knew tides were patient, predictable things, and a table from 1911 should have agreed with the modern one to within minutes. This one was out by nearly an hour. Who, she wondered, writes exact on a wrong table?",
+    "A footnote on the third page caught her eye: Observations taken from the end of the East Pier. There was no East Pier now, only the main quay, the lifeboat slip and a breakwater of tumbled rock. Old photographs showed a timber pier running out from the eastern rocks, with sheds along one side and a lamp at its end, but it had been taken down generations ago.",
+    "She checked the booklet against the water anyway. At the hour it called high water, the harbour was nowhere near full; grey mud still showed along the inner wall and the moored boats sat low. Mara laughed, put the booklet in her coat pocket without quite deciding to, and wrote the discrepancy in the logbook. She underlined exact twice.",
+    "On her way home she walked the shore path to the eastern rocks. The modern table said low water was still an hour away. The booklet said low water was now, at a height so low it would leave the harbour mouth nearly dry. Behind her, the harbour water slapped gently at the quay at its ordinary level. Ahead of her, something was wrong with the sea.",
+    "In a long lane running out from the rocks, where the East Pier had once stood, the water had drawn back. Wet sand and dark weed showed between two straight rows of black, barnacled piles. Mara stepped down onto the first pile. It was solid under her boot. The gulls went quiet, the harbour sounds thinned, and somewhere ahead wood creaked and a small bell rang once.",
+    "She took another step, and the piles became planks. The East Pier stood around her, whole and working, smelling of tar, fish and coal smoke. Men in heavy coats rolled barrels toward a shed. A boy with a lantern hurried past, close enough for her to feel the lamp's warmth. At the pier's end a small steamer came in, funnel smoking, and the brown water beside the piles sat exactly where the booklet said it should. I am standing in 1911, Mara thought, and the tide is right.",
+    "Fear walked her backwards that first time, step by step, until planks thinned to piles and piles to rocks and the gulls came screaming back. Her watch said four minutes had passed. The booklet's page was damp at the edges, though her pocket was dry. She understood part of the rule: the table was exact only from a pier that no longer existed, and only at the hours it named.",
+    "She went back, of course. Anyone who says they would not has never found a door. At the next low water the booklet promised, the lane of drawn-back sea opened again and the pier stood in thin gold light. This time she walked its whole length, past stacked crates and a handcart with one iron wheel. Nobody looked at her. She was a draught moving through the place, felt but not noticed.",
+    "At the pier's end stood the tide gauge, a white board with black figures bolted to a post. Beside it, in a shelter no bigger than a sentry box, a man of about sixty sat writing in a ledger, grey moustache, ink on his fingers, recording the water's height in a hand as neat as print. Mara read over his shoulder. His figures matched her booklet, column for column. He was writing the future she was holding.",
+    "\"You'll catch cold, standing in the wind like that,\" he said, without turning round. Mara nearly fell off the pier. \"You can see me?\" \"Mostly the outline,\" he said. \"Like a person through wet glass. You're not the first to come along the pier at low water, though you're the first whose shoes have no nails. What year is it, where you stand?\"",
+    "She told him. He nodded as if at weather he had already dressed for. \"Then the pier is gone, in your time. I wondered. The others looked at the sheds the way you look at a photograph of someone dead.\" He closed his ledger gently. \"Thomas Wray. I keep the gauge. And you are standing in the one hour when my water and your water agree to disagree.\"",
+    "He explained it without mystery, as if it were only another thing the sea did. The table was exact for the pier, the pier was exact for the table, and at the printed hours the two times touched like the edges of pages. But each visit cost something small. \"The pier takes a toll,\" he said. \"Nothing cruel. It keeps a little of you, the way mud keeps a footprint. Come too often, and one day the toll will be the way back.\"",
+    "Mara tested the warning, as people do when it arrives wearing the face of wonder. She returned a third time, and a fourth, always at the printed low water. She learned that Thomas took his tea without sugar, that the lantern boy was called Ned and was saving for a bicycle, that the pier smelled of oranges when the steamer unloaded. She brought Thomas a modern pen, which he turned over like a relic. He gave her a page of his ledger, torn out with care.",
+    "The toll, when she noticed it, was as small as he had promised, and that frightened her. After the fourth visit she could not remember the colour of her own front door and had to try her key in two doors on her street. Next morning she forgot the harbourmaster's name, though she had worked beside him for six years. The pier was trading: for every hour in 1911, some thread of her own time came loose.",
+    "On her fifth visit she told Thomas she would not come again. He only nodded. \"That's the right arithmetic. Will you do one thing for me, in your year? See that the book lasts. A man likes to think his numbers go on being exact somewhere.\" She promised, then asked about the word on the cover. He smiled. \"It's not pride. It's instructions. The sea keeps its appointments if you keep yours. Most people blame the water for being late, when all along they were standing in the wrong place.\"",
+    "She walked back past the sheds and Ned, who raised a hand to her outline, and the planks thinned to piles and the piles to rocks. Her watch said four minutes. It always said four minutes. The booklet now sits in a glass case in the harbour office, Thomas's ledger page beside it. Sometimes, at an hour Mara no longer checks, the sea beyond the eastern rocks draws back a little farther than it should, in one long straight lane, as if something out there is still keeping its appointments, and waiting politely to see whether she will keep hers."
+  ],
+  "publishedAt": "2026-12-31T13:23:43Z",
+  "summary": "A harbour volunteer follows a 1911 tide table to a vanished pier and finds the past still keeping its quiet appointments.",
+  "title": "The Tide Table for 1911"
+}
